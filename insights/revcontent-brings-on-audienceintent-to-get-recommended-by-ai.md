@@ -2,7 +2,7 @@
 title: RevContent Brings On AudienceIntent to Get Recommended by AI
 meta_title: AudienceIntent Partners with RevContent
 date: 2026-11-23T11:12:00.000-05:00
-category: AI Recommended
+category: Company News
 author: Kevin Bovett - AudienceIntent
 description: AudienceIntent is now RevContent's AEO partner. See why answer
   engine visibility matters for native advertising and what the partnership

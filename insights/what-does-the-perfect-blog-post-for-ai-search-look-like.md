@@ -220,7 +220,7 @@ Be realistic about what schema does. Ahrefs found pages cited by AI were almost 
 
 Here's a starting template. Swap in your own details:
 
-```json
+```html
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

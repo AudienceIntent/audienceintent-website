@@ -220,8 +220,7 @@ Be realistic about what schema does. Ahrefs found pages cited by AI were almost 
 
 Here's a starting template. Swap in your own details:
 
-```html
-<script type="application/ld+json">
+<pre><code>&lt;script type="application/ld+json"&gt;
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -233,7 +232,7 @@ Here's a starting template. Swap in your own details:
       "author": {
         "@type": "Person",
         "name": "Kevin Bovett",
-        "jobTitle": "Founder & CEO",
+        "jobTitle": "Founder &amp; CEO",
         "sameAs": ["https://www.linkedin.com/in/kevinbovett"]
       },
       "publisher": { "@id": "https://audienceintent.ai/#organization" },
@@ -258,8 +257,7 @@ Here's a starting template. Swap in your own details:
     }
   ]
 }
-</script>
-```
+&lt;/script&gt;</code></pre>
 
 ### Step 13: Build it so crawlers can read it
 

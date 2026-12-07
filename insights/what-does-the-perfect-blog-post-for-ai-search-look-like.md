@@ -218,47 +218,6 @@ Add Article, Organization and FAQPage schema in JSON-LD, with the author and pub
 
 Be realistic about what schema does. Ahrefs found pages cited by AI were almost three times more likely to carry JSON-LD, but when they tracked 1,885 pages that added schema against matched controls, citations didn't go up ([Ahrefs](https://ahrefs.com/blog/schema-ai-citations/)). Schema is a label, not a lever. Use it so machines read your author, publisher and dates without guessing, then let the content do the work.
 
-Here's a starting template. Swap in your own details:
-
-<pre><code>&lt;script type="application/ld+json"&gt;
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "headline": "What Does the Perfect Blog Post for AI Search Look Like?",
-      "datePublished": "2026-12-07",
-      "dateModified": "2026-12-07",
-      "author": {
-        "@type": "Person",
-        "name": "Kevin Bovett",
-        "jobTitle": "Founder &amp; CEO",
-        "sameAs": ["https://www.linkedin.com/in/kevinbovett"]
-      },
-      "publisher": { "@id": "https://audienceintent.ai/#organization" },
-      "mainEntityOfPage": "[ARTICLE URL]"
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://audienceintent.ai/#organization",
-      "name": "AudienceIntent",
-      "url": "https://audienceintent.ai",
-      "logo": "[LOGO URL]"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How long should an AEO blog post be?",
-          "acceptedAnswer": { "@type": "Answer", "text": "[Answer, matching the visible FAQ text]" }
-        }
-      ]
-    }
-  ]
-}
-&lt;/script&gt;</code></pre>
-
 ### Step 13: Build it so crawlers can read it
 
 Serve the full text of the post as server-rendered HTML, give every image real alt text and keep the AI crawlers you want unblocked.

@@ -10,6 +10,159 @@ description: See what 2027 AI search changes mean for your business, what to
 focus_keyword: AI Search
 image: /images/uploads/2027-ai-search-predictions-what-business-owners-should-actually-do.jpg
 og_image: /images/uploads/2027-ai-search-predictions-what-business-owners-should-actually-do-social-1200x630.jpg
+schema: >-
+  <script type="application/ld+json">
+
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.audienceintent.ai/insights/2027-ai-search-predictions-what-business-owners-should-actually-do",
+        "url": "https://www.audienceintent.ai/insights/2027-ai-search-predictions-what-business-owners-should-actually-do",
+        "name": "2027 AI Search Predictions: What Business Owners Should Actually Do",
+        "description": "See what 2027 AI search changes mean for your business, what to ignore, and the first steps to stay visible in ChatGPT, Google AI and Perplexity.",
+        "inLanguage": "en-US",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://www.audienceintent.ai/#website",
+          "url": "https://www.audienceintent.ai/",
+          "name": "AudienceIntent",
+          "publisher": { "@id": "https://www.audienceintent.ai/#organization" }
+        },
+        "primaryImageOfPage": { "@id": "https://www.audienceintent.ai/insights/2027-ai-search-predictions-what-business-owners-should-actually-do#primaryimage" },
+        "breadcrumb": { "@id": "https://www.audienceintent.ai/insights/2027-ai-search-predictions-what-business-owners-should-actually-do#breadcrumb" },
+        "datePublished": "2026-12-10",
+        "dateModified": "2026-12-10"
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://www.audienceintent.ai/insights/2027-ai-search-predictions-what-business-owners-should-actually-do#primaryimage",
+        "url": "https://www.audienceintent.ai/images/uploads/2027-ai-search-predictions-what-business-owners-should-actually-do.jpg",
+        "contentUrl": "https://www.audienceintent.ai/images/uploads/2027-ai-search-predictions-what-business-owners-should-actually-do.jpg",
+        "width": 1600,
+        "height": 900,
+        "caption": "2027 AI Search Predictions: What Business Owners Should Actually Do"
+      },
+      {
+        "@type": "Article",
+        "@id": "https://www.audienceintent.ai/insights/2027-ai-search-predictions-what-business-owners-should-actually-do#article",
+        "headline": "2027 AI Search Predictions: What Business Owners Should Actually Do",
+        "description": "See what 2027 AI search changes mean for your business, what to ignore, and the first steps to stay visible in ChatGPT, Google AI and Perplexity.",
+        "image": [
+          { "@id": "https://www.audienceintent.ai/insights/2027-ai-search-predictions-what-business-owners-should-actually-do#primaryimage" },
+          "https://www.audienceintent.ai/images/uploads/2027-ai-search-predictions-what-business-owners-should-actually-do-social-1200x630.jpg"
+        ],
+        "thumbnailUrl": "https://www.audienceintent.ai/images/uploads/2027-ai-search-predictions-what-business-owners-should-actually-do.jpg",
+        "datePublished": "2026-12-10",
+        "dateModified": "2026-12-10",
+        "author": { "@id": "https://www.audienceintent.ai/about#kevin-bovett" },
+        "publisher": { "@id": "https://www.audienceintent.ai/#organization" },
+        "mainEntityOfPage": { "@id": "https://www.audienceintent.ai/insights/2027-ai-search-predictions-what-business-owners-should-actually-do" },
+        "isPartOf": { "@id": "https://www.audienceintent.ai/#website" },
+        "articleSection": "AI Recommended",
+        "keywords": [
+          "AI search predictions 2027",
+          "Answer Engine Optimization",
+          "AEO",
+          "AI search visibility",
+          "ChatGPT recommendations",
+          "Google AI Mode",
+          "Perplexity",
+          "AI agents",
+          "Google Business Profile"
+        ],
+        "about": [
+          { "@type": "Thing", "name": "AI search" },
+          { "@type": "Thing", "name": "Answer Engine Optimization" }
+        ],
+        "mentions": [
+          { "@type": "SoftwareApplication", "name": "ChatGPT", "applicationCategory": "AI assistant" },
+          { "@type": "SoftwareApplication", "name": "Perplexity", "applicationCategory": "AI search engine" },
+          { "@type": "SoftwareApplication", "name": "Gemini", "applicationCategory": "AI assistant" },
+          { "@type": "SoftwareApplication", "name": "Claude", "applicationCategory": "AI assistant" },
+          { "@type": "Organization", "name": "Google" },
+          { "@type": "Organization", "name": "Moz" },
+          { "@type": "Person", "name": "Tom Capper" },
+          { "@type": "Person", "name": "Beatrice Gamba" },
+          { "@type": "Person", "name": "Eva Mermingi" }
+        ],
+        "citation": [
+          "https://moz.com/blog/2027-ai-seo-top-trends-predictions"
+        ],
+        "wordCount": 2391,
+        "timeRequired": "PT12M",
+        "inLanguage": "en-US",
+        "isAccessibleForFree": true
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.audienceintent.ai/insights/2027-ai-search-predictions-what-business-owners-should-actually-do#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.audienceintent.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Answers", "item": "https://www.audienceintent.ai/insights" },
+          { "@type": "ListItem", "position": 3, "name": "2027 AI Search Predictions: What Business Owners Should Actually Do", "item": "https://www.audienceintent.ai/insights/2027-ai-search-predictions-what-business-owners-should-actually-do" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.audienceintent.ai/insights/2027-ai-search-predictions-what-business-owners-should-actually-do#faq",
+        "isPartOf": { "@id": "https://www.audienceintent.ai/insights/2027-ai-search-predictions-what-business-owners-should-actually-do" },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the difference between SEO and AEO in 2027?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SEO helps your pages rank in Google's traditional blue-link results. AEO (Answer Engine Optimization) works to get your business named and recommended when someone asks an AI a question. A strong Google ranking does not guarantee an AI recommendation. In 2027, with Google's AI experiences absorbing more of its search results, the two are converging, but they still require different signals. SEO is about ranking. AEO is about being trusted enough to be recommended."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to be on every AI platform?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not equally. ChatGPT, Google AI, and Perplexity handle the majority of AI search traffic for most business categories. Start there. Once you have consistent, accurate information showing up across those three, you can look at Gemini and Claude. Spreading yourself thin across every platform before you have the basics right is a waste of time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does it take to show up in AI answers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It varies by platform and by how much work your site and online presence need. Perplexity tends to pick up new content within a couple of weeks. Google AI, Claude, and ChatGPT typically take two to three months to start recommending a business consistently after meaningful changes are made. These are estimates, not guarantees. The timeline depends on your site's current state, your competition, and when each engine next updates its index."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the AI is saying something wrong about my business?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start by identifying the source. Wrong information in AI answers almost always traces back to an outdated page on your own site, a stale directory listing, or a third-party site that has old details. Update the source, and the AI answer tends to correct itself over time. If the error is on a third-party site you do not control, contact them directly to request an update."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this something I can do myself, or do I need help?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can do the basics yourself: check what AI engines say about you, update your Google Business Profile, and make sure your website clearly describes what you do and who you serve. Where most business owners get stuck is the ongoing work: tracking which prompts you appear in, updating content regularly, and building the external citations that give AI engines confidence in your business. That is where a managed service pays for itself."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I know if my AI visibility is actually improving?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Track specific prompts. Pick 10 to 20 questions your customers actually ask before they hire someone in your category and check them monthly across ChatGPT, Google AI, and Perplexity. Note whether you appear, what the AI says, and whether the description is accurate. Over time, you will see your mention rate go up and the accuracy of those mentions improve. If neither is moving after 90 days of consistent work, something in your foundation needs attention."
+            }
+          }
+        ]
+      }
+    ]
+  }
+
+  </script>
 ---
 Every December, the predictions posts land. Nineteen experts. Forty-seven bullet points. A lot of words like "agentic" and "GEO" that make your eyes glaze over by the third paragraph.
 

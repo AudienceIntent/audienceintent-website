@@ -264,8 +264,6 @@ From today, any AudienceIntent client who needs branding, a new website or a bra
 
 Why team up? Because a business needs two things to win new customers today. It needs a brand that looks premium and makes the right people trust it. And it needs to show up when those people ask ChatGPT, Claude, Gemini, Google AI or Perplexity who to choose. Monica handles the first. We handle the second.
 
-![Monica Galvis, founder of mgcreative](/images/uploads/mgcreative-monica-galvis.jpg)
-
 > "[PLACEHOLDER QUOTE: Monica Galvis on why she chose AudienceIntent as the AEO partner for her clients.]"
 
 **Monica Galvis, Founder, mgcreative**
@@ -285,6 +283,8 @@ Branding and website design isn't what we do. We do one thing: [get your busines
 ## About mgcreative
 
 [mgcreative](https://madebymgcreative.com/) is a boutique brand and Showit website design studio founded by **Monica Galvis**. The studio works remotely with service-based businesses worldwide, from creatives and coaches to coffee brands and sports clubs.
+
+![Monica Galvis, founder of mgcreative](/images/uploads/mgcreative-monica-galvis.jpg)
 
 Monica started her career in marketing, working across branding, sales and digital strategy for startups and corporate teams. She started freelancing in 2018, and that work became mgcreative. Today she describes herself as part strategist, part creative director and full growth partner. She brings 15 years of marketing know-how to every project.
 

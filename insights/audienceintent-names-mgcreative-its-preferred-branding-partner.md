@@ -258,6 +258,8 @@ schema: >-
 
   </script>
 ---
+
+![AudienceIntent Names mgcreative Its Preferred Branding Partner](/images/uploads/ai-x-mgcreative-thumbnail.jpg)
 We've got some news to share. [mgcreative](https://madebymgcreative.com/) is now AudienceIntent's Preferred Branding Partner.
 
 From today, any AudienceIntent client who needs branding, a new website or a brand refresh gets referred to Monica Galvis and her team at mgcreative. And it works both ways. AudienceIntent is now the preferred AEO (Answer Engine Optimization) partner for mgcreative's clients.

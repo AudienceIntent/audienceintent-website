@@ -204,6 +204,50 @@ The answer matters because AEO decisions compound. A content structure built on 
 
 Kevin Bovett's full professional background and credentials are available on the [AudienceIntent About page](https://www.audienceintent.ai/about).
 
+## How the training shows up in client work
+
+### Rethinking visibility
+
+Your customers ask AI tools questions about businesses like yours. We track whether those tools name you or pick a competitor. Your kickoff call covers your services, areas, best customers, and competitors. That shapes the prompts we track daily. Your starting visibility score becomes the number we judge our work against.
+
+### AEO foundation
+
+Your site needs to let AI crawlers read the pages that count. We check robots.txt, firewall rules, and bot settings. We also work on schema, sitemaps, and your Google Business Profile. Your business details are checked across your website and main listings. On Pro, your team implements our page-by-page audit.
+
+### Planning content
+
+Your content plan starts with customer question research, not article titles. We use that research to build your prompt library and plan your first 90 days. You get new articles in your voice each month. Important older pages get updated too. Weekly reports help guide changes as the work moves forward.
+
+### Optimizing for AI citations
+
+Your citation work includes crawler fixes, schema, internal links, and content answering customer questions. We also check titles, descriptions, headings, and image alt text. For Vault Metal, the work included fixing AI crawlability and writing around customer questions. It also included Google Business Profile updates and consistent business details across major profiles.
+
+### Measuring what matters
+
+Your weekly report shows share of voice, visibility score, mentions, and citations. It includes competitor rankings and every tracked prompt where you appear. We review gaps where competitors get named and you do not. Your day 90 review compares your starting score with current visibility and sets the next month's plan.
+
+## Questions to ask any AEO provider
+
+### What will you work on each month?
+
+Look for a clear list of work, not just a promised outcome. Our monthly work covers crawler checks, brand fixes, question research, and content. You also get older page updates, visibility reporting, and competitor tracking. Ask who handles implementation, especially when your own team is involved.
+
+### Which questions and AI tools will you track?
+
+A good answer names the prompts, platforms, and competitors being tracked. We track customer prompts daily and report weekly. Your standard plan covers ChatGPT, Google AI, and Perplexity. Pro also covers Claude and Gemini. Your report shows where you appear and who gets picked instead.
+
+### How will you show whether things are changing?
+
+Ask to see how your starting position will be recorded. We record your day 1 visibility score before comparing it with later results. Your reports include mentions, citations, share of voice, and competitor rankings. You should know which prompts are being measured, not just receive a summary.
+
+### Can you guarantee a specific AI recommendation?
+
+A good answer does not promise a specific placement. Nobody can guarantee your business will appear in a particular AI answer. Every site is different. AI tools need to find, read, and trust before recommending. We promise the work, done properly each month, and an honest report.
+
+### Who can I talk to about the work?
+
+You should know who you can speak with and how. We provide your own Slack channel and a monthly progress call. Pro includes calls every two weeks. You have a real person to talk to about progress, reports, and the work ahead. No chatbots.
+
 ## Frequently Asked Questions
 
 ### What is the HubSpot Academy AEO Fundamentals Certification?

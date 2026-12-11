@@ -180,6 +180,20 @@ Ninety days earlier, Vault Metal was nearly invisible to AI. Over those 90 days,
 
 **What it cannot show:** A business can appear in hundreds of answers without reaching hundreds of different people. These counts do not tell us how many people visited, called or bought. We changed several things at once, so the comparison cannot tell us which change made the difference.
 
+## What you can copy from this
+
+### Open your site to AI crawlers
+
+Start this week by asking whoever manages your website to check crawler settings. Ask them to review your robots.txt file, firewall, and bot settings. The goal is simple: AI crawlers can read the pages that count. Include your service pages and important older pages in that check. Ask for any blocks to be fixed, not just listed. Have your sitemap checked and submitted to Google and Bing. If you manage the site yourself, start with those same checks. This is part of the work we did for Vault Metal.
+
+### Answer the questions customers already ask
+
+Write down the questions your customers ask about your services and areas. Use those questions to shape what you publish on your website. Pick a question you can answer clearly in your own voice. Write an article around it, with a heading that matches the question. Then review an older page that covers the same subject. Update that page so it answers the customer's question directly. Make this your content task for the week, rather than starting from scratch. Vault Metal's content was built around real customer questions, too.
+
+### Make your business details match everywhere
+
+Check your business name, address, and phone number on your website. Compare those details with your Google Business Profile and major social profiles. Note any differences, then correct them wherever you manage the profile. Ask your website manager to check the details in your schema, too. Review your Google Business Profile as part of the same task. Keep your website, profile, and main listings consistent as you make changes. This was another part of the work behind Vault Metal's case. You can start these checks this week without promising yourself a particular AI result.
+
 ## Why This Matters for Your Business
 
 Every mention and citation is a moment where an AI chose to name Vault Metal instead of a competitor. That's not something you can buy with an ad. It's something you earn by making sure AI platforms have enough accurate, credible information about your business to include you in the answer.

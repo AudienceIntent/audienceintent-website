@@ -51,17 +51,21 @@ for (const h of [en, es, art, icons, big]) assert.strictEqual(processHtml(h), h,
 console.log('postprocess-html.test.js: all checks passed');
 
 // Content-to-code: no transcript copy in JSON-LD when it is on the page,
-// slim Organization off the homepage, no twitter:* that repeat og:*
+// slim Organization off the homepage, twitter:* always present
 const ORG = '{"@type":["Organization","ProfessionalService"],"@id":"https://www.audienceintent.ai/#organization","name":"AudienceIntent","url":"https://www.audienceintent.ai/","logo":"L","sameAs":["x"],"address":{"@type":"PostalAddress"}}';
 const vpage = (canonical) => `<!DOCTYPE html><html lang="en"><head><title>V</title><link rel="canonical" href="${canonical}">
-<meta property="og:title" content="V"><meta name="twitter:title" content="V"><meta property="og:image" content="I"><meta name="twitter:image" content="J">
+<meta property="og:title" content="V"><meta name="twitter:title" content="V"><meta property="og:description" content="D"><meta property="og:image" content="I"><meta name="twitter:image" content="J">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[${ORG},{"@type":"VideoObject","@id":"${canonical}#video","name":"V","transcript":"words"}]}</script>
 </head><body><h1>V</h1><details class="transcript"><p>words</p></details></body></html>`;
 const v = processHtml(vpage('https://www.audienceintent.ai/videos/x/'));
 const vn = ld(v);
 assert.ok(!('transcript' in vn.find((n) => n['@type'] === 'VideoObject')), 'visible transcript is not repeated in JSON-LD');
 assert.deepStrictEqual(Object.keys(vn.find((n) => n['@id'].endsWith('/#organization'))), ['@type', '@id', 'name', 'url', 'logo'], 'Organization slimmed off the homepage');
-assert.ok(!/twitter:title/.test(v) && /twitter:image/.test(v), 'twitter:* dropped only when it repeats og:*');
+assert.ok(/name="twitter:title" content="V"/.test(v), 'twitter:title kept even when it repeats og:title');
+assert.ok(/name="twitter:image" content="J"/.test(v), 'existing twitter:image untouched');
+assert.ok(/name="twitter:description" content="D"/.test(v), 'missing twitter:description filled from og:description');
+assert.ok(/name="twitter:card" content="summary_large_image"/.test(v), 'twitter:card added');
+assert.strictEqual((processHtml(v).match(/name="twitter:/g) || []).length, 4, 'twitter fill adds no duplicates on a second run');
 const h = ld(processHtml(vpage('https://www.audienceintent.ai/')));
 assert.ok(h.find((n) => n['@id'].endsWith('/#organization')).sameAs, 'homepage keeps the full Organization');
 console.log('postprocess-html.test.js: content-to-code checks passed');

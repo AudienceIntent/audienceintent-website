@@ -581,15 +581,20 @@ function addToc(html) {
   return html.slice(0, start) + body + html.slice(end);
 }
 
-// 7. twitter:title/description/image that only repeat og:* (X reads og:* as a
-//    fallback), so they are markup weight with no effect.
-function dropTwitterDupes(html) {
+// 7. twitter:card/title/description/image on every page. X can fall back to
+//    og:*, but audit tools (Searchable) flag pages without twitter:* tags, so
+//    fill any missing one from its og:* twin. Never remove them.
+function ensureTwitterMeta(html) {
+  const c = (t) => (t.match(/\scontent="([^"]*)"/i) || [])[1];
   for (const k of ['title', 'description', 'image']) {
+    if (new RegExp(`<meta\\b[^>]*name="twitter:${k}"`, 'i').test(html)) continue;
     const og = html.match(new RegExp(`<meta\\b[^>]*property="og:${k}"[^>]*>`, 'i'));
-    const tw = html.match(new RegExp(`<meta\\b[^>]*name="twitter:${k}"[^>]*>\\s*`, 'i'));
-    if (!og || !tw) continue;
-    const c = (t) => (t.match(/\scontent="([^"]*)"/i) || [])[1];
-    if (c(og[0]) !== undefined && c(og[0]) === c(tw[0])) html = html.replace(tw[0], '');
+    if (!og || c(og[0]) === undefined) continue;
+    html = html.replace(og[0], `${og[0]}\n<meta name="twitter:${k}" content="${c(og[0])}">`);
+  }
+  if (!/<meta\b[^>]*name="twitter:card"/i.test(html) && /<meta\b[^>]*name="twitter:(title|image)"/i.test(html)) {
+    const card = /name="twitter:image"/i.test(html) ? 'summary_large_image' : 'summary';
+    html = html.replace(/<meta\b[^>]*name="twitter:(title|image)"[^>]*>/i, (m) => `<meta name="twitter:card" content="${card}">\n${m}`);
   }
   return html;
 }
@@ -601,7 +606,7 @@ function processHtml(html, ctx) {
   h = addToc(h);
   h = fixSchema(h);
   h = fixImages(h);
-  h = dropTwitterDupes(h);
+  h = ensureTwitterMeta(h);
   h = reorder(h, 'meta', META_FIRST, ['content']);
   h = reorder(h, 'link', LINK_FIRST, []);
   h = externalizeStyles(h, ctx);

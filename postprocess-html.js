@@ -232,9 +232,11 @@ function breadcrumbsFor(canonical, html) {
   const es = u.pathname === '/es' || u.pathname.startsWith('/es/');
   const home = es ? ['Inicio', SITE + '/es/'] : ['Home', SITE + '/'];
   const segs = u.pathname.replace(/^\/es(\/|$)/, '/').split('/').filter(Boolean);
-  // A homepage has no trail: the EN home gets none (a one-item list reads as
-  // incomplete), the ES home sits one level under the EN home.
-  if (!segs.length) return es ? [['Home', SITE + '/'], ['Español', SITE + '/es/']] : [];
+  // A one-item list reads as incomplete, so homepages get a 2-item trail;
+  // the ES home sits one level under the EN home.
+  // Searchable wants >= 2 items, so the EN home is Home > AI Recommended
+  // (the service the page sells, anchored at its How it works section).
+  if (!segs.length) return es ? [['Home', SITE + '/'], ['Español', SITE + '/es/']] : [['Home', SITE + '/'], ['AI Recommended', SITE + '/#how']];
   const h1 = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
   const titleTag = html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i);
   let name = h1 ? textOf(h1[1]) : '';
@@ -376,6 +378,25 @@ function fixSchema(html) {
     }
   }
 
+  // Content-to-code: drop JSON-LD that only repeats what the page already
+  // shows or what another page defines in full.
+  const homeLike = /^https:\/\/www\.audienceintent\.ai\/(es\/)?$/.test(canonical);
+  for (const b of blocks) {
+    for (const n of nodesOf(b.obj)) {
+      // the transcript is on the page in full (details.transcript)
+      if (typesOf(n).includes('VideoObject') && n.transcript && /<details\b[^>]*class="transcript"/i.test(html)) { delete n.transcript; b.changed = true; }
+      // the Organization is defined in full on the homepage; other pages keep
+      // the core identity and point to it by @id
+      if (!homeLike && n['@id'] === ORG_ID && typesOf(n).includes('Organization')) {
+        const keep = ['@type', '@id', 'name', 'url', 'logo'];
+        if (Object.keys(n).some((k) => !keep.includes(k))) {
+          for (const k of Object.keys(n)) if (!keep.includes(k)) delete n[k];
+          b.changed = true;
+        }
+      }
+    }
+  }
+
   let out = html;
   for (const b of blocks.slice().reverse()) {
     // every block is written minified (whitespace in JSON-LD is markup weight)
@@ -499,7 +520,7 @@ function externalizeScripts(html, ctx) {
   const bodyStart = html.search(/<body\b/i);
   if (bodyStart === -1) return html;
   const body = html.slice(bodyStart).replace(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi, (full, attrs, js) => {
-    if (/\b(src|id|type)\s*=/i.test(attrs) || js.length < 1500) return full;
+    if (/\b(src|id|type)\s*=/i.test(attrs) || js.length < 400) return full;
     return `<script src="${genFile(ctx, 'js', js.trim() + '\n')}"${attrs}></script>`;
   });
   return html.slice(0, bodyStart) + body;
@@ -560,6 +581,19 @@ function addToc(html) {
   return html.slice(0, start) + body + html.slice(end);
 }
 
+// 7. twitter:title/description/image that only repeat og:* (X reads og:* as a
+//    fallback), so they are markup weight with no effect.
+function dropTwitterDupes(html) {
+  for (const k of ['title', 'description', 'image']) {
+    const og = html.match(new RegExp(`<meta\\b[^>]*property="og:${k}"[^>]*>`, 'i'));
+    const tw = html.match(new RegExp(`<meta\\b[^>]*name="twitter:${k}"[^>]*>\\s*`, 'i'));
+    if (!og || !tw) continue;
+    const c = (t) => (t.match(/\scontent="([^"]*)"/i) || [])[1];
+    if (c(og[0]) !== undefined && c(og[0]) === c(tw[0])) html = html.replace(tw[0], '');
+  }
+  return html;
+}
+
 function processHtml(html, ctx) {
   const standalone = !ctx;
   ctx = ctx || newCtx();
@@ -567,6 +601,7 @@ function processHtml(html, ctx) {
   h = addToc(h);
   h = fixSchema(h);
   h = fixImages(h);
+  h = dropTwitterDupes(h);
   h = reorder(h, 'meta', META_FIRST, ['content']);
   h = reorder(h, 'link', LINK_FIRST, []);
   h = externalizeStyles(h, ctx);

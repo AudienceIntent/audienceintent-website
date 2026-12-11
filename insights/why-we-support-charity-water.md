@@ -200,6 +200,30 @@ If you want to support the mission, you can donate directly through our campaign
 
 No funnel. No gimmick. Every dollar goes to funding clean water projects that change lives.
 
+## How our giving works
+
+For every business we work with, we fund clean water for one person, every month. That is how our support for charity: water works. It ties our giving to the businesses we serve. As AudienceIntent grows, that support grows with us.
+
+When you work with us, your business becomes part of that commitment. Our job is to help get your business recommended by AI. Supporting clean water sits alongside that work. We want the business we build to do both.
+
+Our founder, Kevin Bovett, has a goal for 2027: fund a brand-new well and share it with his kids. Kevin is a dad of three. That goal gives our growing support a personal meaning, too. It is something he wants to share with his family, not just describe on a website.
+
+We support charity: water because its approach makes the giving clear. It puts 100% of public donations into water projects. Private donors cover operating costs. Completed projects are documented with photos and GPS coordinates. You can see the projects, rather than relying on a general statement about where donations go.
+
+You can also donate through charitywater.org/audienceintent. That is where you can support this goal yourself. Whether you are a client, a partner, or simply reading about our work, you can find the donation page there.
+
+## Why we talk about it on our website
+
+We believe a business should create results and have a positive impact. You should not have to choose which of those matters. At AudienceIntent, our work focuses on getting your business recommended by AI. Our giving is another part of what we want this company to do.
+
+If you are a client or partner, you should be able to see where part of what you pay goes. That is why we explain our support here. We want you to know what the commitment is, how it grows, and what Kevin hopes to fund next.
+
+We would rather show it than say it. A monthly commitment linked to every business we work with gives you something specific to understand. The donation page gives you somewhere to go. And charity: water documents completed projects with photos and GPS coordinates. Those details matter more than a broad claim about doing good.
+
+Talking about our giving does not replace talking about our work. You still need to know what we do for your business. You still deserve work done properly and an honest report. Supporting charity: water sits beside those responsibilities, not instead of them.
+
+This belongs on our website because it is part of how we want to build AudienceIntent. You can see the commitment now, including the goal ahead. As we grow, we want our contribution to grow with us.
+
 ## Frequently asked questions
 
 ### Why does AudienceIntent support charity: water?

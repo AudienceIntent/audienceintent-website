@@ -10,9 +10,9 @@ const page = (canonical, lang, body, head = '') => `<!DOCTYPE html><html lang="$
 const ld = (html) => [...html.matchAll(/<script\b[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/g)].flatMap((m) => JSON.parse(m[1])['@graph']);
 const crumbs = (html) => ld(html).filter((n) => n['@type'] === 'BreadcrumbList');
 
-// Breadcrumbs: no one-item trail on the EN homepage, a 2-item trail on /es/
+// Breadcrumbs: 2-item trails on both homepages (Searchable wants >= 2 items)
 const en = processHtml(page('https://www.audienceintent.ai/', 'en', '<h1>Home</h1>'));
-assert.strictEqual(crumbs(en).length, 0, 'EN homepage has no BreadcrumbList');
+assert.deepStrictEqual(crumbs(en)[0].itemListElement.map((i) => i.item), ['https://www.audienceintent.ai/', 'https://www.audienceintent.ai/#how'], 'EN homepage: Home > AI Recommended');
 const es = processHtml(page('https://www.audienceintent.ai/es/', 'es', '<h1>Inicio</h1>'));
 assert.deepStrictEqual(crumbs(es)[0].itemListElement.map((i) => i.item), ['https://www.audienceintent.ai/', 'https://www.audienceintent.ai/es/']);
 const about = processHtml(page('https://www.audienceintent.ai/about', 'en', '<h1>About</h1>'));
@@ -49,3 +49,19 @@ assert.ok(/<script src="\/assets\/gen\/[0-9a-f]{10}\.js"><\/script>/.test(big), 
 // Idempotent
 for (const h of [en, es, art, icons, big]) assert.strictEqual(processHtml(h), h, 'second run changes nothing');
 console.log('postprocess-html.test.js: all checks passed');
+
+// Content-to-code: no transcript copy in JSON-LD when it is on the page,
+// slim Organization off the homepage, no twitter:* that repeat og:*
+const ORG = '{"@type":["Organization","ProfessionalService"],"@id":"https://www.audienceintent.ai/#organization","name":"AudienceIntent","url":"https://www.audienceintent.ai/","logo":"L","sameAs":["x"],"address":{"@type":"PostalAddress"}}';
+const vpage = (canonical) => `<!DOCTYPE html><html lang="en"><head><title>V</title><link rel="canonical" href="${canonical}">
+<meta property="og:title" content="V"><meta name="twitter:title" content="V"><meta property="og:image" content="I"><meta name="twitter:image" content="J">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[${ORG},{"@type":"VideoObject","@id":"${canonical}#video","name":"V","transcript":"words"}]}</script>
+</head><body><h1>V</h1><details class="transcript"><p>words</p></details></body></html>`;
+const v = processHtml(vpage('https://www.audienceintent.ai/videos/x/'));
+const vn = ld(v);
+assert.ok(!('transcript' in vn.find((n) => n['@type'] === 'VideoObject')), 'visible transcript is not repeated in JSON-LD');
+assert.deepStrictEqual(Object.keys(vn.find((n) => n['@id'].endsWith('/#organization'))), ['@type', '@id', 'name', 'url', 'logo'], 'Organization slimmed off the homepage');
+assert.ok(!/twitter:title/.test(v) && /twitter:image/.test(v), 'twitter:* dropped only when it repeats og:*');
+const h = ld(processHtml(vpage('https://www.audienceintent.ai/')));
+assert.ok(h.find((n) => n['@id'].endsWith('/#organization')).sameAs, 'homepage keeps the full Organization');
+console.log('postprocess-html.test.js: content-to-code checks passed');

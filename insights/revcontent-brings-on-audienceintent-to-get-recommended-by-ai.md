@@ -269,6 +269,42 @@ RevContent is led by CEO **Richard Marques**, who has been with the company sinc
 
 Want to see where your business stands in AI answers? Check out the [AI Recommended service at audienceintent.ai](https://www.audienceintent.ai).
 
+## How AEO works for a B2B platform
+
+### The questions buyers ask AI when shortlisting a platform
+
+Start with the questions your customers ask before choosing a platform. What do they need? Which options are they comparing? What information would help them make a shortlist? Your customer question research should shape the prompts you track. It should also guide the pages you write and update. AudienceIntent uses that research to build a prompt library. You then have a clear set of questions to work from. Keep the focus on your services and best customers. That gives your content plan a practical starting point.
+
+### Keeping facts consistent across the web
+
+Check what your website says about your business and services. Then check your business profiles and main listings against it. Correct outdated information and make your business details match. Include your name, address, and phone wherever those details appear. Your technical checks matter here, too. Make sure AI crawlers can read the pages that count. Review your robots.txt, firewall, bot settings, schema, and sitemap. AudienceIntent includes these checks and fixes in its work. On Pro, your team implements the page fixes identified through a page-by-page audit.
+
+### Content that answers comparison questions
+
+Use your question research to decide what needs a clear answer. Write content around the comparisons your customers are making. Explain your services using current information from your own business. Keep each page focused on the question it should answer. Update important older pages as well as publishing new articles. Check titles, descriptions, headings, and image alt text during those updates. AudienceIntent creates new articles in your voice and updates existing pages. Your content plan should connect that work to the questions you want to track.
+
+### Tracking against competitors
+
+Track whether AI answers mention your business or recommend a competitor. Look at the results for each prompt, not just the overall score. AudienceIntent tracks daily and reports weekly on mentions, citations, and competitor rankings. Its reports also include share of voice and a visibility score. Use those reports to find questions where competitors appear and you do not. Then review the gaps and decide what needs attention. The work for RevContent will include tracking its AI appearances against competitors, fixing gaps or outdated information, and building recommendation-focused content.
+
+## What other B2B companies can take from this
+
+### Start with a baseline you can check again
+
+Before changing pages, record how your business appears in AI answers. Choose prompts based on your services, best customers, and competitors. AudienceIntent records a visibility score when daily tracking begins. That starting point gives you something specific to review later. Keep the prompts visible in your reporting, alongside mentions and citations. Ask which questions name you and which name someone else. You need that detail to decide where to focus your work. Review your starting position alongside later results, rather than relying on an isolated answer.
+
+### Give your team a clear monthly workload
+
+Turn the findings into work your team can follow each month. Identify crawler problems, incorrect details, missing answers, and older pages needing updates. Decide who will handle each task before the work starts. AudienceIntent includes new articles, page updates, customer question research, and competitor tracking monthly. Keep those activities connected to what your reports show. When a gap appears, review the relevant content and business information. You can then agree on the next changes. Use your progress calls to discuss the work and the findings together.
+
+### Ask for evidence and a person to talk to
+
+Ask to see the prompts behind your reports and competitor rankings. Review where your business gets mentioned and which pages receive citations. You should also have someone to discuss those findings with. AudienceIntent provides a monthly progress call and your own Slack channel. Pro includes calls every two weeks. There are no chatbots handling those conversations. Use that time to ask about gaps, updates, and the next priorities. Keep the discussion tied to the work completed and the changes visible in your reports, including questions that still need attention.
+
+### Set expectations around the work, not a guaranteed answer
+
+Nobody can guarantee your business will appear in a specific AI answer. Ask instead what work will happen and how it gets reported. AudienceIntent promises properly completed monthly work and an honest report. Every site is different, so keep reviewing your own starting point. Continue checking your content, business details, and competitor gaps. If you want a starting check, AudienceIntent offers a [Free AI Check](https://report.audienceintent.ai/). It shows whether AI names your business or a competitor. It also lists what to fix, takes about two minutes, and requires no signup.
+
 ## Frequently Asked Questions
 
 ### What is RevContent?

@@ -1,7 +1,7 @@
 ---
 title: AudienceIntent Names mgcreative Its Preferred Branding Partner
 meta_title: AudienceIntent Names mgcreative Preferred Branding Partner
-date: 2026-12-11T09:00:00.000-05:00
+date: 2026-12-12T09:00:00.000-05:00
 category: Company News
 author: Kevin Bovett - AudienceIntent
 description: mgcreative is now AudienceIntent's Preferred Branding Partner, and AudienceIntent is the preferred AEO partner for mgcreative clients. Here's what it means.
@@ -71,7 +71,7 @@ schema: >-
         "@type": "Person",
         "@id": "https://madebymgcreative.com/#monica-galvis",
         "name": "Monica Galvis",
-        "jobTitle": "Founder",
+        "jobTitle": "Founder & Creative Director",
         "worksFor": {
           "@id": "https://madebymgcreative.com/#organization"
         },
@@ -101,8 +101,8 @@ schema: >-
         "breadcrumb": {
           "@id": "https://www.audienceintent.ai/insights/audienceintent-names-mgcreative-its-preferred-branding-partner#breadcrumb"
         },
-        "datePublished": "2026-12-11",
-        "dateModified": "2026-12-11",
+        "datePublished": "2026-12-12",
+        "dateModified": "2026-12-12",
         "inLanguage": "en-US"
       },
       {
@@ -141,8 +141,8 @@ schema: >-
           "@id": "https://www.audienceintent.ai/insights/audienceintent-names-mgcreative-its-preferred-branding-partner#primaryimage"
         },
         "thumbnailUrl": "https://www.audienceintent.ai/images/uploads/ai-x-mgcreative-thumbnail.jpg",
-        "datePublished": "2026-12-11",
-        "dateModified": "2026-12-11",
+        "datePublished": "2026-12-12",
+        "dateModified": "2026-12-12",
         "author": {
           "@id": "https://www.audienceintent.ai/about#kevin-bovett"
         },
@@ -258,21 +258,21 @@ schema: >-
 
   </script>
 ---
-
 ![AudienceIntent Names mgcreative Its Preferred Branding Partner](/images/uploads/ai-x-mgcreative-thumbnail.jpg)
+
 We've got some news to share. [mgcreative](https://madebymgcreative.com/) is now AudienceIntent's Preferred Branding Partner.
 
 From today, any AudienceIntent client who needs branding, a new website or a brand refresh gets referred to Monica Galvis and her team at mgcreative. And it works both ways. AudienceIntent is now the preferred AEO (Answer Engine Optimization) partner for mgcreative's clients.
 
 Why team up? Because a business needs two things to win new customers today. It needs a brand that looks premium and makes the right people trust it. And it needs to show up when those people ask ChatGPT, Claude, Gemini, Google AI or Perplexity who to choose. Monica handles the first. We handle the second.
 
-> "[PLACEHOLDER QUOTE: Monica Galvis on why she chose AudienceIntent as the AEO partner for her clients.]"
+> "Almost every client I work with asks me about AI now. They want to know how it's changed the way people find their business, and how to make sure they don't get left behind. I can build them a brand that captures their vision. But I wanted a partner I trust to make sure that brand actually gets found, with the level of service I'd expect. That's AudienceIntent. I've known the team for years, and I recommend them to my clients without a second thought."
 
-**Monica Galvis, Founder, mgcreative**
+**Monica Galvis, Founder & Creative Director, mgcreative**
 
-> "[PLACEHOLDER QUOTE: Kevin Bovett on why AudienceIntent refers clients to mgcreative for branding.]"
+> "Our job is getting brands recommended by AI. But the brands that win at the top end already look and feel the part. Monica is who I trust for that. I've known her for years and worked with her on plenty of projects myself. Her work is the best I've seen. If you're a premium brand in fashion, beauty, wellness, jewelry or hospitality, talk to her."
 
-**Kevin Bovett, Founder & CEO, AudienceIntent**
+**Kevin Bovett, Founder, AudienceIntent**
 
 ## Why a Branding Partner?
 

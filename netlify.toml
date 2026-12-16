@@ -276,6 +276,19 @@
 # it as the per-article template at build time.
 
 # ============================================================
+# PROSPECT PAGES (/for/<slug>)
+# Private, unlisted pages made for one sales prospect: their video,
+# AI Check summary and booking calendar. Served by the internal
+# prospect-video app; noindex.
+# ============================================================
+
+[[redirects]]
+  from   = "/for/*"
+  to     = "https://livebase-production.peter-272.workers.dev/apps/sp-aupscc3ktx3xojjf7frrtf-prod/for/:splat"
+  status = 200
+  force  = true
+
+# ============================================================
 # NETLIFY IDENTITY
 # ============================================================
 
@@ -590,3 +603,9 @@
   for = "/ffp-social/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow, noarchive"
+
+[[headers]]
+  for = "/for/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"

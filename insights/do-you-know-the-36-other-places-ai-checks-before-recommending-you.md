@@ -219,7 +219,7 @@ schema: >-
         "@type": "Person",
         "@id": "https://www.audienceintent.ai/about#kevin-bovett",
         "name": "Kevin Bovett",
-        "jobTitle": "Founder & CEO",
+        "jobTitle": "Founder",
         "worksFor": {
           "@id": "https://www.audienceintent.ai/#organization"
         },

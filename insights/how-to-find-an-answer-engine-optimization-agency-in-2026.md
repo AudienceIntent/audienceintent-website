@@ -348,7 +348,7 @@ Business owners do not need a dashboard full of confetti. They need to know what
 
 > “The measurement framework exists because visibility without measurement is guesswork.”
 
-Kevin Bovett, Founder & CEO, AudienceIntent · [How AudienceIntent Measures AI Visibility: Every Metric, Score, and Attribution Model Explained](https://www.audienceintent.ai/insights/how-audienceintent-measures-ai-visibility-every-metric-score-and-attribution-model-explained)
+Kevin Bovett, Founder, AudienceIntent · [How AudienceIntent Measures AI Visibility: Every Metric, Score, and Attribution Model Explained](https://www.audienceintent.ai/insights/how-audienceintent-measures-ai-visibility-every-metric-score-and-attribution-model-explained)
 
 ## What Results Should Look Like in the First 90 Days
 

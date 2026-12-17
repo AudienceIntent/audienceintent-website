@@ -2508,7 +2508,7 @@ Business owners do not need a dashboard full of confetti. They need to know what
 
 > “The measurement framework exists because visibility without measurement is guesswork.”
 
-Kevin Bovett, Founder & CEO, AudienceIntent · [How AudienceIntent Measures AI Visibility: Every Metric, Score, and Attribution Model Explained](https://www.audienceintent.ai/insights/how-audienceintent-measures-ai-visibility-every-metric-score-and-attribution-model-explained)
+Kevin Bovett, Founder, AudienceIntent · [How AudienceIntent Measures AI Visibility: Every Metric, Score, and Attribution Model Explained](https://www.audienceintent.ai/insights/how-audienceintent-measures-ai-visibility-every-metric-score-and-attribution-model-explained)
 
 #### What Results Should Look Like in the First 90 Days
 
@@ -4883,7 +4883,7 @@ This curriculum addresses that gap directly. It covers the citation logic that a
 
 > “We're sharing this not to wave a badge around, but because the training itself changed how we work.”
 
-Kevin Bovett, Founder & CEO, AudienceIntent; HubSpot Academy AEO Fundamentals certified · [Kevin on completing Searchable’s training](https://www.audienceintent.ai/insights/were-now-a-searchable-certified-agency-partner-heres-what-that-actually-means-for-your-ai-search-strategy/)
+Kevin Bovett, Founder, AudienceIntent; HubSpot Academy AEO Fundamentals certified · [Kevin on completing Searchable’s training](https://www.audienceintent.ai/insights/were-now-a-searchable-certified-agency-partner-heres-what-that-actually-means-for-your-ai-search-strategy/)
 
 Kevin was describing the Searchable training he completed. HubSpot’s separate AEO Fundamentals credential is linked above.
 
@@ -5648,7 +5648,7 @@ Start by finding out where you stand. Before you rewrite a single post, check wh
 
 #### About the author
 
-**Kevin Bovett** is the Founder & CEO of [AudienceIntent](https://audienceintent.ai), a managed AEO service based in Wellington, Florida, that gets businesses recommended by ChatGPT, Google AI and Perplexity. Before starting AudienceIntent, Kevin worked with Red Bull, the New York Red Bulls, Newsmax and JPMorgan Chase. He's a two-time graduate of Searchable's AI Search Accelerator and holds HubSpot's AEO Fundamentals Certification. Connect with him on [LinkedIn](https://www.linkedin.com/in/kevinbovett).
+**Kevin Bovett** is the Founder of [AudienceIntent](https://audienceintent.ai), a managed AEO service based in Wellington, Florida, that gets businesses recommended by ChatGPT, Google AI and Perplexity. Before starting AudienceIntent, Kevin worked with Red Bull, the New York Red Bulls, Newsmax and JPMorgan Chase. He's a two-time graduate of Searchable's AI Search Accelerator and holds HubSpot's AEO Fundamentals Certification. Connect with him on [LinkedIn](https://www.linkedin.com/in/kevinbovett).
 
 #### Sources
 - [GEO: Generative Engine Optimization (Aggarwal et al., KDD 2024)](https://arxiv.org/abs/2311.09735)
@@ -6123,7 +6123,7 @@ Our job is to make sure RevContent is in that answer, and that what the AI says 
 
 > "I've known RevContent for years, so getting to work with them is a big deal for us. Native advertising is a crowded market, and these days a lot of publishers and advertisers ask AI which platform to go with before they ever reach out. We want to make sure RevContent shows up in those answers, and that what's being said about them is accurate, current, and shows why they're a great choice."
 
-**Kevin Bovett, Founder & CEO, AudienceIntent**
+**Kevin Bovett, Founder, AudienceIntent**
 
 #### Why This Matters for Native Advertising
 

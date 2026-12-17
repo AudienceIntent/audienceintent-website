@@ -178,7 +178,7 @@ This curriculum addresses that gap directly. It covers the citation logic that a
 
 > “We're sharing this not to wave a badge around, but because the training itself changed how we work.”
 
-Kevin Bovett, Founder & CEO, AudienceIntent; HubSpot Academy AEO Fundamentals certified · [Kevin on completing Searchable’s training](https://www.audienceintent.ai/insights/were-now-a-searchable-certified-agency-partner-heres-what-that-actually-means-for-your-ai-search-strategy/)
+Kevin Bovett, Founder, AudienceIntent; HubSpot Academy AEO Fundamentals certified · [Kevin on completing Searchable’s training](https://www.audienceintent.ai/insights/were-now-a-searchable-certified-agency-partner-heres-what-that-actually-means-for-your-ai-search-strategy/)
 
 Kevin was describing the Searchable training he completed. HubSpot’s separate AEO Fundamentals credential is linked above.
 

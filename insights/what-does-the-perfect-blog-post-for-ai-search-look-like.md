@@ -354,7 +354,7 @@ Start by finding out where you stand. Before you rewrite a single post, check wh
 
 ## About the author
 
-**Kevin Bovett** is the Founder & CEO of [AudienceIntent](https://audienceintent.ai), a managed AEO service based in Wellington, Florida, that gets businesses recommended by ChatGPT, Google AI and Perplexity. Before starting AudienceIntent, Kevin worked with Red Bull, the New York Red Bulls, Newsmax and JPMorgan Chase. He's a two-time graduate of Searchable's AI Search Accelerator and holds HubSpot's AEO Fundamentals Certification. Connect with him on [LinkedIn](https://www.linkedin.com/in/kevinbovett).
+**Kevin Bovett** is the Founder of [AudienceIntent](https://audienceintent.ai), a managed AEO service based in Wellington, Florida, that gets businesses recommended by ChatGPT, Google AI and Perplexity. Before starting AudienceIntent, Kevin worked with Red Bull, the New York Red Bulls, Newsmax and JPMorgan Chase. He's a two-time graduate of Searchable's AI Search Accelerator and holds HubSpot's AEO Fundamentals Certification. Connect with him on [LinkedIn](https://www.linkedin.com/in/kevinbovett).
 
 ## Sources
 

@@ -31,7 +31,7 @@ for (const slug of slugs) {
   assert.strictEqual(art.dateModified.slice(0, 10), upd ? iso(upd[1]) : iso(meta[1]), slug + ': dateModified = shown Updated date');
   assert.ok(!graph.some((n) => n['@id'] === ORG_ID), slug + ': Organization defined once (by the template), not again here');
   assert.ok(!raw.includes('logo-black.png'), slug + ': no logo-black Organization copy');
-  assert.ok(!/Founder (&|and) CEO/.test(raw), slug + ': jobTitle Founder');
+  assert.ok(!/Founder (&|&amp;|and) CEO/i.test(html), slug + ': Kevin is Founder, never CEO (schema and text)');
   const body = html.replace(/<script[\s\S]*?<\/script>/g, '');
   assert.ok(!/\\[\[\]]/.test(body), slug + ': no visible backslash before brackets');
   assert.ok(!/™|&trade;/.test(html), slug + ': no TM symbol');
@@ -40,5 +40,6 @@ for (const slug of slugs) {
   assert.ok(full.includes('URL: https://www.audienceintent.ai/insights/' + slug), slug + ': in llms-full.txt');
 }
 assert.ok(!/™/.test(llms + full), 'llms files: no TM symbol');
+assert.ok(!/Founder (&|and) CEO/i.test(llms + full), 'llms files: Founder, never CEO');
 assert.ok(llms.includes('## AEO video answers'), 'videos still appended to llms.txt');
 console.log('article-schema.test.js: all checks passed');

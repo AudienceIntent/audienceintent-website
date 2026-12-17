@@ -1,0 +1,86 @@
+{
+  "_note": "Section -> {slug: description}. Articles not listed here go to 'More answers' with their frontmatter description. Read by generate-llms.js on every build.",
+  "Start here": {
+    "what-is-answer-engine-optimization-aeo-the-complete-guide-for-2026": "What AEO (and GEO) is, why it matters, how it works and how to start.",
+    "aeo-vs-seo": "Why AEO and SEO are different, why you can rank #1 on Google and still be missing from AI, and why you need both.",
+    "what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity": "How the AI Recommended service works, what's included, what it costs and what to expect.",
+    "how-much-does-ai-search-visibility-cost": "What AI search visibility costs in 2026, what's included at each level and how AudienceIntent prices it.",
+    "no-one-can-guarantee-youll-be-the-number-1-answer-in-ai-search-heres-what-actually-works": "Why nobody can guarantee the top AI answer, and what actually improves visibility."
+  },
+  "How to get recommended by AI": {
+    "how-to-get-your-business-recommended-by-ai-search-engines": "Step-by-step guide to getting recommended by ChatGPT, Google AI and Perplexity, with notes by platform and business type.",
+    "why-chatgpt-doesnt-recommend-your-business-and-how-to-fix-it": "Why AI skips a business or names a competitor instead, a five-prompt self-test, and what to fix first.",
+    "how-ai-search-engines-like-chatgpt-decide-which-businesses-to-recommend-and-how-to-be-one-of-them": "How AI tools filter businesses and recommend the ones that are easiest to verify.",
+    "do-you-know-the-36-other-places-ai-checks-before-recommending-you": "The 36 types of third-party sources AI checks before recommending a business, and where to start.",
+    "how-to-find-an-answer-engine-optimization-agency-in-2026": "What to look for, and what to avoid, when hiring help with AEO."
+  },
+  "Measuring AI visibility": {
+    "how-to-measure-the-success-of-an-aeo-campaign-metrics-kpis-and-benchmarks-for-2026": "The KPIs, benchmarks and a weekly method for tracking AI mentions, citations and share of voice.",
+    "how-audienceintent-measures-ai-visibility-every-metric-score-and-attribution-model-explained": "Every metric in AudienceIntent's weekly report: visibility score, mentions, citations, sentiment, prompts and attribution.",
+    "are-you-tracking-the-wrong-prompts-how-to-build-an-aeo-prompt-set-that-drives-recommendations": "How to build an AEO prompt set around buying intent: sort informational and high-intent prompts, then keep, rewrite or drop each one."
+  },
+  "Why it matters for your business": {
+    "is-aeo-important-the-numbers-behind-the-ai-search-explosion-you-cant-afford-to-ignore": "Is AEO important? The 2026 numbers: ChatGPT and Google AI usage, falling search clicks, AI referral traffic quality, and how AEO differs from SEO.",
+    "ai-recommended-your-competitor-not-you-heres-the-revenue-math": "The business case: what it costs when AI recommends a competitor, and what waiting six months means.",
+    "if-a-miami-homeowner-asks-ai-who-to-call-for-their-roof-will-your-name-come-up": "A local roofing example of how customers now ask AI who to hire.",
+    "chatgpt-just-launched-business-hub-heres-what-it-means-for-how-customers-find-you": "ChatGPT Business Hub (Nov 2026): what claiming your business in ChatGPT does, what the mentions number means, how to claim it, and why a profile alone won't get you recommended.",
+    "chatgpt-wallet-is-the-signal-every-business-owner-needed-to-see": "ChatGPT Wallet plus Business Hub: AI now finds, picks and pays a business in one chat. What that means for your business and how to get positioned."
+  },
+  "Case studies": {
+    "how-vault-metal-went-from-invisible-in-ai-to-7-808-mentions-in-90-days": "Case study: Vault Metal went from 169 to 7,808 AI mentions and from 3 to 751 citations in 90 days."
+  },
+  "Company news": {
+    "were-now-a-searchable-certified-agency-partner-heres-what-that-actually-means-for-your-ai-search-strategy": "AudienceIntent is a Searchable certified partner: completed the AI Search Accelerator twice (June and October 2026).",
+    "kevin-bovett-earns-hubspot-academy-aeo-fundamentals-certification": "Kevin Bovett earns HubSpot Academy's AEO Fundamentals certification.",
+    "why-we-support-charity-water": "Why AudienceIntent funds clean water through charity: water.",
+    "audienceintent-names-mgcreative-its-preferred-branding-partner": "mgcreative (Monica Galvis) is AudienceIntent's Preferred Branding Partner; AudienceIntent is the preferred AEO partner for mgcreative's clients."
+  },
+  "Optional": {
+    "_links": [
+      [
+        "Facebook",
+        "https://www.facebook.com/audienceintent"
+      ],
+      [
+        "Instagram",
+        "https://www.instagram.com/audienceintent"
+      ],
+      [
+        "Threads",
+        "https://www.threads.com/@audienceintent"
+      ],
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/company/audienceintent/"
+      ],
+      [
+        "YouTube",
+        "https://www.youtube.com/@audienceintent"
+      ],
+      [
+        "TikTok",
+        "https://www.tiktok.com/@audienceintent"
+      ],
+      [
+        "X",
+        "https://x.com/audienceintentx"
+      ],
+      [
+        "Clutch profile",
+        "https://clutch.co/profile/audienceintent-0"
+      ],
+      [
+        "Crunchbase profile",
+        "https://www.crunchbase.com/organization/audienceintent"
+      ],
+      [
+        "Kevin Bovett on LinkedIn",
+        "https://www.linkedin.com/in/kevinbovett/"
+      ],
+      [
+        "XML sitemap",
+        "https://www.audienceintent.ai/sitemap.xml"
+      ]
+    ]
+  }
+}

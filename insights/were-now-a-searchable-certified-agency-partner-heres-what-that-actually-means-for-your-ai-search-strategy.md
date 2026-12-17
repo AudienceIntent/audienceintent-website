@@ -6,7 +6,7 @@ date: 2026-06-08T14:10:00.000-04:00
 category: Company News
 author: Kevin Bovett - AudienceIntent
 description: AudienceIntent has completed the Searchable AI Search Accelerator
-  twice. What we learned, how it sharpens AI Recommended™, and why it matters.
+  twice. What we learned, how it sharpens AI Recommended, and why it matters.
 focus_keyword: Searchable Certified Agency Partner
 canonical: ""
 image: /images/uploads/thumbs/were-now-a-searchable-certified-agency-partner-heres-what-that-actually-means-fo.jpg
@@ -19,7 +19,7 @@ schema: >-
         "@type": "Article",
         "@id": "https://www.audienceintent.ai/insights/were-now-a-searchable-certified-agency-partner-heres-what-that-actually-means-for-your-ai-search-strategy#article",
         "headline": "We're Now a Searchable Certified Agency Partner. Here's What That Actually Means for Your AI Search Strategy.",
-        "description": "AudienceIntent has completed the Searchable AI Search Accelerator twice. What we learned, how it sharpens AI Recommended™, and why it matters.",
+        "description": "AudienceIntent has completed the Searchable AI Search Accelerator twice. What we learned, how it sharpens AI Recommended, and why it matters.",
         "image": {
           "@type": "ImageObject",
           "url": "https://www.audienceintent.ai/images/uploads/thumbs/were-now-a-searchable-certified-agency-partner-heres-what-that-actually-means-fo.jpg",
@@ -132,7 +132,7 @@ schema: >-
           },
           {
             "@type": "Question",
-            "name": "Does AI Recommended™ guarantee placement in AI answers?",
+            "name": "Does AI Recommended guarantee placement in AI answers?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "No. Nobody can guarantee a business will appear in a specific AI answer. AudienceIntent promises the work, done properly every month, and an honest report. Results vary by industry, competition, and timing."
@@ -140,7 +140,7 @@ schema: >-
           },
           {
             "@type": "Question",
-            "name": "How quickly does AI Recommended™ show results?",
+            "name": "How quickly does AI Recommended show results?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why the service starts with 90 days."
@@ -161,7 +161,7 @@ schema: >-
 ---
 AudienceIntent has been named a **Searchable Certified Agency Partner** after completing the Searchable AI Search Accelerator — a six-week live cohort program built specifically for agencies delivering AI search optimization services.
 
-We're sharing this not to wave a badge around, but because the training itself changed how we work. This post breaks down what the program actually covers, how it sharpened the methodology behind AI Recommended™, and why it matters if you're evaluating whether an agency actually knows this space.
+We're sharing this not to wave a badge around, but because the training itself changed how we work. This post breaks down what the program actually covers, how it sharpened the methodology behind AI Recommended, and why it matters if you're evaluating whether an agency actually knows this space.
 
 ## Update, October 2026: We Did It Again
 
@@ -226,7 +226,7 @@ Completing all three phases is what earns Certified Agency Partner status. It's 
 
 John Mueller, Google Search Relations · [Google’s guidance for AI search](https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search)
 
-## How This Sharpens AI Recommended™
+## How This Sharpens AI Recommended
 
 In our own tracking, visits from AI to Craft Food Tours rose 312% over 90 days. That measures visits, not bookings. The Searchable certificate verifies the training, not this figure.
 
@@ -239,6 +239,12 @@ We apply that training in three areas:
 **Schema and entity work done to the standard AI engines require.** This is one of the most commonly skipped or poorly executed parts of AI search optimization. The training covered implementation at the level of detail that actually influences AI comprehension — not checkbox schema, but structured data that accurately represents what a business is, who it serves, and where it operates.
 
 **Citation tracking with real data.** Certified partners operate with access to AI search intelligence tools that measure actual citation frequency across platforms. Clients receive a weekly visibility report covering ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity, with 100 prompts tracked daily (500 prompts across 6 AI platforms on Pro).
+
+## More AudienceIntent news
+
+- [Kevin Bovett earned HubSpot Academy's AEO Fundamentals certification](https://www.audienceintent.ai/insights/kevin-bovett-earns-hubspot-academy-aeo-fundamentals-certification)
+- [mgcreative is our Preferred Branding Partner](https://www.audienceintent.ai/insights/audienceintent-names-mgcreative-its-preferred-branding-partner)
+- [Why we support charity: water](https://www.audienceintent.ai/insights/why-we-support-charity-water)
 
 ## Sources
 
@@ -264,11 +270,11 @@ Answer Engine Optimization (AEO) is the practice of structuring content so that 
 
 Generative Engine Optimization (GEO) is the practice of optimizing content for generative AI platforms specifically — systems that synthesize answers from multiple sources rather than returning a list of links. Where AEO focuses on getting cited in AI answers, GEO focuses on how your content is represented and weighted when an AI engine generates a response. The Accelerator covers both.
 
-### Does AI Recommended™ guarantee placement in AI answers?
+### Does AI Recommended guarantee placement in AI answers?
 
 No. Nobody can guarantee a business will appear in a specific AI answer. AudienceIntent promises the work, done properly every month, and an honest report. Results vary by industry, competition, and timing.
 
-### How quickly does AI Recommended™ show results?
+### How quickly does AI Recommended show results?
 
 Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why the service starts with 90 days.
 

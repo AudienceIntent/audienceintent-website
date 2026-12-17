@@ -224,6 +224,12 @@ Talking about our giving does not replace talking about our work. You still need
 
 This belongs on our website because it is part of how we want to build AudienceIntent. You can see the commitment now, including the goal ahead. As we grow, we want our contribution to grow with us.
 
+## More AudienceIntent news
+
+- [Kevin Bovett earned HubSpot Academy's AEO Fundamentals certification](https://www.audienceintent.ai/insights/kevin-bovett-earns-hubspot-academy-aeo-fundamentals-certification)
+- [mgcreative is our Preferred Branding Partner](https://www.audienceintent.ai/insights/audienceintent-names-mgcreative-its-preferred-branding-partner)
+- [We're a Searchable certified agency partner](https://www.audienceintent.ai/insights/were-now-a-searchable-certified-agency-partner-heres-what-that-actually-means-for-your-ai-search-strategy)
+
 ## Frequently asked questions
 
 ### Why does AudienceIntent support charity: water?

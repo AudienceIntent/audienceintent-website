@@ -284,7 +284,7 @@ We want to be direct about where we stand.
 
 That is not a hedge. That is an accurate description of what is actually possible — and what we are actually good at.
 
-Our [AI Recommended™](https://www.audienceintent.ai/) service is built around a compounding strategy, not a one-time fix. Our team does the work for you each month. We track how ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity describe your business and fix weak spots in your website, content, and brand information.
+Our [AI Recommended](https://www.audienceintent.ai/) service is built around a compounding strategy, not a one-time fix. Our team does the work for you each month. We track how ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity describe your business and fix weak spots in your website, content, and brand information.
 
 Specifically, we focus on:
 
@@ -302,7 +302,7 @@ Specifically, we focus on:
 
 -   **Reports and support** — a weekly visibility report, monthly progress call, and shared Slack channel
 
-AI Recommended™ is $1,997/month for a 90-day minimum, then $997/month month to month. AI Recommended™ Pro, for medium to large businesses, is $4,997/month, then $3,997/month, with 500 prompts across 6 AI platforms and up to 10 competitors. On either plan, if the work is not compounding and improving, you should not stay after the first 90 days. That accountability is built into the model.
+AI Recommended is $1,997/month for a 90-day minimum, then $997/month month to month. AI Recommended Pro, for medium to large businesses, is $4,997/month, then $3,997/month, with 500 prompts across 6 AI platforms and up to 10 competitors. On either plan, if the work is not compounding and improving, you should not stay after the first 90 days. That accountability is built into the model.
 
 Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why the service starts with 90 days. We tell clients that upfront — because honest expectations matter.
 
@@ -329,6 +329,8 @@ Before you hire anyone to work on your AI search visibility, run them through th
 -   **Do they provide a baseline before making promises?** No credible vendor should promise improvement without first measuring where you stand. A baseline is not optional — it is the foundation of everything that follows.
 
 The right vendor will welcome these questions. They will have clear answers, documented processes, and a reporting framework that shows you exactly what is being measured and how it is changing over time.
+
+For the full hiring process, read [how to find an answer engine optimization agency in 2026](https://www.audienceintent.ai/insights/how-to-find-an-answer-engine-optimization-agency-in-2026).
 
 ## Sources
 

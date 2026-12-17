@@ -35,7 +35,7 @@ const PERSON_NODE = {
   '@type': 'Person',
   '@id': PERSON_ID,
   'name': 'Kevin Bovett',
-  'jobTitle': 'Founder & CEO',
+  'jobTitle': 'Founder',
   'url': SITE + '/about',
   'image': SITE + '/assets/img/kevin-bovett.jpg',
   'worksFor': { '@id': ORG_ID },
@@ -202,8 +202,45 @@ function absUrl(u) {
   if (/^https?:\/\//i.test(u)) return u;
   return u.startsWith('/') ? SITE + u : '';
 }
+// The article body only: the call-to-action box and "All answers" link
+// that follow it are never part of an FAQ.
+const BODY_END_RE = /<div class="art-cta"|<div class="art-back"|<footer\b|<\/main>/i;
+const ANSWER_END_RE = /<h[1-4]\b|<hr\b|<div class="art-cta"|<div class="art-back"|<footer\b|<\/article>|<\/main>/i;
+function articleBody(html) {
+  let body = html.slice(Math.max(0, html.search(/<body\b/i)));
+  const start = body.search(/<div class="art-body"/i);
+  if (start !== -1) body = body.slice(start);
+  const end = body.search(BODY_END_RE);
+  return end === -1 ? body : body.slice(0, end);
+}
+// A written answer ends where the answer ends: drop a trailing "---"
+// divider and anything after it, and markdown escapes.
+function cleanAnswer(text) {
+  return String(text).split(/\s---+(\s|$)/)[0].replace(/\\([\[\]])/g, '$1')
+    .replace(/\s+([.,;:!?)])/g, '$1').replace(/\(\s+/g, '(').trim();
+}
+// Every h3 in the article body with the text up to the next heading or divider.
+function h3Answers(html) {
+  const body = articleBody(html);
+  const out = new Map();
+  const parts = body.split(/<h3\b[^>]*>/i).slice(1);
+  for (const part of parts) {
+    const end = part.search(/<\/h3>/i);
+    if (end === -1) continue;
+    const rest = part.slice(end + 5);
+    const stop = rest.search(ANSWER_END_RE);
+    const q = textOf(part.slice(0, end));
+    const a = cleanAnswer(textOf(stop === -1 ? rest : rest.slice(0, stop)));
+    if (q && a) out.set(normQ(q), [q, a]);
+  }
+  return out;
+}
+function normQ(q) {
+  return decode(String(q)).toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+}
+const CTA_QUESTION_RE = /want this done for you/i;
 function faqFromBody(html) {
-  const body = html.slice(Math.max(0, html.search(/<body\b/i)));
+  const body = articleBody(html);
   const h2 = /<h2\b[^>]*>([\s\S]*?)<\/h2>/gi;
   let m;
   while ((m = h2.exec(body))) {
@@ -216,9 +253,11 @@ function faqFromBody(html) {
     for (const part of parts) {
       const end = part.search(/<\/h3>/i);
       if (end === -1) continue;
+      const rest = part.slice(end + 5);
+      const cut = rest.search(ANSWER_END_RE);
       const q = textOf(part.slice(0, end));
-      const a = textOf(part.slice(end + 5));
-      if (q && a) qa.push([q, a]);
+      const a = cleanAnswer(textOf(cut === -1 ? rest : rest.slice(0, cut)));
+      if (q && a && !CTA_QUESTION_RE.test(q)) qa.push([q, a]);
     }
     if (qa.length) return qa;
   }
@@ -236,7 +275,9 @@ function breadcrumbsFor(canonical, html) {
   // the ES home sits one level under the EN home.
   // Searchable wants >= 2 items, so the EN home is Home > AI Recommended
   // (the service the page sells, anchored at its How it works section).
-  if (!segs.length) return es ? [['Home', SITE + '/'], ['Español', SITE + '/es/']] : [['Home', SITE + '/'], ['AI Recommended', SITE + '/#how']];
+  // The EN homepage is the root: it has no trail, so no BreadcrumbList
+  // (a second step pointing at a section of the same page is not a trail).
+  if (!segs.length) return es ? [['Home', SITE + '/'], ['Español', SITE + '/es/']] : [];
   const h1 = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
   const titleTag = html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i);
   let name = h1 ? textOf(h1[1]) : '';
@@ -352,6 +393,37 @@ function fixSchema(html) {
       b.changed = true;
     }
   }
+
+  // FAQPage written by hand (Decap schema field): each answer matches the
+  // answer shown under the same question on the page, ends where that
+  // answer ends, and the call-to-action box is never a question.
+  const onPage = /<div class="art-body"/i.test(html) ? h3Answers(html) : new Map();
+  for (const n of all()) {
+    if (!typesOf(n).includes('FAQPage') || !Array.isArray(n.mainEntity)) continue;
+    const before = JSON.stringify(n.mainEntity);
+    n.mainEntity = n.mainEntity.filter((q) => q && !CTA_QUESTION_RE.test(String(q.name || '')));
+    for (const q of n.mainEntity) {
+      if (typeof q.name === 'string') q.name = cleanAnswer(q.name);
+      const hit = onPage.get(normQ(q.name || ''));
+      if (!q.acceptedAnswer || typeof q.acceptedAnswer !== 'object') continue;
+      if (hit) q.acceptedAnswer.text = hit[1];
+      else if (typeof q.acceptedAnswer.text === 'string') q.acceptedAnswer.text = cleanAnswer(q.acceptedAnswer.text);
+    }
+    if (JSON.stringify(n.mainEntity) !== before) mark(n);
+  }
+
+  // Kevin's job title is "Founder" everywhere (ES pages: "Fundador").
+  const esPage = /<html\b[^>]*\blang="es/i.test(html);
+  const walkPerson = (x) => {
+    if (Array.isArray(x)) { x.forEach(walkPerson); return; }
+    if (!x || typeof x !== 'object') return;
+    if (x['@id'] === PERSON_ID && 'jobTitle' in x) {
+      const want = esPage ? 'Fundador' : 'Founder';
+      if (x.jobTitle !== want) { x.jobTitle = want; const b = blocks.find((bb) => JSON.stringify(bb.obj).includes(PERSON_ID)); if (b) b.changed = true; }
+    }
+    Object.values(x).forEach(walkPerson);
+  };
+  for (const b of blocks) { const was = JSON.stringify(b.obj); walkPerson(b.obj); if (JSON.stringify(b.obj) !== was) b.changed = true; }
 
   // One-item BreadcrumbLists are incomplete: rebuild them, or drop them
   // when the page has no trail (the EN homepage).

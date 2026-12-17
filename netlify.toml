@@ -7,7 +7,7 @@
 # ============================================================
 
 [build]
-  command = "node generate-articles.js && node generate-videos.js && node postprocess-html.js"
+  command = "node generate-articles.js && node generate-llms.js && node generate-videos.js && node postprocess-html.js"
   publish = "."
 
 # ============================================================

@@ -99,7 +99,7 @@ schema: >-
           {
             "@type": "Thing",
             "name": "ChatGPT Business Hub",
-            "sameAs": "https://www.audienceintent.ai/insights/chatgpt-business-hub-how-customers-will-find-you"
+            "sameAs": "https://www.audienceintent.ai/insights/chatgpt-just-launched-business-hub-heres-what-it-means-for-how-customers-find-you"
           }
         ],
         "mentions": [
@@ -216,7 +216,7 @@ schema: >-
 ---
 On November 13, 2026, OpenAI launched [ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/), a payment feature built directly into ChatGPT that lets AI agents complete purchases on your behalf. You ask. It finds. It buys. You never open a browser tab.
 
-That's new. But the more important story isn't the payment feature itself. It's what Wallet, combined with the [ChatGPT Business Hub launched just weeks earlier](https://www.audienceintent.ai/insights/chatgpt-business-hub-how-customers-will-find-you), confirms about where the customer journey is heading.
+That's new. But the more important story isn't the payment feature itself. It's what Wallet, combined with the [ChatGPT Business Hub launched just weeks earlier](https://www.audienceintent.ai/insights/chatgpt-just-launched-business-hub-heres-what-it-means-for-how-customers-find-you), confirms about where the customer journey is heading.
 
 **The search, the discovery, the decision, and the checkout are collapsing into a single conversation inside ChatGPT.**
 
@@ -247,7 +247,7 @@ To put that in context:
 
 ## Wallet Plus Business Hub: The Full Picture
 
-To understand why Wallet matters so much, you have to read it alongside the [ChatGPT Business Hub](https://www.audienceintent.ai/insights/chatgpt-business-hub-how-customers-will-find-you), which OpenAI rolled out in the weeks prior. Business Hub gives businesses a structured presence inside ChatGPT, a place where business information, reviews, hours, and services can surface when users ask questions.
+To understand why Wallet matters so much, you have to read it alongside the [ChatGPT Business Hub](https://www.audienceintent.ai/insights/chatgpt-just-launched-business-hub-heres-what-it-means-for-how-customers-find-you), which OpenAI rolled out in the weeks prior. Business Hub gives businesses a structured presence inside ChatGPT, a place where business information, reviews, hours, and services can surface when users ask questions.
 
 Put them together and the picture becomes clear:
 

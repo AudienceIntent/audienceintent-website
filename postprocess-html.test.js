@@ -10,9 +10,9 @@ const page = (canonical, lang, body, head = '') => `<!DOCTYPE html><html lang="$
 const ld = (html) => [...html.matchAll(/<script\b[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/g)].flatMap((m) => JSON.parse(m[1])['@graph']);
 const crumbs = (html) => ld(html).filter((n) => n['@type'] === 'BreadcrumbList');
 
-// Breadcrumbs: 2-item trails on both homepages (Searchable wants >= 2 items)
+// Breadcrumbs: the EN homepage is the root and has none; ES home sits under it
 const en = processHtml(page('https://www.audienceintent.ai/', 'en', '<h1>Home</h1>'));
-assert.deepStrictEqual(crumbs(en)[0].itemListElement.map((i) => i.item), ['https://www.audienceintent.ai/', 'https://www.audienceintent.ai/#how'], 'EN homepage: Home > AI Recommended');
+assert.strictEqual(crumbs(en).length, 0, 'EN homepage: no BreadcrumbList (no step pointing at /#how)');
 const es = processHtml(page('https://www.audienceintent.ai/es/', 'es', '<h1>Inicio</h1>'));
 assert.deepStrictEqual(crumbs(es)[0].itemListElement.map((i) => i.item), ['https://www.audienceintent.ai/', 'https://www.audienceintent.ai/es/']);
 const about = processHtml(page('https://www.audienceintent.ai/about', 'en', '<h1>About</h1>'));
@@ -69,3 +69,34 @@ assert.strictEqual((processHtml(v).match(/name="twitter:/g) || []).length, 4, 't
 const h = ld(processHtml(vpage('https://www.audienceintent.ai/')));
 assert.ok(h.find((n) => n['@id'].endsWith('/#organization')).sameAs, 'homepage keeps the full Organization');
 console.log('postprocess-html.test.js: content-to-code checks passed');
+
+// FAQ schema: the CTA box is never a question; answers end where they end
+{
+  const body = '<main><h1>X</h1><div class="art-body"><h2>Frequently asked questions</h2>'
+    + '<h3>What is AEO?</h3><p>Getting named in AI answers for [your city].</p><hr>'
+    + '<h3>How long?</h3><p>About 90 days.</p></div>'
+    + '<div class="art-cta"><div class="in"><h3>Want this done for you?</h3><p>Book a call</p></div></div>'
+    + '<div class="art-back"><a href="/insights">All answers</a></div></main>';
+  const faq = (h) => ld(h).find((n) => n['@type'] === 'FAQPage');
+  const gen = faq(processHtml(page('https://www.audienceintent.ai/insights/x', 'en', body)));
+  assert.deepStrictEqual(gen.mainEntity.map((q) => q.name), ['What is AEO?', 'How long?'], 'CTA box kept out of FAQ');
+  assert.strictEqual(gen.mainEntity[1].acceptedAnswer.text, 'About 90 days.', 'answer stops before the CTA box');
+  // hand-written FAQPage: answers synced to the page, CTA dropped, --- tails cut
+  const head = '<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":['
+    + '{"@type":"Question","name":"What is AEO?","acceptedAnswer":{"@type":"Answer","text":"Old text \\\\[city\\\\]"}},'
+    + '{"@type":"Question","name":"Not on page?","acceptedAnswer":{"@type":"Answer","text":"Kept. --- Ready? Run the Free AI Check."}},'
+    + '{"@type":"Question","name":"Want this done for you?","acceptedAnswer":{"@type":"Answer","text":"x"}}]}]}</script>';
+  const hw = faq(processHtml(page('https://www.audienceintent.ai/insights/x', 'en', body, head)));
+  assert.deepStrictEqual(hw.mainEntity.map((q) => q.name), ['What is AEO?', 'Not on page?']);
+  assert.strictEqual(hw.mainEntity[0].acceptedAnswer.text, 'Getting named in AI answers for [your city].');
+  assert.strictEqual(hw.mainEntity[1].acceptedAnswer.text, 'Kept.');
+}
+
+// Kevin's jobTitle is Founder (Fundador on ES pages)
+{
+  const head = '<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://www.audienceintent.ai/about#kevin-bovett","name":"Kevin Bovett","jobTitle":"Founder & CEO"}]}</script>';
+  const p = (lang) => ld(processHtml(page('https://www.audienceintent.ai/about', lang, '<h1>A</h1>', head))).find((n) => n['@type'] === 'Person').jobTitle;
+  assert.strictEqual(p('en'), 'Founder');
+  assert.strictEqual(p('es'), 'Fundador');
+}
+console.log('postprocess FAQ / jobTitle checks passed');

@@ -355,6 +355,12 @@ Want to understand more about how AI decides who to recommend? These are good pl
 
 Know a business that needs both? Our [referral program](https://www.audienceintent.ai/referral/) pays you 10% of their monthly fee.
 
+## More AudienceIntent news
+
+- [Kevin Bovett earned HubSpot Academy's AEO Fundamentals certification](https://www.audienceintent.ai/insights/kevin-bovett-earns-hubspot-academy-aeo-fundamentals-certification)
+- [Why we support charity: water](https://www.audienceintent.ai/insights/why-we-support-charity-water)
+- [RevContent brings on AudienceIntent to get recommended by AI](https://www.audienceintent.ai/insights/revcontent-brings-on-audienceintent-to-get-recommended-by-ai)
+
 ## About AudienceIntent
 
 [AudienceIntent](https://www.audienceintent.ai/) is an Answer Engine Optimization company based in Wellington, Florida. We help businesses get recommended when people ask AI who to choose. We also work with [RevContent](https://www.audienceintent.ai/insights/revcontent-brings-on-audienceintent-to-get-recommended-by-ai) and are a [Searchable certified agency partner](https://www.audienceintent.ai/insights/were-now-a-searchable-certified-agency-partner-heres-what-that-actually-means-for-your-ai-search-strategy).

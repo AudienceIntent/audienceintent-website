@@ -288,6 +288,8 @@ Include location and customer constraints when they matter. Keep branded and non
 
 Choose about 10 high-priority questions for weekly checks. Test the full library monthly, keeping those two datasets separate.
 
+Not sure which prompts belong in your library? Here is [how to sort your prompts, then keep, rewrite or drop each one](https://www.audienceintent.ai/insights/are-you-tracking-the-wrong-prompts-how-to-build-an-aeo-prompt-set-that-drives-recommendations).
+
 ### Step 2: Keep Testing Conditions Consistent
 
 Test ChatGPT, Perplexity, Google AI Overviews, and Google AI Mode. Treat Overviews and AI Mode as separate surfaces within Google AI because their answers and availability can differ.
@@ -412,7 +414,7 @@ Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google A
 
 These are expectations, not deadlines or guarantees. Review leading indicators weekly, while allowing enough time for recommendations and customer outcomes to develop.
 
-AI Recommended™ is AudienceIntent's done-for-you monthly AEO service, delivered by a real team, not self-serve software. Its reporting tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity, with 100 prompts tracked daily, a weekly visibility report, and tracking for up to five competitors. A monthly progress call and shared Slack channel support the work. AI Recommended™ Pro, for medium to large businesses, tracks 500 prompts across 6 AI platforms and up to 10 competitors, with a strategy call every two weeks.
+AI Recommended is AudienceIntent's done-for-you monthly AEO service, delivered by a real team, not self-serve software. Its reporting tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity, with 100 prompts tracked daily, a weekly visibility report, and tracking for up to five competitors. A monthly progress call and shared Slack channel support the work. AI Recommended Pro, for medium to large businesses, tracks 500 prompts across 6 AI platforms and up to 10 competitors, with a strategy call every two weeks.
 
 Nobody can guarantee that a business will appear in a specific AI answer. AudienceIntent promises the work, done properly every month, and an honest report.
 
@@ -450,4 +452,4 @@ Not exactly. Referral data misses some visits, and later branded searches or dir
 
 Run the [Free AI Check](https://report.audienceintent.ai/) to establish a starting point. It asks ChatGPT, Claude, Gemini, Perplexity, and Google AI the questions your customers ask, shows whether they name you or a competitor, and lists what to fix. It takes about two minutes. No signup is needed to run it.
 
-Want the work done for you? [AI Recommended™](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) is AudienceIntent's done-for-you monthly AEO service.
+Want the work done for you? [AI Recommended](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) is AudienceIntent's done-for-you monthly AEO service.

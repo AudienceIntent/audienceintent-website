@@ -33,6 +33,13 @@
   status = 301
   force  = true
 
+# Video series hub lives on the Answers page, filtered to videos (Kev, 2026-12-17).
+[[redirects]]
+  from = "/videos"
+  to   = "/insights?format=videos"
+  status = 301
+  force  = true
+
 # Remove trailing /index.html to avoid duplicate canonical
 [[redirects]]
   from = "/index.html"

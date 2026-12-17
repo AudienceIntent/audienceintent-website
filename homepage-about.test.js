@@ -7,6 +7,17 @@ const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
 for (const prefix of ['', 'es/']) {
   const home = prefix + 'index.html';
   const about = prefix + 'about.html';
+  test(`${home}: links to the company Trustpilot profile in Organization schema`, () => {
+    const scripts = [...read(home).matchAll(/<script\b[^>]*\btype="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)];
+    const graph = scripts.flatMap(([, raw]) => {
+      const schema = JSON.parse(raw);
+      return schema['@graph'] || [schema];
+    });
+    const orgs = graph.filter(node => node['@id'] === 'https://www.audienceintent.ai/#organization');
+    assert.equal(orgs.length, 1, 'Expected a single Organization node');
+    const trustpilot = 'https://www.trustpilot.com/review/audienceintent.ai';
+    assert.equal(orgs[0].sameAs.filter(url => url === trustpilot).length, 1, 'Expected one Trustpilot identity link');
+  });
   test(`${home}: feature labels follow the card order`, () => {
     const section = read(home).match(/<section\b[^>]*\bid="included"[^>]*>([\s\S]*?)<\/section>/)?.[1];
     assert.ok(section, 'Expected a What’s included section');

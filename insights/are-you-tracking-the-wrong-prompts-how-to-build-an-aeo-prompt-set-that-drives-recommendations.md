@@ -11,12 +11,69 @@ description: Build an AEO prompt set around buying intent. Sort informational
 focus_keyword: AEO Prompt
 image: /images/uploads/are-you-tracking-the-wrong-prompts.jpg
 og_image: /images/uploads/are-you-tracking-the-wrong-prompts.jpg
+schema: >-
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.audienceintent.ai/insights/are-you-tracking-the-wrong-prompts-how-to-build-an-aeo-prompt-set-that-drives-recommendations#faq",
+    "inLanguage": "en-US",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How many prompts should I track in total?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There is no universal number, but a practical starting point is 65 to 110 prompts split across three tiers: 25 to 40 in Tier 1 (BOFU), 20 to 30 in Tier 2 (MOFU), and 20 to 40 in Tier 3 (TOFU). The exact count matters less than the ratio. If more than half your tracked prompts are informational, your visibility metrics will not reflect your actual recommendation rate."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I track TOFU prompts at all?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, but separately. TOFU prompts are useful for monitoring topical authority and identifying content gaps. They should not be mixed into the same set as your BOFU prompts or weighted equally in your visibility score. Track them monthly rather than daily, and use them as a content planning signal rather than a performance metric."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if I do not know whether a prompt is TOFU or BOFU?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Apply the vendor test: could an AI engine give a complete, satisfying answer to this question without naming a single company? If yes, it is TOFU. If the question requires naming a vendor, provider, or specific service, it is BOFU. When you are unsure, it is usually MOFU, an evaluation prompt worth tracking in Tier 2."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How often should I audit my prompt set?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A full audit every quarter is a reasonable cadence for most teams. Between audits, review your Tier 2 prompts monthly and move any that have started generating vendor mentions up to Tier 1. If your category is changing quickly, for example if new competitors are entering or a new buying pattern is emerging, audit more frequently."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between a mention and a citation in AEO reporting?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A mention is when an AI engine names your brand in an answer. A citation is when it links to your content as a source. Both matter, but they measure different things. Mentions reflect recommendation behavior. Citations reflect content authority. BOFU prompts should drive mentions. TOFU prompts are more likely to drive citations. For a full breakdown of how AEO metrics are tracked and reported, the distinction between these two signals shapes how you interpret your visibility score."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I reuse the same prompts for SEO keyword research?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Partially. Some BOFU prompts overlap with high-intent search queries and are worth targeting in both channels. But the two disciplines are not the same. SEO and AEO serve different goals, and a prompt that performs well in AI answers may not map to a high-volume search keyword. Build your prompt set for AI behavior first, then check for SEO overlap as a secondary step."
+        }
+      }
+    ]
+  }
 ---
 Most AEO prompt sets have the same problem: they are long on curiosity and short on intent.
 
 A team will spend a week building out a list of questions their audience might ask AI. They end up with 80, 90, sometimes over 100 prompts. The list looks thorough. It covers every stage of the topic. But when they check their visibility reports, the numbers that matter most, vendor mentions, recommendations, and citation-to-conversion signals, are thin.
 
-The reason is almost always the same. The prompt set is weighted toward informational questions that an AI engine answers without naming anyone. Questions like "how does X work" or "what is Y" generate answers, but those answers rarely say "you should contact \[your company\]." They explain a concept and move on.
+The reason is almost always the same. The prompt set is weighted toward informational questions that an AI engine answers without naming anyone. Questions like "how does X work" or "what is Y" generate answers, but those answers rarely say "you should contact [your company]." They explain a concept and move on.
 
 **The core problem:** a large prompt set built around informational questions measures how well AI engines understand your topic, not how often they recommend your business.
 
@@ -81,7 +138,7 @@ The problem is that visibility scores calculated across a large, mostly informat
 
 Consider a hypothetical that illustrates the issue clearly. Imagine two teams managing AEO campaigns in the same category:
 
-|  | Team A | Team B |
+| - | Team A | Team B |
 | --- | --- | --- |
 | Total prompts tracked | 120 | 60 |
 | TOFU (informational) | 90 | 20 |
@@ -120,7 +177,7 @@ Look for language that signals a decision in progress. Common patterns:
 | "compare" or "vs" | "Compare AEO services for mid-size companies" |
 | Location + category | "AEO company in Florida" |
 | "how to choose" / "what to look for" | "What to look for in an AEO partner" |
-| Branded comparison | "Is \[your brand\] better than \[competitor\]?" |
+| Branded comparison | "Is [your brand] better than [competitor]?" |
 
 If the prompt matches one or more of these patterns, it is a BOFU prompt. These are the ones that belong in your primary tracked set.
 

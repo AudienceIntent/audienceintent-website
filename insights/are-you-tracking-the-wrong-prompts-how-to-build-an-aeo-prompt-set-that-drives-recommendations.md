@@ -14,57 +14,104 @@ og_image: /images/uploads/are-you-tracking-the-wrong-prompts.jpg
 schema: >-
   {
     "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "@id": "https://www.audienceintent.ai/insights/are-you-tracking-the-wrong-prompts-how-to-build-an-aeo-prompt-set-that-drives-recommendations#faq",
-    "inLanguage": "en-US",
-    "mainEntity": [
+    "@graph": [
       {
-        "@type": "Question",
-        "name": "How many prompts should I track in total?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "There is no universal number, but a practical starting point is 65 to 110 prompts split across three tiers: 25 to 40 in Tier 1 (BOFU), 20 to 30 in Tier 2 (MOFU), and 20 to 40 in Tier 3 (TOFU). The exact count matters less than the ratio. If more than half your tracked prompts are informational, your visibility metrics will not reflect your actual recommendation rate."
-        }
+        "@type": "Article",
+        "@id": "https://www.audienceintent.ai/insights/are-you-tracking-the-wrong-prompts-how-to-build-an-aeo-prompt-set-that-drives-recommendations#article",
+        "headline": "Are You Tracking the Wrong Prompts? How to Build an AEO Prompt Set That Drives Recommendations",
+        "description": "Build an AEO prompt set around buying intent. Sort informational and high-intent prompts, then keep, rewrite, or drop each one.",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.audienceintent.ai/images/uploads/are-you-tracking-the-wrong-prompts.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "datePublished": "2026-12-17",
+        "dateModified": "2026-12-17",
+        "author": {
+          "@type": "Person",
+          "@id": "https://www.audienceintent.ai/about#kevin-bovett",
+          "name": "Kevin Bovett",
+          "url": "https://www.audienceintent.ai/about",
+          "sameAs": [
+            "https://www.linkedin.com/in/kevinbovett/",
+            "https://www.crunchbase.com/person/kevin-bovett"
+          ]
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.audienceintent.ai/#organization",
+          "name": "AudienceIntent",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.audienceintent.ai/images/uploads/audienceintent-logo.png",
+            "width": 512,
+            "height": 512
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.audienceintent.ai/insights/are-you-tracking-the-wrong-prompts-how-to-build-an-aeo-prompt-set-that-drives-recommendations"
+        },
+        "articleSection": "AI Recommended",
+        "keywords": "AEO Prompt",
+        "wordCount": 2908,
+        "inLanguage": "en-US"
       },
       {
-        "@type": "Question",
-        "name": "Should I track TOFU prompts at all?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, but separately. TOFU prompts are useful for monitoring topical authority and identifying content gaps. They should not be mixed into the same set as your BOFU prompts or weighted equally in your visibility score. Track them monthly rather than daily, and use them as a content planning signal rather than a performance metric."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What if I do not know whether a prompt is TOFU or BOFU?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Apply the vendor test: could an AI engine give a complete, satisfying answer to this question without naming a single company? If yes, it is TOFU. If the question requires naming a vendor, provider, or specific service, it is BOFU. When you are unsure, it is usually MOFU, an evaluation prompt worth tracking in Tier 2."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How often should I audit my prompt set?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A full audit every quarter is a reasonable cadence for most teams. Between audits, review your Tier 2 prompts monthly and move any that have started generating vendor mentions up to Tier 1. If your category is changing quickly, for example if new competitors are entering or a new buying pattern is emerging, audit more frequently."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What is the difference between a mention and a citation in AEO reporting?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A mention is when an AI engine names your brand in an answer. A citation is when it links to your content as a source. Both matter, but they measure different things. Mentions reflect recommendation behavior. Citations reflect content authority. BOFU prompts should drive mentions. TOFU prompts are more likely to drive citations. For a full breakdown of how AEO metrics are tracked and reported, the distinction between these two signals shapes how you interpret your visibility score."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can I reuse the same prompts for SEO keyword research?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Partially. Some BOFU prompts overlap with high-intent search queries and are worth targeting in both channels. But the two disciplines are not the same. SEO and AEO serve different goals, and a prompt that performs well in AI answers may not map to a high-volume search keyword. Build your prompt set for AI behavior first, then check for SEO overlap as a secondary step."
-        }
+        "@type": "FAQPage",
+        "@id": "https://www.audienceintent.ai/insights/are-you-tracking-the-wrong-prompts-how-to-build-an-aeo-prompt-set-that-drives-recommendations#faq",
+        "inLanguage": "en-US",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How many prompts should I track in total?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no universal number, but a practical starting point is 65 to 110 prompts split across three tiers: 25 to 40 in Tier 1 (BOFU), 20 to 30 in Tier 2 (MOFU), and 20 to 40 in Tier 3 (TOFU). The exact count matters less than the ratio. If more than half your tracked prompts are informational, your visibility metrics will not reflect your actual recommendation rate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I track TOFU prompts at all?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, but separately. TOFU prompts are useful for monitoring topical authority and identifying content gaps. They should not be mixed into the same set as your BOFU prompts or weighted equally in your visibility score. Track them monthly rather than daily, and use them as a content planning signal rather than a performance metric."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I do not know whether a prompt is TOFU or BOFU?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Apply the vendor test: could an AI engine give a complete, satisfying answer to this question without naming a single company? If yes, it is TOFU. If the question requires naming a vendor, provider, or specific service, it is BOFU. When you are unsure, it is usually MOFU, an evaluation prompt worth tracking in Tier 2."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How often should I audit my prompt set?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A full audit every quarter is a reasonable cadence for most teams. Between audits, review your Tier 2 prompts monthly and move any that have started generating vendor mentions up to Tier 1. If your category is changing quickly, for example if new competitors are entering or a new buying pattern is emerging, audit more frequently."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between a mention and a citation in AEO reporting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A mention is when an AI engine names your brand in an answer. A citation is when it links to your content as a source. Both matter, but they measure different things. Mentions reflect recommendation behavior. Citations reflect content authority. BOFU prompts should drive mentions. TOFU prompts are more likely to drive citations. For a full breakdown of how AEO metrics are tracked and reported, the distinction between these two signals shapes how you interpret your visibility score."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I reuse the same prompts for SEO keyword research?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Partially. Some BOFU prompts overlap with high-intent search queries and are worth targeting in both channels. But the two disciplines are not the same. SEO and AEO serve different goals, and a prompt that performs well in AI answers may not map to a high-volume search keyword. Build your prompt set for AI behavior first, then check for SEO overlap as a secondary step."
+            }
+          }
+        ]
       }
     ]
   }

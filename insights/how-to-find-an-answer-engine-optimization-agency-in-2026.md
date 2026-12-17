@@ -56,8 +56,8 @@ schema: >-
         "description": "Founder of AudienceIntent."
       },
       {
-        "@id": "https://www.audienceintent.ai/insights/how-to-find-an-answer-engine-optimization-partner-in-2026#article",
-        "url": "https://www.audienceintent.ai/insights/how-to-find-an-answer-engine-optimization-partner-in-2026",
+        "@id": "https://www.audienceintent.ai/insights/how-to-find-an-answer-engine-optimization-agency-in-2026#article",
+        "url": "https://www.audienceintent.ai/insights/how-to-find-an-answer-engine-optimization-agency-in-2026",
         "@type": "Article",
         "author": {
           "@id": "https://www.audienceintent.ai/about#kevin-bovett"
@@ -68,13 +68,13 @@ schema: >-
         },
         "description": "Choose an answer engine optimization partner with real proof. See what to ask, what to avoid, and what good reporting looks like in 2026.",
         "dateModified": "2026-11-04",
-        "datePublished": "2026-11-04",
+        "datePublished": "2026-11-03",
         "mainEntityOfPage": {
-          "@id": "https://www.audienceintent.ai/insights/how-to-find-an-answer-engine-optimization-partner-in-2026"
+          "@id": "https://www.audienceintent.ai/insights/how-to-find-an-answer-engine-optimization-agency-in-2026"
         }
       },
       {
-        "@id": "https://www.audienceintent.ai/insights/how-to-find-an-answer-engine-optimization-partner-in-2026#faq",
+        "@id": "https://www.audienceintent.ai/insights/how-to-find-an-answer-engine-optimization-agency-in-2026#faq",
         "@type": "FAQPage",
         "mainEntity": [
           {

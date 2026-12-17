@@ -150,7 +150,10 @@ function toAbsoluteUrl(p) {
 // ============================================================
 function markdownToHtml(md) {
   if (!md) return '';
-  let html = md;
+  // Markdown escapes (Decap writes \[your city\]): park the escaped
+  // character so no rule below reads it as syntax, then restore it as a
+  // plain character at the end. Readers never see the backslash.
+  let html = md.replace(MD_ESCAPE_RE, (_m, ch) => String.fromCharCode(MD_ESCAPE_BASE + ch.charCodeAt(0)));
 
   // Remove leading image line (already captured as featured image)
   html = html.replace(/^!\[.*?\]\([^\)]+\)\s*\n?/m, '');
@@ -259,7 +262,20 @@ function markdownToHtml(md) {
     return '<p>' + chunk + '</p>';
   }).filter(Boolean).join('\n');
 
-  return html;
+  return unparkEscapes(html);
+}
+
+const MD_ESCAPE_RE = /\\([\\`*_{}\[\]()#+\-.!|>~])/g;
+const MD_ESCAPE_BASE = 0xE000;
+function unparkEscapes(html) {
+  return html.replace(/[\uE000-\uE0FF]/g, (c) => {
+    const ch = String.fromCharCode(c.charCodeAt(0) - MD_ESCAPE_BASE);
+    return ch === '>' ? '&gt;' : ch;
+  });
+}
+// Strip markdown escapes from plain text (titles, schema strings).
+function stripMdEscapes(text) {
+  return String(text).replace(MD_ESCAPE_RE, '$1');
 }
 
 // ============================================================
@@ -504,6 +520,83 @@ function enforceCorrectAuthor(schemaString, slugForLog) {
 }
 
 // ============================================================
+// SCHEMA FINALISE — runs after the real updated date is known, on
+// every article (hand-written or auto schema), so the JSON-LD always
+// agrees with what the page shows:
+//   - an Article node always exists (a schema field holding only an
+//     FAQPage used to ship with no Article at all);
+//   - Article headline = the page H1; datePublished = the visible
+//     publish date; dateModified = the visible "Updated" date;
+//   - Article @id and inLanguage are always present;
+//   - the AudienceIntent Organization is defined once, by the page
+//     template; pasted copies (e.g. with logo-black.png) become @id refs;
+//   - Kevin's jobTitle is "Founder"; markdown escapes are stripped.
+// ============================================================
+const SCHEMA_ARTICLE_TYPES = new Set(['Article', 'BlogPosting', 'NewsArticle', 'TechArticle']);
+const SCHEMA_PAGE_TYPES = new Set(['WebPage', 'ItemPage', 'AboutPage', 'CollectionPage']);
+const PERSON_REF_ID = 'https://www.audienceintent.ai/about#kevin-bovett';
+function schemaTypes(n) {
+  const t = n && n['@type'];
+  return Array.isArray(t) ? t : (t ? [t] : []);
+}
+function isOurOrg(n) {
+  return n && typeof n === 'object' && !Array.isArray(n) &&
+    (n['@id'] === ORG_ID || (schemaTypes(n).includes('Organization') && /^audienceintent$/i.test(String(n.name || '').trim())));
+}
+function cleanSchemaValue(v, key) {
+  if (typeof v === 'string') return stripMdEscapes(v);
+  if (Array.isArray(v)) return v.map((x) => cleanSchemaValue(x, key));
+  if (v && typeof v === 'object') {
+    // nested copies of our Organization (publisher, worksFor...) -> @id ref
+    if (key && isOurOrg(v)) return { '@id': ORG_ID };
+    const out = {};
+    for (const [k, x] of Object.entries(v)) out[k] = cleanSchemaValue(x, k);
+    const isKevin = out['@id'] === PERSON_REF_ID || (schemaTypes(out).includes('Person') && out.name === 'Kevin Bovett');
+    if (isKevin && 'jobTitle' in out) out.jobTitle = 'Founder';
+    return out;
+  }
+  return v;
+}
+function finalizeSchema(article) {
+  let obj;
+  try { obj = JSON.parse(article.schema); } catch (e) { return article.schema; }
+  let graph = Array.isArray(obj) ? obj : (Array.isArray(obj['@graph']) ? obj['@graph'] : [obj]);
+  graph = graph.filter((n) => n && typeof n === 'object').map(({ ['@context']: _c, ...rest }) => rest);
+  const canonical = article.canonical || `${SITE_URL}/insights/${article.slug}`;
+
+  if (!graph.some((n) => schemaTypes(n).some((t) => SCHEMA_ARTICLE_TYPES.has(t)))) {
+    const auto = JSON.parse(generateAutoSchema(article))['@graph'];
+    const hasCrumb = graph.some((n) => schemaTypes(n).includes('BreadcrumbList'));
+    graph = auto.filter((n) => !(hasCrumb && schemaTypes(n).includes('BreadcrumbList'))).concat(graph);
+  }
+
+  // The article template defines the Organization in full; drop copies here.
+  graph = graph.filter((n) => !isOurOrg(n));
+  graph = graph.map((n) => cleanSchemaValue(n, null));
+
+  const title = stripMdEscapes(String(article.title || '').replace(/\s+/g, ' ').trim());
+  const published = article.date;
+  const modified = article.updated_at || article.date;
+  for (const n of graph) {
+    const types = schemaTypes(n);
+    if (types.some((t) => SCHEMA_ARTICLE_TYPES.has(t))) {
+      if (!n['@id']) n['@id'] = canonical + '#article';
+      if (title) n.headline = title;
+      if (published) n.datePublished = published;
+      if (modified) n.dateModified = modified;
+      if (!n.inLanguage) n.inLanguage = 'en-US';
+      if (!n.publisher) n.publisher = { '@id': ORG_ID };
+    } else if (types.includes('FAQPage')) {
+      if (!n['@id']) n['@id'] = canonical + '#faq';
+    } else if (types.some((t) => SCHEMA_PAGE_TYPES.has(t))) {
+      if (published && n.datePublished) n.datePublished = published;
+      if (modified && n.dateModified) n.dateModified = modified;
+    }
+  }
+  return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }, null, 2);
+}
+
+// ============================================================
 // SCHEMA CLEAN-UP — strip pasted <script> wrappers
 // ============================================================
 function unwrapSchemaScripts(schemaString, slugForLog) {
@@ -571,6 +664,9 @@ function parseFrontmatter(text, filename) {
       if (tm) { result.title = tm[1].replace(/\n\s+/g, ' ').trim(); }
     }
   }
+
+  // YAML folds a multi-line title (quoted or plain) into one line.
+  result.title = result.title.replace(/\s+/g, ' ').trim();
 
   // ── Published date ──
   const dm = fm.match(/^date:\s*"?(\d{4}-\d{2}-\d{2})"?/m);
@@ -941,9 +1037,9 @@ function buildArticleBodyHtml(article) {
     + '</div>';
 
   const AUTHOR_LI = '<a class="au-li" href="https://www.linkedin.com/in/kevinbovett/" target="_blank" rel="noopener me" aria-label="Kevin Bovett on LinkedIn" title="Kevin Bovett on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>';
-  const authorBlock = '<div class="art-author"><img src="/assets/img/kevin-bovett.jpg" alt="" width="48" height="48">'
+  const authorBlock = '<div class="art-author"><img src="/assets/img/kevin-bovett.jpg" alt="Kevin Bovett, Founder of AudienceIntent" width="48" height="48">'
     + '<div><b>Written by <a href="' + SITE_URL + '/about">' + escHtml(author) + '</a>' + AUTHOR_LI + '</b>'
-    + '<span>Founder &amp; CEO, AudienceIntent</span></div></div>';
+    + '<span>Founder, AudienceIntent</span></div></div>';
 
   const ctaBox = '<div class="art-cta"><div class="in">'
     + '<h3>Want this done for you?</h3>'
@@ -1274,6 +1370,8 @@ async function main() {
         // the file's last git commit (layout/thumbnail/copy edits count).
         const gd = gitDate('insights/' + filename);
         if (gd) parsed.updated_at = maxDate(parsed.updated_at, parsed.date, gd);
+        // Schema dates, headline, Article node and Organization follow the page.
+        parsed.schema = finalizeSchema(parsed);
 
         if (!parsed.title || !parsed.date) {
           console.log('  SKIP: missing title or date\n');

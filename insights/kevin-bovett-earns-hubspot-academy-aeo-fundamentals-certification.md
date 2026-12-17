@@ -147,7 +147,7 @@ schema: >-
     ]
   }
 ---
-> **TL;DR:** AudienceIntent founder Kevin Bovett has earned HubSpot Academy's AEO Fundamentals Certification. It covers how AI assistants choose and cite sources, how to structure content so AI can find it, and how to measure citations. For clients, it's independent proof that the person running their AI Recommended™ campaign knows how AI search works.
+> **TL;DR:** AudienceIntent founder Kevin Bovett has earned HubSpot Academy's AEO Fundamentals Certification. It covers how AI assistants choose and cite sources, how to structure content so AI can find it, and how to measure citations. For clients, it's independent proof that the person running their AI Recommended campaign knows how AI search works.
 
 AudienceIntent founder Kevin Bovett has completed the [AEO Fundamentals Certification](https://app-na2.hubspot.com/academy/achievements/2pvl38s2/en/1/kevin-bovett/aeo-fundamentals) from HubSpot Academy, the worldwide leader in free online training for inbound marketing, sales, and customer service professionals.
 
@@ -192,7 +192,7 @@ The AEO Fundamentals Certification is part of HubSpot Academy's expanding focus 
 
 ## What This Means for AudienceIntent Clients
 
-AudienceIntent's [AI Recommended™ service](https://www.audienceintent.ai/) is built on the same principles this certification covers: structuring content so AI assistants can find it, evaluate it, and cite it when customers ask for recommendations.
+AudienceIntent's [AI Recommended service](https://www.audienceintent.ai/) is built on the same principles this certification covers: structuring content so AI assistants can find it, evaluate it, and cite it when customers ask for recommendations.
 
 The certification is not what makes the work effective. The client results do that: Vault Metal saw AI mentions increase from 169 to 7,808 in 90 days, and Craft Food Tours saw a +312% increase in traffic from AI within 90 days in the same timeframe. The certification adds a layer of independent, third-party verification that the practitioner running those campaigns understands the discipline at a foundational level.
 
@@ -248,6 +248,12 @@ A good answer does not promise a specific placement. Nobody can guarantee your b
 
 You should know who you can speak with and how. We provide your own Slack channel and a monthly progress call. Pro includes calls every two weeks. You have a real person to talk to about progress, reports, and the work ahead. No chatbots.
 
+## More AudienceIntent news
+
+- [We're a Searchable certified agency partner](https://www.audienceintent.ai/insights/were-now-a-searchable-certified-agency-partner-heres-what-that-actually-means-for-your-ai-search-strategy)
+- [mgcreative is our Preferred Branding Partner](https://www.audienceintent.ai/insights/audienceintent-names-mgcreative-its-preferred-branding-partner)
+- [Why we support charity: water](https://www.audienceintent.ai/insights/why-we-support-charity-water)
+
 ## Frequently Asked Questions
 
 ### What is the HubSpot Academy AEO Fundamentals Certification?
@@ -262,9 +268,9 @@ HubSpot Academy publishes a public achievement page for every credential holder.
 
 No. Nobody can guarantee a business will appear in a specific AI answer. The certification shows Kevin understands how AI search works. What we promise is the work, done properly every month, and an honest report.
 
-### Which AI platforms does AI Recommended™ track?
+### Which AI platforms does AI Recommended track?
 
-ChatGPT, Google AI (AI Overviews and AI Mode) and Perplexity. We track 100 customer prompts every day, plus up to 5 competitors. On AI Recommended™ Pro, we track 500 prompts across 6 AI platforms, plus up to 10 competitors.
+ChatGPT, Google AI (AI Overviews and AI Mode) and Perplexity. We track 100 customer prompts every day, plus up to 5 competitors. On AI Recommended Pro, we track 500 prompts across 6 AI platforms, plus up to 10 competitors.
 
 ### What other credentials does Kevin hold?
 

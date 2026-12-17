@@ -80,10 +80,10 @@ schema: >-
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is AI Recommended™?",
+            "name": "What is AI Recommended?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "AI Recommended™ is AudienceIntent’s done-for-you monthly AEO service. A real team handles website improvements, customer question research, content, brand fixes, and reporting to help businesses get recommended by AI. It is not self-serve software."
+              "text": "AI Recommended is AudienceIntent’s done-for-you monthly AEO service. A real team handles website improvements, customer question research, content, brand fixes, and reporting to help businesses get recommended by AI. It is not self-serve software."
             }
           },
           {
@@ -91,15 +91,15 @@ schema: >-
             "name": "What is included every month?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The service includes crawler access work; schema, sitemap, and on-page fixes; customer question research; four new articles; four older page updates; a weekly visibility report with 100 prompts tracked daily; tracking for up to five competitors; and a monthly progress call plus shared Slack channel. Google Business Profile optimization and consistent name, address, and phone information across major profiles are also included. AI Recommended™ Pro raises this to 12 new articles, 12 page updates, 500 prompts across 6 AI platforms, up to 10 competitors, and a strategy call every two weeks."
+              "text": "The service includes crawler access work; schema, sitemap, and on-page fixes; customer question research; four new articles; four older page updates; a weekly visibility report with 100 prompts tracked daily; tracking for up to five competitors; and a monthly progress call plus shared Slack channel. Google Business Profile optimization and consistent name, address, and phone information across major profiles are also included. AI Recommended Pro raises this to 12 new articles, 12 page updates, 500 prompts across 6 AI platforms, up to 10 competitors, and a strategy call every two weeks."
             }
           },
           {
             "@type": "Question",
-            "name": "How much does AI Recommended™ cost?",
+            "name": "How much does AI Recommended cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "It costs $1,997/month for a 90-day minimum, then $997/month month to month. You can instead pay $5,000 upfront for the first 90 days, saving $991. AI Recommended™ Pro, for medium to large businesses, is $4,997/month for a 90-day minimum, then $3,997/month, or $12,000 upfront for the first 90 days, saving $2,991."
+              "text": "It costs $1,997/month for a 90-day minimum, then $997/month month to month. You can instead pay $5,000 upfront for the first 90 days, saving $991. AI Recommended Pro, for medium to large businesses, is $4,997/month for a 90-day minimum, then $3,997/month, or $12,000 upfront for the first 90 days, saving $2,991."
             }
           },
           {
@@ -107,12 +107,12 @@ schema: >-
             "name": "Which AI platforms does the paid service track?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "AI Recommended™ tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity. The Free AI Check has a broader scope and checks ChatGPT, Claude, Gemini, Perplexity, and Google AI; that is a one-time check, not daily tracking. AI Recommended™ Pro tracks six platforms daily: ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews, and AI Mode."
+              "text": "AI Recommended tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity. The Free AI Check has a broader scope and checks ChatGPT, Claude, Gemini, Perplexity, and Google AI; that is a one-time check, not daily tracking. AI Recommended Pro tracks six platforms daily: ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews, and AI Mode."
             }
           },
           {
             "@type": "Question",
-            "name": "How long does AI Recommended™ take to work?",
+            "name": "How long does AI Recommended take to work?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why the service starts with 90 days; these are expectations, not guaranteed outcomes."
@@ -120,10 +120,10 @@ schema: >-
           },
           {
             "@type": "Question",
-            "name": "Do I still need SEO if I use AI Recommended™?",
+            "name": "Do I still need SEO if I use AI Recommended?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, SEO and AI visibility serve related but different needs. SEO helps people find your pages in search results; AI Recommended™ focuses on visibility in AI answers. Clear content and an accessible website support both, but success in one does not guarantee success in the other."
+              "text": "Yes, SEO and AI visibility serve related but different needs. SEO helps people find your pages in search results; AI Recommended focuses on visibility in AI answers. Clear content and an accessible website support both, but success in one does not guarantee success in the other."
             }
           },
           {
@@ -165,15 +165,15 @@ schema: >-
     ]
   }
 ---
-AI Recommended™ is AudienceIntent’s done-for-you monthly service that helps businesses get recommended by AI. A real team handles website fixes, customer question research, new articles, page updates, brand fixes, and visibility reporting across ChatGPT, Google AI, and Perplexity. It costs $1,997/month for a 90-day minimum, then $997/month month to month, or $5,000 upfront for the first 90 days. AI Recommended™ Pro, for medium to large businesses, is $4,997/month, then $3,997/month, or $12,000 upfront.
+AI Recommended is AudienceIntent’s done-for-you monthly service that helps businesses get recommended by AI. A real team handles website fixes, customer question research, new articles, page updates, brand fixes, and visibility reporting across ChatGPT, Google AI, and Perplexity. It costs $1,997/month for a 90-day minimum, then $997/month month to month, or $5,000 upfront for the first 90 days. AI Recommended Pro, for medium to large businesses, is $4,997/month, then $3,997/month, or $12,000 upfront.
 
-## What Is AI Recommended™?
+## What Is AI Recommended?
 
-AI Recommended™ is a monthly answer engine optimization service, often called AEO. Its purpose is to make your business easier for AI systems to find, understand, and recommend when customers ask relevant questions.
+AI Recommended is a monthly answer engine optimization service, often called AEO. Its purpose is to make your business easier for AI systems to find, understand, and recommend when customers ask relevant questions.
 
-AudienceIntent offers one service, AI Recommended™, on two plans: AI Recommended for small businesses and AI Recommended Pro for medium to large businesses. It is work done for you by a real team, not self-serve software or a dashboard you have to manage yourself.
+AudienceIntent offers one service, AI Recommended, on two plans: AI Recommended for small businesses and AI Recommended Pro for medium to large businesses. It is work done for you by a real team, not self-serve software or a dashboard you have to manage yourself.
 
-AudienceIntent was founded in 2024 by founder and CEO Kevin Bovett in Wellington, Florida. Its promise is simple: “We get your business recommended by AI.”
+AudienceIntent was founded in 2024 by founder Kevin Bovett in Wellington, Florida. Its promise is simple: “We get your business recommended by AI.”
 
 That describes the goal, not a guaranteed placement. AudienceIntent promises the work, done properly every month, and an honest report. No provider can control which business an AI system names in a particular answer.
 
@@ -194,9 +194,9 @@ There is no published universal formula or fixed number of sources that guarante
 
 For more detail, read [how AI decides which businesses to recommend](https://www.audienceintent.ai/insights/how-ai-search-engines-like-chatgpt-decide-which-businesses-to-recommend-and-how-to-be-one-of-them).
 
-## What Does AI Recommended™ Include Every Month?
+## What Does AI Recommended Include Every Month?
 
-AI Recommended™ includes eight recurring parts, plus brand fixes. The work covers website access, technical improvements, useful content, daily tracking, and regular communication.
+AI Recommended includes eight recurring parts, plus brand fixes. The work covers website access, technical improvements, useful content, daily tracking, and regular communication.
 
 ### 1. Open to Crawlers
 
@@ -226,11 +226,11 @@ Depending on the business, topics may cover service choices, costs, comparisons,
 
 AudienceIntent updates four older pages each month. This keeps existing information useful instead of focusing only on new content.
 
-Older pages may contain outdated details, incomplete answers, unclear service descriptions, or missed customer questions. Updating them helps the website present a more accurate picture of the business. The monthly commitment is four page updates, alongside the four new articles. On AI Recommended™ Pro, it is 12 new articles and 12 page updates every month.
+Older pages may contain outdated details, incomplete answers, unclear service descriptions, or missed customer questions. Updating them helps the website present a more accurate picture of the business. The monthly commitment is four page updates, alongside the four new articles. On AI Recommended Pro, it is 12 new articles and 12 page updates every month.
 
 ### 6. Weekly Visibility Report With 100 Prompts Tracked Daily
 
-AudienceIntent tracks 100 customer-style prompts daily and provides a weekly visibility report. The paid service tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity. AI Recommended™ Pro tracks 500 prompts daily across 6 AI platforms.
+AudienceIntent tracks 100 customer-style prompts daily and provides a weekly visibility report. The paid service tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity. AI Recommended Pro tracks 500 prompts daily across 6 AI platforms.
 
 Daily tracking gives a broader view than checking one question once. The weekly report helps you review changes over time without treating a single answer as a permanent result. AI answers can vary, so repeated observation matters.
 
@@ -242,7 +242,7 @@ A competitor’s appearance is useful context, not proof that copying its conten
 
 ### 8. Monthly Progress Call and Shared Slack Channel
 
-AI Recommended™ includes a monthly progress call and a shared Slack channel. On Pro, the strategy call is every two weeks. You have a way to discuss the work, ask questions, and review progress with the team.
+AI Recommended includes a monthly progress call and a shared Slack channel. On Pro, the strategy call is every two weeks. You have a way to discuss the work, ask questions, and review progress with the team.
 
 The call connects the reporting with the work being done. Slack provides a shared place for communication between calls. You do not have to interpret a software dashboard and decide what to do on your own.
 
@@ -254,9 +254,9 @@ This is specific business-information work. It is not digital PR, third-party co
 
 ## Which AI Platforms Does the Paid Service Track?
 
-AI Recommended™ tracks three platforms: ChatGPT, Google AI, and Perplexity. Google AI tracking includes both AI Overviews and AI Mode. AI Recommended™ Pro tracks six: ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews, and AI Mode.
+AI Recommended tracks three platforms: ChatGPT, Google AI, and Perplexity. Google AI tracking includes both AI Overviews and AI Mode. AI Recommended Pro tracks six: ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews, and AI Mode.
 
-| Platform | AI Recommended™ | AI Recommended™ Pro |
+| Platform | AI Recommended | AI Recommended Pro |
 | --- | --- | --- |
 | ChatGPT | Yes | Yes |
 | Google AI | Yes: AI Overviews and AI Mode | Yes: AI Overviews and AI Mode |
@@ -268,16 +268,16 @@ The free tool has a different scope. The **Free AI Check** asks ChatGPT, Claude,
 
 You can [run the Free AI Check](https://report.audienceintent.ai/) before deciding whether you need help. It takes about two minutes, needs no signup to run, and shows whether AI names your business or a competitor, along with what to fix.
 
-## How Much Does AI Recommended™ Cost?
+## How Much Does AI Recommended Cost?
 
-There are two plans, both with a 90-day minimum and then month to month. AI Recommended™, for small businesses, is $1,997/month for the first 3 months, then $997/month. AI Recommended™ Pro, for medium to large businesses, is $4,997/month for the first 3 months, then $3,997/month. On either plan, you can pay your first 3 months upfront and save.
+There are two plans, both with a 90-day minimum and then month to month. AI Recommended, for small businesses, is $1,997/month for the first 3 months, then $997/month. AI Recommended Pro, for medium to large businesses, is $4,997/month for the first 3 months, then $3,997/month. On either plan, you can pay your first 3 months upfront and save.
 
 | Plan and payment | First 90 days | After the first 90 days |
 | --- | --- | --- |
-| AI Recommended™, monthly | $1,997/month; $5,991 total | $997/month, month to month |
-| AI Recommended™, upfront | $5,000 total; saves $991 | $997/month, month to month |
-| AI Recommended™ Pro, monthly | $4,997/month; $14,991 total | $3,997/month, month to month |
-| AI Recommended™ Pro, upfront | $12,000 total; saves $2,991 | $3,997/month, month to month |
+| AI Recommended, monthly | $1,997/month; $5,991 total | $997/month, month to month |
+| AI Recommended, upfront | $5,000 total; saves $991 | $997/month, month to month |
+| AI Recommended Pro, monthly | $4,997/month; $14,991 total | $3,997/month, month to month |
+| AI Recommended Pro, upfront | $12,000 total; saves $2,991 | $3,997/month, month to month |
 
 The price is set by the work, not by what your business makes. Pro adds a Prompt Universe, 500 prompts across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, a strategy call every two weeks, ready-to-post social for every new article, one external publisher feature per quarter, and ChatGPT Business Hub setup where eligible. [Compare both plans](https://www.audienceintent.ai/#pricing).
 
@@ -287,7 +287,7 @@ For a broader look at comparing providers and scopes, see [what AI search visibi
 
 ## How Long Does It Take to See Results?
 
-Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis, which is why AI Recommended™ starts with 90 days.
+Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis, which is why AI Recommended starts with 90 days.
 
 | Platform | What to expect |
 | --- | --- |
@@ -331,13 +331,13 @@ AudienceIntent’s client results include the following three outcomes. Each is 
 
 Read the [Vault Metal case study](https://www.audienceintent.ai/insights/how-vault-metal-went-from-invisible-in-ai-to-7-808-mentions-in-90-days) for more on that result.
 
-## Is AI Recommended™ a Replacement for SEO?
+## Is AI Recommended a Replacement for SEO?
 
-No. AI Recommended™ focuses on visibility in AI answers, while SEO focuses on visibility in search results. The two share useful foundations, including accessible pages, clear content, and accurate business information.
+No. AI Recommended focuses on visibility in AI answers, while SEO focuses on visibility in search results. The two share useful foundations, including accessible pages, clear content, and accurate business information.
 
 A good Google ranking does not guarantee an AI recommendation. Equally, appearing in an AI answer does not prove that your website ranks well for the searches that matter to your business.
 
-| Question | SEO | AI Recommended™ |
+| Question | SEO | AI Recommended |
 | --- | --- | --- |
 | Main focus | Visibility in search results | Visibility in AI answers |
 | Common measures | Rankings, search clicks, organic traffic | Mentions, citations, visibility across tracked prompts |
@@ -350,41 +350,41 @@ AI’s growth is a reason to review how customers find you, not a reason to aban
 
 For the practical differences, read [AEO vs SEO: why they’re different and why you need both](https://www.audienceintent.ai/insights/aeo-vs-seo).
 
-## Who Is AI Recommended™ For—and What Is Outside Its Scope?
+## Who Is AI Recommended For—and What Is Outside Its Scope?
 
-AI Recommended™ is for business owners who want ongoing help making their business easier to find and recommend in AI answers. It is most relevant when customers ask AI to compare providers, explain options, or suggest a business in their area.
+AI Recommended is for business owners who want ongoing help making their business easier to find and recommend in AI answers. It is most relevant when customers ask AI to compare providers, explain options, or suggest a business in their area.
 
 Examples include a homeowner comparing local service providers, a traveler choosing an experience, or a business owner researching a supplier. The useful starting question is whether AI answers the questions your customers ask—and whose name appears.
 
-AI Recommended™ is not a general marketing package. It does not include paid ads, social media management, website builds, SMS or text marketing, lead reactivation, missed-call or lead-response tools, phone outreach, or self-serve software.
+AI Recommended is not a general marketing package. It does not include paid ads, social media management, website builds, SMS or text marketing, lead reactivation, missed-call or lead-response tools, phone outreach, or self-serve software.
 
 It also does not sell guaranteed recommendations. Be cautious of any provider claiming it can ensure your business appears in a particular AI answer. Read [why nobody can guarantee a number-one AI answer](https://www.audienceintent.ai/insights/no-one-can-guarantee-youll-be-the-number-1-answer-in-ai-search-heres-what-actually-works) before comparing promises.
 
 ## Frequently Asked Questions
 
-### What is AI Recommended™?
+### What is AI Recommended?
 
-AI Recommended™ is AudienceIntent’s done-for-you monthly AEO service. A real team handles website improvements, customer question research, content, brand fixes, and reporting to help businesses get recommended by AI. It is not self-serve software.
+AI Recommended is AudienceIntent’s done-for-you monthly AEO service. A real team handles website improvements, customer question research, content, brand fixes, and reporting to help businesses get recommended by AI. It is not self-serve software.
 
 ### What is included every month?
 
-The service includes crawler access work; schema, sitemap, and on-page fixes; customer question research; four new articles; four older page updates; a weekly visibility report with 100 prompts tracked daily; tracking for up to five competitors; and a monthly progress call plus shared Slack channel. Google Business Profile optimization and consistent name, address, and phone information across major profiles are also included. AI Recommended™ Pro raises this to 12 new articles, 12 page updates, 500 prompts across 6 AI platforms, up to 10 competitors, and a strategy call every two weeks.
+The service includes crawler access work; schema, sitemap, and on-page fixes; customer question research; four new articles; four older page updates; a weekly visibility report with 100 prompts tracked daily; tracking for up to five competitors; and a monthly progress call plus shared Slack channel. Google Business Profile optimization and consistent name, address, and phone information across major profiles are also included. AI Recommended Pro raises this to 12 new articles, 12 page updates, 500 prompts across 6 AI platforms, up to 10 competitors, and a strategy call every two weeks.
 
-### How much does AI Recommended™ cost?
+### How much does AI Recommended cost?
 
-It costs $1,997/month for a 90-day minimum, then $997/month month to month. You can instead pay $5,000 upfront for the first 90 days, saving $991. AI Recommended™ Pro, for medium to large businesses, is $4,997/month for a 90-day minimum, then $3,997/month, or $12,000 upfront for the first 90 days, saving $2,991.
+It costs $1,997/month for a 90-day minimum, then $997/month month to month. You can instead pay $5,000 upfront for the first 90 days, saving $991. AI Recommended Pro, for medium to large businesses, is $4,997/month for a 90-day minimum, then $3,997/month, or $12,000 upfront for the first 90 days, saving $2,991.
 
 ### Which AI platforms does the paid service track?
 
-AI Recommended™ tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity. The Free AI Check has a broader scope and checks ChatGPT, Claude, Gemini, Perplexity, and Google AI; that is a one-time check, not daily tracking. AI Recommended™ Pro tracks six platforms daily: ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews, and AI Mode.
+AI Recommended tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity. The Free AI Check has a broader scope and checks ChatGPT, Claude, Gemini, Perplexity, and Google AI; that is a one-time check, not daily tracking. AI Recommended Pro tracks six platforms daily: ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews, and AI Mode.
 
-### How long does AI Recommended™ take to work?
+### How long does AI Recommended take to work?
 
 Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why the service starts with 90 days; these are expectations, not guaranteed outcomes.
 
-### Do I still need SEO if I use AI Recommended™?
+### Do I still need SEO if I use AI Recommended?
 
-Yes, SEO and AI visibility serve related but different needs. SEO helps people find your pages in search results; AI Recommended™ focuses on visibility in AI answers. Clear content and an accessible website support both, but success in one does not guarantee success in the other.
+Yes, SEO and AI visibility serve related but different needs. SEO helps people find your pages in search results; AI Recommended focuses on visibility in AI answers. Clear content and an accessible website support both, but success in one does not guarantee success in the other.
 
 ### Does AudienceIntent guarantee AI recommendations?
 
@@ -398,4 +398,4 @@ Run the Free AI Check at https://report.audienceintent.ai/. It asks ChatGPT, Cla
 
 Find out whether AI names your business or a competitor. [Run the Free AI Check](https://report.audienceintent.ai/) in about two minutes, with no signup needed to run it.
 
-Want the work done for you? AI Recommended™ is AudienceIntent’s done-for-you monthly service.
+Want the work done for you? AI Recommended is AudienceIntent’s done-for-you monthly service.

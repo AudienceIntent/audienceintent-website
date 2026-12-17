@@ -364,6 +364,8 @@ Claiming your profile is the starting point. Getting recommended consistently re
 
 > **The businesses winning in AI search right now are the ones who started treating it as a real channel six months ago.** The ones who wait another six months will be playing catch-up.
 
+Business Hub was only the first step. Read [what ChatGPT Wallet means for your business](https://www.audienceintent.ai/insights/chatgpt-wallet-is-the-signal-every-business-owner-needed-to-see).
+
 If you want to see where your business currently stands across ChatGPT, Google AI, and Perplexity, the [AudienceIntent Insights hub](https://www.audienceintent.ai/insights) has resources to help you understand the landscape.
 
 And if you want someone to do the work for you, that's exactly what we do. Two plans, fixed prices, weekly proof that it's working. [Book a call](https://www.audienceintent.ai) and we'll show you where you stand today.

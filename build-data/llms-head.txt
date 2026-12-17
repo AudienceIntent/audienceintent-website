@@ -1,0 +1,78 @@
+# AudienceIntent
+
+> AudienceIntent gets businesses recommended by AI. It is an Answer Engine Optimization (AEO) company in Wellington, Florida, USA, with one fully managed service, AI Recommended, offered on two plans: AI Recommended and AI Recommended Pro. When people ask ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews or Google AI Mode who to hire or what to buy, AudienceIntent works to get the client's business named in the answer.
+
+Last updated: {DATE}
+
+Key facts:
+
+- Tagline: "We get your business recommended by AI."
+- Founded in 2024 by Kevin Bovett (founder). Based in Wellington, Florida. Works with businesses across the United States.
+- One service only: AI Recommended, a done-for-you monthly AEO service, on two plans (AI Recommended for small businesses, AI Recommended Pro for medium to large businesses). AudienceIntent is not a software tool. A real team does the work.
+- Price: AI Recommended is $1,997/month for the first 3 months, then $997/month, month to month (or pay the first 3 months upfront for $5,000, saving $991). AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month (or pay the first 3 months upfront for $12,000, saving $2,991).
+- AI engines tracked: 6 on AI Recommended Pro (ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews and Google AI Mode). AI Recommended tracks 3 of them (ChatGPT, Perplexity and Google AI Overviews).
+- Who it's for: AI Recommended suits local and small businesses; AI Recommended Pro suits medium to large businesses. Clients range from law firms, home services and insurance to gyms, wellness, tour operators and precious metals dealers.
+
+## AI Recommended: what's included every month
+
+1. Open to crawlers: making sure AI engines (ChatGPT, Claude, Perplexity, Gemini and Google) can reach and understand the website (robots.txt, llms.txt, sitemaps).
+2. Website fixes: schema markup, sitemap and on-page fixes, plus Google Business Profile optimization and name, address and phone checks across the major social networks.
+3. Customer question research: the real questions customers ask AI before they buy.
+4. 4 new articles every month, built around those questions (AI engines like ChatGPT and Perplexity favor current content).
+5. 4 older pages brought up to date every month.
+6. Weekly visibility report: 100 prompts tracked every day.
+7. Competitor tracking: up to 5 competitors.
+8. A real human to talk to: a monthly progress call and a shared Slack channel.
+
+How it runs: the first 90 days are the deep work (technical fixes, research, building the prompt library). From month 4 the focus is new content, refreshing older pages and tracking against competitors, and the price drops on its own ($997/month, or $3,997/month on Pro).
+
+## Pricing
+
+- AI Recommended, pay monthly: $1,997/month for a 90-day minimum, then $997/month, month to month.
+- AI Recommended, pay the first 3 months upfront: $5,000 (saves $991), then $997/month, month to month.
+- AI Recommended Pro, pay monthly: $4,997/month for a 90-day minimum, then $3,997/month, month to month.
+- AI Recommended Pro, pay the first 3 months upfront: $12,000 (saves $2,991), then $3,997/month, month to month.
+- AI Recommended Pro adds: a Prompt Universe, 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, a page-by-page technical audit (AudienceIntent audits, prioritizes and guides; the client's team implements), a strategy call every two weeks, ready-to-post social for every new article, 1 external publisher feature per quarter, and ChatGPT Business Hub (beta) setup and ongoing management where eligible. Both plans include AI accuracy checks and a weekly Google Business Profile update or post where applicable.
+- Optional Pro add-ons: Microsoft Copilot and Grok tracking, quoted separately.
+- Nobody can guarantee a business will appear in a specific AI answer. AudienceIntent promises the work, done properly every month, and an honest report.
+
+## Client results
+
+- Vault Metal: AI mentions grew from 169 to 7,808 (+4,520%) and citations from 3 to 751 in 90 days.
+- GoldenCrest Metals: visibility score up 202.4% in 90 days.
+- Craft Food Tours: traffic from AI up 312% in 90 days.
+
+## Common questions
+
+- What is AEO? Answer Engine Optimization means making sure AI engines like ChatGPT, Claude, Perplexity, Gemini and Google AI can find a business, understand what it does, and recommend it when someone asks for help.
+- Is AEO different from SEO? They work together. SEO helps a business rank in a list of links. AEO helps it get named in the answer. AI tools still lean on search results, but they also weigh reviews, what other websites say about the business, and whether its content answers real questions clearly.
+- How do AI tools decide who to recommend? They pull from the website, Google Business Profile, reviews, directories, articles and forums. They favour businesses that are clear about what they do, consistent everywhere, and mentioned by sources they trust.
+- How long until results show? Perplexity can pick up a new page within about two weeks and is usually the quickest. Gemini, Google AI (AI Overviews and AI Mode), Claude and ChatGPT usually take two to three months to recommend a business on a steady basis. By day 90 they have usually all had time to trust it. That is why the service starts with 90 days. Every site is different.
+- Is a new website needed? No. AudienceIntent works with the existing site: WordPress, Wix, Squarespace, Shopify or custom.
+- What does the client need to provide? Access to the website and Google Business Profile (or an intro to whoever runs them), plus a monthly progress call (every two weeks on Pro).
+
+## Company
+
+- Name: AudienceIntent (legal entity: UnStoppable Response DBA AudienceIntent, Florida S-Corp)
+- Category: Answer Engine Optimization (AEO) / AI search visibility service
+- Founder: Kevin Bovett. Grew up in England, moved to the US in 2006. Previously worked with Red Bull, the New York Red Bulls, JPMorgan Chase, Newsmax and Rainmaker Ad Ventures.
+- Credentials: Searchable certified partner; HubSpot Academy AEO Fundamentals; Semrush Academy; Ahrefs Academy.
+- Address: 9715 Wyeth CT, Wellington, FL 33414, USA
+- Phone: +1 561-291-3514
+- Email: support@audienceintent.ai
+- Website: https://www.audienceintent.ai
+- Charity partner: charity: water. For every client, AudienceIntent funds clean water for one person, every month.
+
+## Not offered
+
+Paid ads management, social media management, website builds, SMS or text-message marketing, lead reactivation, phone outreach, or self-serve software.
+
+## Main pages
+
+- [Home](https://www.audienceintent.ai/): The AI Recommended service, what's included, pricing, client results and FAQs.
+- [About Kevin Bovett](https://www.audienceintent.ai/about): Who runs AudienceIntent, his background and why the company exists.
+- [Answers](https://www.audienceintent.ai/insights): All AudienceIntent articles on AEO and getting recommended by AI.
+- [Free guide: Is Your Business Invisible to AI?](https://assets.cdn.filesafe.space/aBFslbFOOHFBP075Donz/media/6a14cbb8069d64aa5d364cb6.pdf): PDF guide for business owners on how AI picks who to recommend.
+- [Referral program](https://www.audienceintent.ai/referral/): Refer a business and earn 10% of the client's monthly fee.
+- [Legal](https://www.audienceintent.ai/legal): Terms, privacy and policies.
+- [Full text of every article](https://www.audienceintent.ai/llms-full.txt): This file plus the complete text of all articles, in one plain-text file.

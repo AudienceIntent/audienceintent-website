@@ -5,7 +5,7 @@ date: 2026-09-03T11:40:00.000-04:00
 category: Company News
 author: Kevin Bovett - AudienceIntent
 description: See how Vault Metal grew from 169 AI mentions to 7,808 in 90 days
-  with AI Recommended™. Read the results and get your free AI Visibility Report.
+  with AI Recommended. Read the results and get your free AI Visibility Report.
 focus_keyword: Vault Metal
 image: /images/uploads/thumbs/how-vault-metal-went-from-invisible-in-ai-to-7-808-mentions-in-90-days.jpg
 og_image: /images/uploads/thumbs/how-vault-metal-went-from-invisible-in-ai-to-7-808-mentions-in-90-days.jpg
@@ -17,7 +17,7 @@ schema: >-
         "@type": "Article",
         "@id": "https://www.audienceintent.ai/insights/how-vault-metal-went-from-invisible-in-ai-to-7-808-mentions-in-90-days#article",
         "headline": "How Vault Metal Went From Invisible in AI to 7,808 Mentions in 90 Days",
-        "description": "See how Vault Metal grew from 169 AI mentions to 7,808 in 90 days with AI Recommended™. Read the results and get your free AI Visibility Report.",
+        "description": "See how Vault Metal grew from 169 AI mentions to 7,808 in 90 days with AI Recommended. Read the results and get your free AI Visibility Report.",
         "image": {
           "@type": "ImageObject",
           "url": "https://www.audienceintent.ai/images/uploads/thumbs/how-vault-metal-went-from-invisible-in-ai-to-7-808-mentions-in-90-days.jpg",
@@ -103,7 +103,7 @@ schema: >-
             "name": "How long does it take to see results from AI visibility work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Vault Metal's numbers moved significantly within 90 days. Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why AI Recommended™ starts with 90 days. Results vary by industry, category, and how much accurate information about your business already exists online."
+              "text": "Vault Metal's numbers moved significantly within 90 days. Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why AI Recommended starts with 90 days. Results vary by industry, category, and how much accurate information about your business already exists online."
             }
           },
           {
@@ -143,7 +143,7 @@ Ask an AI a relevant question about their category, and Vault Metal barely came 
 
 ## What We Did
 
-We ran our [AI Recommended™](https://www.audienceintent.ai/) campaign for Vault Metal. The goal was straightforward: make sure AI platforms actually knew who Vault Metal was, what they did, and why they were worth recommending.
+We ran our [AI Recommended](https://www.audienceintent.ai/) campaign for Vault Metal. The goal was straightforward: make sure AI platforms actually knew who Vault Metal was, what they did, and why they were worth recommending.
 
 That means fixing the website, answering customer questions, optimizing the Google Business Profile, and keeping the business's name, address, and phone number consistent across major profiles. It's not about gaming a system. It's about making sure the information is there in the first place.
 
@@ -218,7 +218,7 @@ A mention means an AI assistant named your business in an answer. A citation mea
 
 ### How long does it take to see results from AI visibility work?
 
-Vault Metal's numbers moved significantly within 90 days. Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why AI Recommended™ starts with 90 days. Results vary by industry, category, and how much accurate information about your business already exists online.
+Vault Metal's numbers moved significantly within 90 days. Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why AI Recommended starts with 90 days. Results vary by industry, category, and how much accurate information about your business already exists online.
 
 ### Does AI visibility replace SEO?
 

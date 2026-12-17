@@ -85,7 +85,7 @@ schema: >-
 ---
 Most marketing reports tell you how many people visited your website. That is a useful number, but it answers the wrong question when potential customers ask AI assistants for recommendations instead of clicking on search results.
 
-AI Recommended™ is built to answer a different question: when someone asks ChatGPT, Google AI (AI Overviews and AI Mode), or Perplexity for a recommendation in your category, does your business show up? And if it does, how prominently, how positively, and how often?
+AI Recommended is built to answer a different question: when someone asks ChatGPT, Google AI (AI Overviews and AI Mode), or Perplexity for a recommendation in your category, does your business show up? And if it does, how prominently, how positively, and how often?
 
 The metrics that answer those questions are not the ones in your Google Analytics dashboard. They live in a separate measurement framework built specifically for AI search behavior. This article explains every metric in that framework, how each one is calculated, what it means for your business, and how to connect the numbers to revenue.
 
@@ -252,7 +252,7 @@ Once a business has built a dense third-party footprint and is consistently name
 
 This is the most operationally specific metric in the reporting framework, and often the one that produces the most immediate strategic clarity.
 
-Our weekly report tracks ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity, with 100 customer prompts tracked daily and up to 5 competitors. On AI Recommended™ Pro, it covers 500 prompts across 6 AI platforms and up to 10 competitors. The output is a per-prompt record of whether your business appeared, where it ranked, and what the AI said.
+Our weekly report tracks ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity, with 100 customer prompts tracked daily and up to 5 competitors. On AI Recommended Pro, it covers 500 prompts across 6 AI platforms and up to 10 competitors. The output is a per-prompt record of whether your business appeared, where it ranked, and what the AI said.
 
 ### How the Prompt Set Is Built
 
@@ -264,6 +264,8 @@ The initial prompt set is developed during onboarding based on your category, ge
 | Category comparison | "What should I look for in a company like this?" | Positions you as the authority answer for evaluation criteria |
 | Problem-based | "Who can help me solve this specific problem?" | Captures demand at the problem-awareness stage |
 | Competitor-adjacent | "How does \[your business\] compare to \[competitor\]?" | Captures users already evaluating you against alternatives |
+
+Want to build a set like this yourself? Here is [how to build an AEO prompt set that drives recommendations](https://www.audienceintent.ai/insights/are-you-tracking-the-wrong-prompts-how-to-build-an-aeo-prompt-set-that-drives-recommendations).
 
 ### Reading the Prompt Report
 
@@ -303,7 +305,7 @@ Citation tracking does more than count how many times AI platforms link to sourc
 
 ### What This Means for Earned Media Strategy
 
-These are general suggestions for your business, not included services. AI Recommended™ does not provide digital PR, review management, directory management, or social media management. It includes Google Business Profile optimization and consistent name, address, and phone information across major profiles.
+These are general suggestions for your business, not included services. AI Recommended does not provide digital PR, review management, directory management, or social media management. It includes Google Business Profile optimization and consistent name, address, and phone information across major profiles.
 
 The citation source data in your weekly report shows which specific domains generated citations for your business in the reporting period. That list is your earned media map.
 
@@ -351,7 +353,7 @@ ChatGPT has about 1.2 billion weekly active users ([OpenAI, November 2026](https
 
 AI engines like ChatGPT and Perplexity favor content that’s current. About half of what they cite was published or updated in the last three months.
 
-Perplexity performs a real-time web search for every single query. There is no knowledge cutoff. Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why AI Recommended™ starts with 90 days.
+Perplexity performs a real-time web search for every single query. There is no knowledge cutoff. Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why AI Recommended starts with 90 days.
 
 **What Perplexity favors:**
 
@@ -393,7 +395,7 @@ Grok has the highest brand citation rate of any major platform studied at 27%, c
 
 Because only 11% of domains are cited by both ChatGPT and Perplexity, and the platform-specific citation logic varies this significantly, a single-platform optimization strategy will leave most of your potential AI visibility on the table.
 
-AI Recommended™ focuses on ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity. The Claude and Grok sections above are general education, not paid-service tracking coverage. Your weekly report breaks down visibility across the three tracked platforms so you can see where you are strong, where you are absent, and what to work on next.
+AI Recommended focuses on ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity. The Claude and Grok sections above are general education, not paid-service tracking coverage. Your weekly report breaks down visibility across the three tracked platforms so you can see where you are strong, where you are absent, and what to work on next.
 
 ## Technical Health and Crawler Accessibility
 
@@ -415,7 +417,7 @@ All of the metrics above assume one thing: that AI systems can actually find and
 
 ### What the Technical Audit Checks
 
-The AI Recommended™ onboarding audit covers the technical signals that determine crawler accessibility and citation eligibility:
+The AI Recommended onboarding audit covers the technical signals that determine crawler accessibility and citation eligibility:
 
 ### Crawlability Signals
 
@@ -491,7 +493,7 @@ None of these metrics can be improved without first knowing where you stand. The
 
 Start with the [Free AI Check](https://report.audienceintent.ai/) to see whether AI names your business or a competitor and what to fix.
 
-For a deeper look at how AI Recommended™ works and what the full service includes, the [complete guide to getting cited by ChatGPT, Gemini, and Perplexity](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) covers the methodology in detail.
+For a deeper look at how AI Recommended works and what the full service includes, the [complete guide to getting cited by ChatGPT, Gemini, and Perplexity](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) covers the methodology in detail.
 
 The measurement framework exists because visibility without measurement is guesswork. Your weekly report helps you decide what to improve next. Nobody can guarantee your business will appear in a specific AI answer. We promise the work, done properly every month, and an honest report. That is the standard we hold ourselves to, and the standard you should hold any AI visibility investment to.
 
@@ -507,7 +509,7 @@ A mention is when AI says your business name. A citation is when it also links t
 
 ### Which AI platforms does AudienceIntent track?
 
-ChatGPT, Google AI (AI Overviews and AI Mode) and Perplexity. We track 100 customer prompts every day, plus up to 5 competitors. On AI Recommended™ Pro, we track 500 prompts across 6 AI platforms, plus up to 10 competitors.
+ChatGPT, Google AI (AI Overviews and AI Mode) and Perplexity. We track 100 customer prompts every day, plus up to 5 competitors. On AI Recommended Pro, we track 500 prompts across 6 AI platforms, plus up to 10 competitors.
 
 ### How often will I get a report?
 

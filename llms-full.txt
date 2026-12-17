@@ -1,21 +1,21 @@
 # AudienceIntent (full text)
 
-> AudienceIntent gets businesses recommended by AI. It is an Answer Engine Optimization (AEO) company in Wellington, Florida, USA, with one fully managed service, AI Recommended™, offered on two plans: AI Recommended and AI Recommended Pro. When people ask ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews or Google AI Mode who to hire or what to buy, AudienceIntent works to get the client's business named in the answer.
+> AudienceIntent gets businesses recommended by AI. It is an Answer Engine Optimization (AEO) company in Wellington, Florida, USA, with one fully managed service, AI Recommended, offered on two plans: AI Recommended and AI Recommended Pro. When people ask ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews or Google AI Mode who to hire or what to buy, AudienceIntent works to get the client's business named in the answer.
 
-This is the full-text version of https://www.audienceintent.ai/llms.txt. It holds the company facts below, then the complete text of all 28 articles from https://www.audienceintent.ai/insights/ (the "Answers" hub), each with its URL and publish date.
+This is the full-text version of https://www.audienceintent.ai/llms.txt. It holds the company facts below, then the complete text of all 29 articles from https://www.audienceintent.ai/insights/ (the "Answers" hub), each with its URL and publish date.
 
-Last updated: 2026-12-12
+Last updated: 2026-12-17
 
 Key facts:
 
 - Tagline: "We get your business recommended by AI."
-- Founded in 2024 by Kevin Bovett (founder and CEO). Based in Wellington, Florida. Works with businesses across the United States.
-- One service only: AI Recommended™, a done-for-you monthly AEO service, on two plans (AI Recommended for small businesses, AI Recommended Pro for medium to large businesses). AudienceIntent is not a software tool. A real team does the work.
+- Founded in 2024 by Kevin Bovett (founder). Based in Wellington, Florida. Works with businesses across the United States.
+- One service only: AI Recommended, a done-for-you monthly AEO service, on two plans (AI Recommended for small businesses, AI Recommended Pro for medium to large businesses). AudienceIntent is not a software tool. A real team does the work.
 - Price: AI Recommended is $1,997/month for the first 3 months, then $997/month, month to month (or pay the first 3 months upfront for $5,000, saving $991). AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month (or pay the first 3 months upfront for $12,000, saving $2,991).
 - AI engines tracked: 6 on AI Recommended Pro (ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews and Google AI Mode). AI Recommended tracks 3 of them (ChatGPT, Perplexity and Google AI Overviews).
 - Who it's for: AI Recommended suits local and small businesses; AI Recommended Pro suits medium to large businesses. Clients range from law firms, home services and insurance to gyms, wellness, tour operators and precious metals dealers.
 
-## AI Recommended™: what's included every month
+## AI Recommended: what's included every month
 
 1. Open to crawlers: making sure AI engines (ChatGPT, Claude, Perplexity, Gemini and Google) can reach and understand the website (robots.txt, llms.txt, sitemaps).
 2. Website fixes: schema markup, sitemap and on-page fixes, plus Google Business Profile optimization and name, address and phone checks across the major social networks.
@@ -57,9 +57,10 @@ How it runs: the first 90 days are the deep work (technical fixes, research, bui
 
 - Name: AudienceIntent (legal entity: UnStoppable Response DBA AudienceIntent, Florida S-Corp)
 - Category: Answer Engine Optimization (AEO) / AI search visibility service
-- Founder and CEO: Kevin Bovett. Grew up in England, moved to the US in 2006. Previously worked with Red Bull, the New York Red Bulls, JPMorgan Chase, Newsmax and Rainmaker Ad Ventures.
+- Founder: Kevin Bovett. Grew up in England, moved to the US in 2006. Previously worked with Red Bull, the New York Red Bulls, JPMorgan Chase, Newsmax and Rainmaker Ad Ventures.
 - Credentials: Searchable certified partner; HubSpot Academy AEO Fundamentals; Semrush Academy; Ahrefs Academy.
 - Address: 9715 Wyeth CT, Wellington, FL 33414, USA
+- Phone: +1 561-291-3514
 - Email: support@audienceintent.ai
 - Website: https://www.audienceintent.ai
 - Charity partner: charity: water. For every client, AudienceIntent funds clean water for one person, every month.
@@ -70,7 +71,7 @@ Paid ads management, social media management, website builds, SMS or text-messag
 
 ## Main pages
 
-- [Home](https://www.audienceintent.ai/): The AI Recommended™ service, what's included, pricing, client results and FAQs.
+- [Home](https://www.audienceintent.ai/): The AI Recommended service, what's included, pricing, client results and FAQs.
 - [About Kevin Bovett](https://www.audienceintent.ai/about): Who runs AudienceIntent, his background and why the company exists.
 - [Answers](https://www.audienceintent.ai/insights): All AudienceIntent articles on AEO and getting recommended by AI.
 - [Free guide: Is Your Business Invisible to AI?](https://assets.cdn.filesafe.space/aBFslbFOOHFBP075Donz/media/6a14cbb8069d64aa5d364cb6.pdf): PDF guide for business owners on how AI picks who to recommend.
@@ -284,7 +285,7 @@ See the [Vault Metal case study](https://www.audienceintent.ai/insights/how-vaul
 
 #### What Does Done-for-You AEO Include?
 
-AudienceIntent offers one service, **AI Recommended™**, on two plans: AI Recommended for small businesses and AI Recommended Pro for medium to large businesses. It is a done-for-you monthly AEO service delivered by a real team, not self-serve software. Its ongoing tracking covers **ChatGPT, Google AI—AI Overviews and AI Mode—and Perplexity**.
+AudienceIntent offers one service, **AI Recommended**, on two plans: AI Recommended for small businesses and AI Recommended Pro for medium to large businesses. It is a done-for-you monthly AEO service delivered by a real team, not self-serve software. Its ongoing tracking covers **ChatGPT, Google AI—AI Overviews and AI Mode—and Perplexity**.
 
 Every month includes:
 
@@ -301,7 +302,7 @@ Every month includes:
 
 Included brand fixes cover Google Business Profile optimization and consistent name, address, and phone details across major profiles.
 
-The price is **$1,997 per month for a 90-day minimum, then $997 per month, month to month**. Alternatively, pay **$5,000 upfront for the first 90 days**, saving **$991**. For medium to large businesses, AI Recommended™ Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
+The price is **$1,997 per month for a 90-day minimum, then $997 per month, month to month**. Alternatively, pay **$5,000 upfront for the first 90 days**, saving **$991**. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
 
 The scope is ongoing AEO work and reporting. It is not a promise to control what an AI platform recommends.
 
@@ -339,7 +340,7 @@ Establish a baseline before buying services or rewriting your site. Check whethe
 
 Run the [Free AI Check](https://report.audienceintent.ai/). It asks ChatGPT, Claude, Gemini, Perplexity, and Google AI the questions your customers ask, shows whether they name you or a competitor, and lists what to fix. It takes about two minutes. No signup is needed to run it.
 
-Want the work done for you? [AI Recommended™ is AudienceIntent's done-for-you monthly AEO service](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity).
+Want the work done for you? [AI Recommended is AudienceIntent's done-for-you monthly AEO service](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity).
 
 #### Watch the short explanation
 
@@ -549,7 +550,7 @@ Compare repeated tests against the baseline. Look for relevant mentions, accurat
 
 #### What AudienceIntent Handles Alongside SEO
 
-AudienceIntent's AI Recommended™ is one done-for-you monthly AEO service, delivered by a real team—not self-serve software. It can work alongside your existing SEO provider.
+AudienceIntent's AI Recommended is one done-for-you monthly AEO service, delivered by a real team—not self-serve software. It can work alongside your existing SEO provider.
 
 Every month includes:
 - Crawler access work covering robots.txt, llms.txt, and sitemaps.
@@ -563,7 +564,7 @@ Every month includes:
 
 Brand fixes also include Google Business Profile optimization and consistent name, address, and phone information across major profiles.
 
-The price is **$1,997 per month for a 90-day minimum, then $997 per month month to month**. Or pay **$5,000 upfront for the first 90 days**, saving $991. For medium to large businesses, AI Recommended™ Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
+The price is **$1,997 per month for a 90-day minimum, then $997 per month month to month**. Or pay **$5,000 upfront for the first 90 days**, saving $991. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
 
 AudienceIntent promises the work, done properly every month, and an honest report—not a guaranteed position in an AI answer.
 
@@ -601,7 +602,7 @@ Yes. Local SEO helps customers find your business through search and maps. AEO h
 
 Run the [Free AI Check](https://report.audienceintent.ai/). It asks ChatGPT, Claude, Gemini, Perplexity, and Google AI the questions your customers ask, shows whether they name you or a competitor, and lists what to fix. It takes about two minutes, with no signup needed to run it.
 
-Want the work done for you? [AI Recommended™](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) is AudienceIntent's done-for-you monthly AEO service: We get your business recommended by AI.
+Want the work done for you? [AI Recommended](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) is AudienceIntent's done-for-you monthly AEO service: We get your business recommended by AI.
 
 ---
 
@@ -611,15 +612,15 @@ URL: https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-
 Published: 2026-06-07
 Summary: Learn how AudienceIntent's AI Recommended service works, what's included each month, which AI platforms it tracks, pricing, timelines, and client results.
 
-AI Recommended™ is AudienceIntent’s done-for-you monthly service that helps businesses get recommended by AI. A real team handles website fixes, customer question research, new articles, page updates, brand fixes, and visibility reporting across ChatGPT, Google AI, and Perplexity. It costs $1,997/month for a 90-day minimum, then $997/month month to month, or $5,000 upfront for the first 90 days. AI Recommended™ Pro, for medium to large businesses, is $4,997/month, then $3,997/month, or $12,000 upfront.
+AI Recommended is AudienceIntent’s done-for-you monthly service that helps businesses get recommended by AI. A real team handles website fixes, customer question research, new articles, page updates, brand fixes, and visibility reporting across ChatGPT, Google AI, and Perplexity. It costs $1,997/month for a 90-day minimum, then $997/month month to month, or $5,000 upfront for the first 90 days. AI Recommended Pro, for medium to large businesses, is $4,997/month, then $3,997/month, or $12,000 upfront.
 
-#### What Is AI Recommended™?
+#### What Is AI Recommended?
 
-AI Recommended™ is a monthly answer engine optimization service, often called AEO. Its purpose is to make your business easier for AI systems to find, understand, and recommend when customers ask relevant questions.
+AI Recommended is a monthly answer engine optimization service, often called AEO. Its purpose is to make your business easier for AI systems to find, understand, and recommend when customers ask relevant questions.
 
-AudienceIntent offers one service, AI Recommended™, on two plans: AI Recommended for small businesses and AI Recommended Pro for medium to large businesses. It is work done for you by a real team, not self-serve software or a dashboard you have to manage yourself.
+AudienceIntent offers one service, AI Recommended, on two plans: AI Recommended for small businesses and AI Recommended Pro for medium to large businesses. It is work done for you by a real team, not self-serve software or a dashboard you have to manage yourself.
 
-AudienceIntent was founded in 2024 by founder and CEO Kevin Bovett in Wellington, Florida. Its promise is simple: “We get your business recommended by AI.”
+AudienceIntent was founded in 2024 by founder Kevin Bovett in Wellington, Florida. Its promise is simple: “We get your business recommended by AI.”
 
 That describes the goal, not a guaranteed placement. AudienceIntent promises the work, done properly every month, and an honest report. No provider can control which business an AI system names in a particular answer.
 
@@ -639,9 +640,9 @@ There is no published universal formula or fixed number of sources that guarante
 
 For more detail, read [how AI decides which businesses to recommend](https://www.audienceintent.ai/insights/how-ai-search-engines-like-chatgpt-decide-which-businesses-to-recommend-and-how-to-be-one-of-them).
 
-#### What Does AI Recommended™ Include Every Month?
+#### What Does AI Recommended Include Every Month?
 
-AI Recommended™ includes eight recurring parts, plus brand fixes. The work covers website access, technical improvements, useful content, daily tracking, and regular communication.
+AI Recommended includes eight recurring parts, plus brand fixes. The work covers website access, technical improvements, useful content, daily tracking, and regular communication.
 
 ##### 1. Open to Crawlers
 
@@ -671,11 +672,11 @@ Depending on the business, topics may cover service choices, costs, comparisons,
 
 AudienceIntent updates four older pages each month. This keeps existing information useful instead of focusing only on new content.
 
-Older pages may contain outdated details, incomplete answers, unclear service descriptions, or missed customer questions. Updating them helps the website present a more accurate picture of the business. The monthly commitment is four page updates, alongside the four new articles. On AI Recommended™ Pro, it is 12 new articles and 12 page updates every month.
+Older pages may contain outdated details, incomplete answers, unclear service descriptions, or missed customer questions. Updating them helps the website present a more accurate picture of the business. The monthly commitment is four page updates, alongside the four new articles. On AI Recommended Pro, it is 12 new articles and 12 page updates every month.
 
 ##### 6. Weekly Visibility Report With 100 Prompts Tracked Daily
 
-AudienceIntent tracks 100 customer-style prompts daily and provides a weekly visibility report. The paid service tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity. AI Recommended™ Pro tracks 500 prompts daily across 6 AI platforms.
+AudienceIntent tracks 100 customer-style prompts daily and provides a weekly visibility report. The paid service tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity. AI Recommended Pro tracks 500 prompts daily across 6 AI platforms.
 
 Daily tracking gives a broader view than checking one question once. The weekly report helps you review changes over time without treating a single answer as a permanent result. AI answers can vary, so repeated observation matters.
 
@@ -687,7 +688,7 @@ A competitor’s appearance is useful context, not proof that copying its conten
 
 ##### 8. Monthly Progress Call and Shared Slack Channel
 
-AI Recommended™ includes a monthly progress call and a shared Slack channel. On Pro, the strategy call is every two weeks. You have a way to discuss the work, ask questions, and review progress with the team.
+AI Recommended includes a monthly progress call and a shared Slack channel. On Pro, the strategy call is every two weeks. You have a way to discuss the work, ask questions, and review progress with the team.
 
 The call connects the reporting with the work being done. Slack provides a shared place for communication between calls. You do not have to interpret a software dashboard and decide what to do on your own.
 
@@ -699,9 +700,9 @@ This is specific business-information work. It is not digital PR, third-party co
 
 #### Which AI Platforms Does the Paid Service Track?
 
-AI Recommended™ tracks three platforms: ChatGPT, Google AI, and Perplexity. Google AI tracking includes both AI Overviews and AI Mode. AI Recommended™ Pro tracks six: ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews, and AI Mode.
+AI Recommended tracks three platforms: ChatGPT, Google AI, and Perplexity. Google AI tracking includes both AI Overviews and AI Mode. AI Recommended Pro tracks six: ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews, and AI Mode.
 
-| Platform | AI Recommended™ | AI Recommended™ Pro |
+| Platform | AI Recommended | AI Recommended Pro |
 | --- | --- | --- |
 | ChatGPT | Yes | Yes |
 | Google AI | Yes: AI Overviews and AI Mode | Yes: AI Overviews and AI Mode |
@@ -713,16 +714,16 @@ The free tool has a different scope. The **Free AI Check** asks ChatGPT, Claude,
 
 You can [run the Free AI Check](https://report.audienceintent.ai/) before deciding whether you need help. It takes about two minutes, needs no signup to run, and shows whether AI names your business or a competitor, along with what to fix.
 
-#### How Much Does AI Recommended™ Cost?
+#### How Much Does AI Recommended Cost?
 
-There are two plans, both with a 90-day minimum and then month to month. AI Recommended™, for small businesses, is $1,997/month for the first 3 months, then $997/month. AI Recommended™ Pro, for medium to large businesses, is $4,997/month for the first 3 months, then $3,997/month. On either plan, you can pay your first 3 months upfront and save.
+There are two plans, both with a 90-day minimum and then month to month. AI Recommended, for small businesses, is $1,997/month for the first 3 months, then $997/month. AI Recommended Pro, for medium to large businesses, is $4,997/month for the first 3 months, then $3,997/month. On either plan, you can pay your first 3 months upfront and save.
 
 | Plan and payment | First 90 days | After the first 90 days |
 | --- | --- | --- |
-| AI Recommended™, monthly | $1,997/month; $5,991 total | $997/month, month to month |
-| AI Recommended™, upfront | $5,000 total; saves $991 | $997/month, month to month |
-| AI Recommended™ Pro, monthly | $4,997/month; $14,991 total | $3,997/month, month to month |
-| AI Recommended™ Pro, upfront | $12,000 total; saves $2,991 | $3,997/month, month to month |
+| AI Recommended, monthly | $1,997/month; $5,991 total | $997/month, month to month |
+| AI Recommended, upfront | $5,000 total; saves $991 | $997/month, month to month |
+| AI Recommended Pro, monthly | $4,997/month; $14,991 total | $3,997/month, month to month |
+| AI Recommended Pro, upfront | $12,000 total; saves $2,991 | $3,997/month, month to month |
 
 The price is set by the work, not by what your business makes. Pro adds a Prompt Universe, 500 prompts across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, a strategy call every two weeks, ready-to-post social for every new article, one external publisher feature per quarter, and ChatGPT Business Hub setup where eligible. [Compare both plans](https://www.audienceintent.ai/#pricing).
 
@@ -732,7 +733,7 @@ For a broader look at comparing providers and scopes, see [what AI search visibi
 
 #### How Long Does It Take to See Results?
 
-Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis, which is why AI Recommended™ starts with 90 days.
+Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis, which is why AI Recommended starts with 90 days.
 
 | Platform | What to expect |
 | --- | --- |
@@ -775,13 +776,13 @@ AudienceIntent’s client results include the following three outcomes. Each is 
 
 Read the [Vault Metal case study](https://www.audienceintent.ai/insights/how-vault-metal-went-from-invisible-in-ai-to-7-808-mentions-in-90-days) for more on that result.
 
-#### Is AI Recommended™ a Replacement for SEO?
+#### Is AI Recommended a Replacement for SEO?
 
-No. AI Recommended™ focuses on visibility in AI answers, while SEO focuses on visibility in search results. The two share useful foundations, including accessible pages, clear content, and accurate business information.
+No. AI Recommended focuses on visibility in AI answers, while SEO focuses on visibility in search results. The two share useful foundations, including accessible pages, clear content, and accurate business information.
 
 A good Google ranking does not guarantee an AI recommendation. Equally, appearing in an AI answer does not prove that your website ranks well for the searches that matter to your business.
 
-| Question | SEO | AI Recommended™ |
+| Question | SEO | AI Recommended |
 | --- | --- | --- |
 | Main focus | Visibility in search results | Visibility in AI answers |
 | Common measures | Rankings, search clicks, organic traffic | Mentions, citations, visibility across tracked prompts |
@@ -794,41 +795,41 @@ AI’s growth is a reason to review how customers find you, not a reason to aban
 
 For the practical differences, read [AEO vs SEO: why they’re different and why you need both](https://www.audienceintent.ai/insights/aeo-vs-seo).
 
-#### Who Is AI Recommended™ For—and What Is Outside Its Scope?
+#### Who Is AI Recommended For—and What Is Outside Its Scope?
 
-AI Recommended™ is for business owners who want ongoing help making their business easier to find and recommend in AI answers. It is most relevant when customers ask AI to compare providers, explain options, or suggest a business in their area.
+AI Recommended is for business owners who want ongoing help making their business easier to find and recommend in AI answers. It is most relevant when customers ask AI to compare providers, explain options, or suggest a business in their area.
 
 Examples include a homeowner comparing local service providers, a traveler choosing an experience, or a business owner researching a supplier. The useful starting question is whether AI answers the questions your customers ask—and whose name appears.
 
-AI Recommended™ is not a general marketing package. It does not include paid ads, social media management, website builds, SMS or text marketing, lead reactivation, missed-call or lead-response tools, phone outreach, or self-serve software.
+AI Recommended is not a general marketing package. It does not include paid ads, social media management, website builds, SMS or text marketing, lead reactivation, missed-call or lead-response tools, phone outreach, or self-serve software.
 
 It also does not sell guaranteed recommendations. Be cautious of any provider claiming it can ensure your business appears in a particular AI answer. Read [why nobody can guarantee a number-one AI answer](https://www.audienceintent.ai/insights/no-one-can-guarantee-youll-be-the-number-1-answer-in-ai-search-heres-what-actually-works) before comparing promises.
 
 #### Frequently Asked Questions
 
-##### What is AI Recommended™?
+##### What is AI Recommended?
 
-AI Recommended™ is AudienceIntent’s done-for-you monthly AEO service. A real team handles website improvements, customer question research, content, brand fixes, and reporting to help businesses get recommended by AI. It is not self-serve software.
+AI Recommended is AudienceIntent’s done-for-you monthly AEO service. A real team handles website improvements, customer question research, content, brand fixes, and reporting to help businesses get recommended by AI. It is not self-serve software.
 
 ##### What is included every month?
 
-The service includes crawler access work; schema, sitemap, and on-page fixes; customer question research; four new articles; four older page updates; a weekly visibility report with 100 prompts tracked daily; tracking for up to five competitors; and a monthly progress call plus shared Slack channel. Google Business Profile optimization and consistent name, address, and phone information across major profiles are also included. AI Recommended™ Pro raises this to 12 new articles, 12 page updates, 500 prompts across 6 AI platforms, up to 10 competitors, and a strategy call every two weeks.
+The service includes crawler access work; schema, sitemap, and on-page fixes; customer question research; four new articles; four older page updates; a weekly visibility report with 100 prompts tracked daily; tracking for up to five competitors; and a monthly progress call plus shared Slack channel. Google Business Profile optimization and consistent name, address, and phone information across major profiles are also included. AI Recommended Pro raises this to 12 new articles, 12 page updates, 500 prompts across 6 AI platforms, up to 10 competitors, and a strategy call every two weeks.
 
-##### How much does AI Recommended™ cost?
+##### How much does AI Recommended cost?
 
-It costs $1,997/month for a 90-day minimum, then $997/month month to month. You can instead pay $5,000 upfront for the first 90 days, saving $991. AI Recommended™ Pro, for medium to large businesses, is $4,997/month for a 90-day minimum, then $3,997/month, or $12,000 upfront for the first 90 days, saving $2,991.
+It costs $1,997/month for a 90-day minimum, then $997/month month to month. You can instead pay $5,000 upfront for the first 90 days, saving $991. AI Recommended Pro, for medium to large businesses, is $4,997/month for a 90-day minimum, then $3,997/month, or $12,000 upfront for the first 90 days, saving $2,991.
 
 ##### Which AI platforms does the paid service track?
 
-AI Recommended™ tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity. The Free AI Check has a broader scope and checks ChatGPT, Claude, Gemini, Perplexity, and Google AI; that is a one-time check, not daily tracking. AI Recommended™ Pro tracks six platforms daily: ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews, and AI Mode.
+AI Recommended tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity. The Free AI Check has a broader scope and checks ChatGPT, Claude, Gemini, Perplexity, and Google AI; that is a one-time check, not daily tracking. AI Recommended Pro tracks six platforms daily: ChatGPT, Gemini, Claude, Perplexity, Google AI Overviews, and AI Mode.
 
-##### How long does AI Recommended™ take to work?
+##### How long does AI Recommended take to work?
 
 Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why the service starts with 90 days; these are expectations, not guaranteed outcomes.
 
-##### Do I still need SEO if I use AI Recommended™?
+##### Do I still need SEO if I use AI Recommended?
 
-Yes, SEO and AI visibility serve related but different needs. SEO helps people find your pages in search results; AI Recommended™ focuses on visibility in AI answers. Clear content and an accessible website support both, but success in one does not guarantee success in the other.
+Yes, SEO and AI visibility serve related but different needs. SEO helps people find your pages in search results; AI Recommended focuses on visibility in AI answers. Clear content and an accessible website support both, but success in one does not guarantee success in the other.
 
 ##### Does AudienceIntent guarantee AI recommendations?
 
@@ -842,7 +843,7 @@ Run the Free AI Check at https://report.audienceintent.ai/. It asks ChatGPT, Cla
 
 Find out whether AI names your business or a competitor. [Run the Free AI Check](https://report.audienceintent.ai/) in about two minutes, with no signup needed to run it.
 
-Want the work done for you? AI Recommended™ is AudienceIntent’s done-for-you monthly service.
+Want the work done for you? AI Recommended is AudienceIntent’s done-for-you monthly service.
 
 ---
 
@@ -866,9 +867,9 @@ This guide breaks down what the market charges, what you actually get at each pr
 >     
 > -   Most local businesses fit the $1,997-$5,000/month range for meaningful results
 >     
-> -   AI Recommended™ from AudienceIntent is $1,997/month for the first 3 months, then $997/month month to month — or pay your first 3 months upfront for $5,000 (saves $991)
+> -   AI Recommended from AudienceIntent is $1,997/month for the first 3 months, then $997/month month to month — or pay your first 3 months upfront for $5,000 (saves $991)
 >     
-> -   AI Recommended™ Pro, for medium to large businesses, is $4,997/month for the first 3 months, then $3,997/month — or pay your first 3 months upfront for $12,000 (saves $2,991)
+> -   AI Recommended Pro, for medium to large businesses, is $4,997/month for the first 3 months, then $3,997/month — or pay your first 3 months upfront for $12,000 (saves $2,991)
 >     
 > -   Most agencies require 6-12 month contracts with setup fees of $2,500-$12,000+
 >     
@@ -928,23 +929,25 @@ The $2,000-$8,000/month tier is where serious execution happens. This is where a
 
 Most agencies at every tier are built around enterprise or B2B SaaS clients. Their pricing, minimums, and timelines reflect that. A local HVAC company, a franchise owner, or a professional services firm has different needs — and most agencies aren't set up to serve them efficiently at a price that makes sense.
 
-#### How AI Recommended™ Is Priced — and How It Compares
+Comparing providers? Read [how to find an answer engine optimization agency in 2026](https://www.audienceintent.ai/insights/how-to-find-an-answer-engine-optimization-agency-in-2026) before you sign anything.
+
+#### How AI Recommended Is Priced — and How It Compares
 
 AudienceIntent offers two plans. Both are done for you, both start with a 90-day minimum, and on both the price drops on its own from month 4. Neither requires a six-figure annual commitment to test.
 
-##### AI Recommended™: for small businesses
+##### AI Recommended: for small businesses
 - **Price:** $1,997/month for the first 3 months, then $997/month month to month — or pay your first 3 months upfront for $5,000 (saves $991)
 - **What's included:** A real team handles the work every month: crawler access (robots.txt, llms.txt, sitemaps); website fixes (schema, sitemap, on-page); customer question research; 4 new articles; 4 older page updates; a weekly visibility report with 100 prompts tracked daily across ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity; tracking of up to 5 competitors; a monthly progress call; and a shared Slack channel. Brand fixes include Google Business Profile optimization and consistent name, address, and phone details across major profiles.
 
-##### AI Recommended™ Pro: for medium to large businesses
+##### AI Recommended Pro: for medium to large businesses
 - **Price:** $4,997/month for the first 3 months, then $3,997/month month to month — or pay your first 3 months upfront for $12,000 (saves $2,991)
-- **What's included:** Everything in AI Recommended™, plus a Prompt Universe (a map of the questions buyers ask about your products, audiences, buying decisions and competitors); 500 prompts tracked daily across ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Gemini, and Claude; tracking of up to 10 competitors; 12 new articles and 12 page updates every month; a page-by-page technical audit that your team implements with our guidance; a strategy call every two weeks; ready-to-post social images and copy for every new article; 1 external publisher feature per quarter; and ChatGPT Business Hub setup and management where eligible.
+- **What's included:** Everything in AI Recommended, plus a Prompt Universe (a map of the questions buyers ask about your products, audiences, buying decisions and competitors); 500 prompts tracked daily across ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Gemini, and Claude; tracking of up to 10 competitors; 12 new articles and 12 page updates every month; a page-by-page technical audit that your team implements with our guidance; a strategy call every two weeks; ready-to-post social images and copy for every new article; 1 external publisher feature per quarter; and ChatGPT Business Hub setup and management where eligible.
 
-That puts AI Recommended™ at the entry point of the mid-market range, with Pro in the middle of it — where the serious work actually happens — without the 6-12 month contract that most agencies require before you see a single result.
+That puts AI Recommended at the entry point of the mid-market range, with Pro in the middle of it — where the serious work actually happens — without the 6-12 month contract that most agencies require before you see a single result.
 
-##### Side-by-Side: AI Recommended™ and Pro vs. Typical Agency Pricing
+##### Side-by-Side: AI Recommended and Pro vs. Typical Agency Pricing
 
-|  | AI Recommended™ | AI Recommended™ Pro | Typical Mid-Market Agency |
+|  | AI Recommended | AI Recommended Pro | Typical Mid-Market Agency |
 | --- | --- | --- | --- |
 | Monthly cost | $1,997 for the first 3 months, then $997 | $4,997 for the first 3 months, then $3,997 | $2,000 – $8,000 |
 | Pay your first 3 months upfront | $5,000 (save $991) | $12,000 (save $2,991) | Rarely offered |
@@ -955,7 +958,7 @@ That puts AI Recommended™ at the entry point of the mid-market range, with Pro
 
 ##### What "Done for You" Actually Means
 
-Most agencies hand you a strategy document and a list of recommendations. Execution is either billed separately or assumed to be handled by your team. AI Recommended™ is fully managed — AudienceIntent writes the content, updates older pages, and handles the optimization. On Pro, we also audit every page and guide your team through the technical fixes. On both plans you get a weekly visibility report.
+Most agencies hand you a strategy document and a list of recommendations. Execution is either billed separately or assumed to be handled by your team. AI Recommended is fully managed — AudienceIntent writes the content, updates older pages, and handles the optimization. On Pro, we also audit every page and guide your team through the technical fixes. On both plans you get a weekly visibility report.
 
 This matters for local business owners who don't have a marketing team sitting around to implement agency recommendations.
 
@@ -996,7 +999,7 @@ Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google A
 
 ##### Do I need to cancel my SEO agency to start AI visibility work?
 
-No. SEO and AI search visibility are separate ecosystems with different ranking signals. Running both in parallel makes sense — SEO builds your Google presence, AI Recommended™ builds your presence in ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity. They don't conflict.
+No. SEO and AI search visibility are separate ecosystems with different ranking signals. Running both in parallel makes sense — SEO builds your Google presence, AI Recommended builds your presence in ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity. They don't conflict.
 
 ##### Why do some agencies charge $10,000+ per month for this?
 
@@ -1004,13 +1007,14 @@ At the high end, you're paying for enterprise infrastructure: large content prod
 
 ##### What happens if I cancel?
 
-Both plans run on a 90-day minimum, then continue month to month. AI Recommended™ is $1,997/month for the first 3 months, then $997/month. AI Recommended™ Pro is $4,997/month for the first 3 months, then $3,997/month. On either plan you can pay your first 3 months upfront and save ($991 or $2,991). The content and website fixes completed during your time in the program don't disappear overnight — but ongoing content work, page updates, and prompt tracking stop. Most clients stay because the results compound over time.
+Both plans run on a 90-day minimum, then continue month to month. AI Recommended is $1,997/month for the first 3 months, then $997/month. AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month. On either plan you can pay your first 3 months upfront and save ($991 or $2,991). The content and website fixes completed during your time in the program don't disappear overnight — but ongoing content work, page updates, and prompt tracking stop. Most clients stay because the results compound over time.
 
 ##### How do I know if AI search is even sending customers to my competitors right now?
 
 Start with the [Free AI Check](https://report.audienceintent.ai/). It asks ChatGPT, Claude, Gemini, Perplexity, and Google AI the questions your customers ask, shows whether they name you or a competitor, and lists what to fix. It takes about two minutes. No signup needed to run it.
 
 ---
+
 **Ready to find out where you stand?** Run the [Free AI Check](https://report.audienceintent.ai/). It takes about two minutes. No signup needed to run it.
 
 ---
@@ -1038,7 +1042,7 @@ AI search visibility is not a fixed position you can purchase or permanently hol
 The same question asked by two different people can produce two different answers. The same business can appear in one AI platform's response and be absent from another's. A recommendation you see today may not be there tomorrow.
 
 Here is what actually determines what AI systems say:
-- **The exact wording of the question.** "Best plumber near me" and "most affordable plumber in \[city\]" can produce entirely different results.
+- **The exact wording of the question.** "Best plumber near me" and "most affordable plumber in [city]" can produce entirely different results.
 - **The user's location.** AI systems with location awareness surface different businesses depending on where the query originates.
 - **Search history and personalization.** Some AI systems factor in prior interactions and user context.
 - **Whether the platform uses live web results.** Perplexity pulls from the live web. Some ChatGPT responses do not. The underlying data source changes the answer.
@@ -1148,7 +1152,7 @@ We want to be direct about where we stand.
 
 That is not a hedge. That is an accurate description of what is actually possible — and what we are actually good at.
 
-Our [AI Recommended™](https://www.audienceintent.ai/) service is built around a compounding strategy, not a one-time fix. Our team does the work for you each month. We track how ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity describe your business and fix weak spots in your website, content, and brand information.
+Our [AI Recommended](https://www.audienceintent.ai/) service is built around a compounding strategy, not a one-time fix. Our team does the work for you each month. We track how ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity describe your business and fix weak spots in your website, content, and brand information.
 
 Specifically, we focus on:
 - **Visibility tracking** — 100 prompts tracked daily across ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity
@@ -1159,7 +1163,7 @@ Specifically, we focus on:
 - **Competitor tracking** — tracking up to 5 competitors
 - **Reports and support** — a weekly visibility report, monthly progress call, and shared Slack channel
 
-AI Recommended™ is $1,997/month for a 90-day minimum, then $997/month month to month. AI Recommended™ Pro, for medium to large businesses, is $4,997/month, then $3,997/month, with 500 prompts across 6 AI platforms and up to 10 competitors. On either plan, if the work is not compounding and improving, you should not stay after the first 90 days. That accountability is built into the model.
+AI Recommended is $1,997/month for a 90-day minimum, then $997/month month to month. AI Recommended Pro, for medium to large businesses, is $4,997/month, then $3,997/month, with 500 prompts across 6 AI platforms and up to 10 competitors. On either plan, if the work is not compounding and improving, you should not stay after the first 90 days. That accountability is built into the model.
 
 Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why the service starts with 90 days. We tell clients that upfront — because honest expectations matter.
 
@@ -1179,6 +1183,8 @@ Before you hire anyone to work on your AI search visibility, run them through th
 
 The right vendor will welcome these questions. They will have clear answers, documented processes, and a reporting framework that shows you exactly what is being measured and how it is changing over time.
 
+For the full hiring process, read [how to find an answer engine optimization agency in 2026](https://www.audienceintent.ai/insights/how-to-find-an-answer-engine-optimization-agency-in-2026).
+
 #### Sources
 - [ChatGPT search](https://help.openai.com/en/articles/9237897-chatgpt-search): OpenAI explains how it ranks search results and says placement is not guaranteed.
 - [AI features and your website](https://developers.google.com/search/docs/appearance/ai-features): Google explains which pages are eligible to appear as supporting links in AI Overviews and AI Mode.
@@ -1191,36 +1197,43 @@ The right vendor will welcome these questions. They will have clear answers, doc
 No. ChatGPT does not have a fixed ranking system. Every answer is generated in real time based on the specific question asked, the user's context, and the sources the model has access to. No vendor has the ability to write to ChatGPT's outputs or reserve a position in its answers. Anyone offering this guarantee is selling something that does not exist.
 
 ---
+
 ##### How long does AI search visibility take to improve?
 
 Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why the service starts with 90 days. The timeline depends on how visible you are today, how strong your competitors are, and how aggressively you improve your signals. Visibility built on real signals holds longer than any shortcut.
 
 ---
+
 ##### What is the difference between SEO and AI visibility?
 
 SEO improves your rankings in Google's traditional search results. AI visibility determines whether AI systems like ChatGPT, Perplexity, Gemini, and Claude cite and recommend your business when customers ask for recommendations. A page can rank in Google without appearing as a source in an assistant's answer.
 
 ---
+
 ##### What makes a business more likely to be recommended by AI?
 
 AI systems recommend businesses they can describe with confidence. That confidence comes from clarity (a website that clearly explains what you do), consistency (matching information across all directories and profiles), reputation (strong reviews with detailed language), third-party validation (mentions from authoritative sources), and citation-worthy content (pages that directly answer the questions customers ask).
 
 ---
+
 ##### Why do reviews matter for AI search visibility?
 
 Reviews are one of the primary signals AI systems use when forming recommendations, especially for local and service businesses. Volume, recency, and the specific language customers use all factor in. A business with 300 recent, detailed reviews gives AI systems far more confidence than one with 15 old ones. A steady approach to earning honest reviews can help a business's AI visibility.
 
 ---
+
 ##### How do you measure AI visibility?
 
 AI visibility is measured by tracking how your business appears across multiple AI platforms in response to structured prompts: whether you are mentioned, how you are described, which sources are cited, how your sentiment compares to competitors, and how your share of voice changes over time. A single prompt on a single day is not a measurement. AudienceIntent tracks 100 prompts daily across ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity, with a weekly visibility report.
 
 ---
+
 ##### What should I do before hiring an AI visibility agency?
 
 Start with the [Free AI Check](https://report.audienceintent.ai/). It asks ChatGPT, Claude, Gemini, Perplexity, and Google AI the questions your customers ask, shows whether they name you or a competitor, and lists what to fix. It takes about two minutes. No signup is needed to run it. Without a baseline, there is no way to measure improvement or hold a vendor accountable. Ask any vendor you consider to show you a baseline before they make any promises.
 
 ---
+
 Before you believe any AI ranking promise, find out where you actually stand. Run AudienceIntent's Free AI Check to see whether AI names you or a competitor and what to fix. It takes about two minutes. No signup is needed to run it.
 
 [**Run the Free AI Check**](https://report.audienceintent.ai/)
@@ -1467,7 +1480,7 @@ You can do AEO yourself if someone can maintain the website, write useful answer
 
 Ask any provider what it will change, which platforms it tracks, how results are measured, and what is included. Avoid anyone promising a guaranteed position in a specific AI answer.
 
-AudienceIntent offers **AI Recommended™**, a done-for-you monthly AEO service delivered by a real team, not self-serve software. Every month includes:
+AudienceIntent offers **AI Recommended**, a done-for-you monthly AEO service delivered by a real team, not self-serve software. Every month includes:
 - Crawler-access checks and fixes covering robots.txt, llms.txt, and sitemaps.
 - Website fixes covering schema, sitemap, and on-page issues.
 - Customer question research.
@@ -1481,7 +1494,7 @@ Brand fixes also include Google Business Profile optimization and consistent nam
 
 The paid service tracks **ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity**. Its tracking scope is different from the Free AI Check.
 
-The price is **$1,997/month for a 90-day minimum, then $997/month month to month**. Or pay **$5,000 upfront for the first 90 days**, saving **$991**. For medium to large businesses, AI Recommended™ Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
+The price is **$1,997/month for a 90-day minimum, then $997/month month to month**. Or pay **$5,000 upfront for the first 90 days**, saving **$991**. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
 
 The service starts with 90 days because steady recommendations take time. AudienceIntent promises the work, done properly every month, and an honest report—not a guaranteed AI answer.
 
@@ -1519,7 +1532,7 @@ Ask the questions your customers ask in ChatGPT, Google AI, and Perplexity, then
 
 Run the [Free AI Check](https://report.audienceintent.ai/) to see whether AI names your business or a competitor and what to fix first.
 
-Want the work done for you? [AI Recommended™](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) is AudienceIntent's done-for-you monthly AEO service.
+Want the work done for you? [AI Recommended](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) is AudienceIntent's done-for-you monthly AEO service.
 
 ---
 
@@ -1697,7 +1710,7 @@ Nobody can guarantee that your business will appear in a specific AI answer. Be 
 
 #### What done-for-you help includes
 
-AudienceIntent's AI Recommended™ is a done-for-you monthly AEO service delivered by a real team, not self-serve software. It tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity.
+AudienceIntent's AI Recommended is a done-for-you monthly AEO service delivered by a real team, not self-serve software. It tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity.
 
 Every month includes:
 - Crawler access work covering robots.txt, llms.txt, and sitemaps.
@@ -1711,7 +1724,7 @@ Every month includes:
 
 Brand fixes also include Google Business Profile optimization and consistent name, address, and phone details across major profiles. This is not a digital PR, review-management, or directory-management service.
 
-The price for AI Recommended™ is **$1,997/month for a 90-day minimum, then $997/month month to month**. Alternatively, pay **$5,000 upfront for the first 90 days**, saving $991. For medium to large businesses, AI Recommended™ Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing). On either plan, the 90-day starting period reflects the time steady recommendations usually take.
+The price for AI Recommended is **$1,997/month for a 90-day minimum, then $997/month month to month**. Alternatively, pay **$5,000 upfront for the first 90 days**, saving $991. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing). On either plan, the 90-day starting period reflects the time steady recommendations usually take.
 
 Results from individual clients include:
 
@@ -1757,7 +1770,7 @@ Run the five-prompt self-test or use the Free AI Check. It asks ChatGPT, Claude,
 
 Start with the [Free AI Check](https://report.audienceintent.ai/) to see whether AI names your business or a competitor and what needs attention.
 
-Want the work done for you? [AI Recommended™](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) is AudienceIntent's done-for-you monthly service. We get your business recommended by AI.
+Want the work done for you? [AI Recommended](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) is AudienceIntent's done-for-you monthly service. We get your business recommended by AI.
 
 ---
 
@@ -1811,13 +1824,13 @@ This doesn't mean your website or directory listings don't matter. They matter f
 
 Once you understand the elimination-then-selection framework, the question becomes: what signals push a business from "eliminated" to "cited"? The research across multiple AI platforms points to six consistent factors.
 
-##### 1\. Entity Clarity (The Prerequisite)
+##### 1. Entity Clarity (The Prerequisite)
 
 AI systems need to understand what your business is, what it does, and who it serves before they can recommend it to anyone. If your website says one thing and your Clutch profile says something different, that ambiguity works against you.
 
 This means your business name, address, phone number, category, and service descriptions must be identical everywhere they appear online. Not similar. Identical. When an AI encounters conflicting information, it registers as an unresolvable data conflict and triggers elimination. Consistency isn't a nice-to-have. It's the price of entry.
 
-##### 2\. Third-Party Citations and Mentions
+##### 2. Third-Party Citations and Mentions
 
 This is the single biggest lever. Businesses appearing in at least three independent review sources are [5.7x more likely to be cited in AI-generated answers](https://www.adventyx.ai/blog/2026-04-13-how-chatgpt-recommends-brands) compared to businesses with fewer external mentions, according to research from Semrush.
 
@@ -1827,7 +1840,7 @@ The sources that carry the most weight:
 - **Industry directories and professional associations** that list your business with consistent details.
 - **Wikipedia** accounts for roughly 7.8% of AI citations for established brands. Less relevant for local businesses, but worth noting for category-level context.
 
-##### 3\. Review Quality and Recency
+##### 3. Review Quality and Recency
 
 Reviews appeared in 77% of AI responses across a recent study of 92 queries spanning 23 industries. But the study found that quality and recency matter far more than volume. A business with 40 detailed, recent reviews consistently outperformed competitors with 200 generic five-star ratings.
 
@@ -1835,7 +1848,7 @@ What "quality" means in this context: reviews that describe the actual job done,
 
 If your most recent review is from 2022, that's a problem regardless of how many you have. See our guide on how to ask customers for reviews in a way that actually generates useful content).
 
-##### 4\. Content Depth on Relevant Topics
+##### 4. Content Depth on Relevant Topics
 
 AI systems look for businesses that have demonstrated expertise in the specific area someone is asking about. A law firm with 20 detailed articles about employment law is more likely to be recommended for employment law queries than one with a generic "our services" page.
 
@@ -1843,19 +1856,20 @@ This applies to service businesses too. If someone asks "who does kitchen remode
 
 Content that answers questions directly, uses specific facts and figures, and is organized with clear headings gets extracted and cited at higher rates than long-form prose with no structure.
 
-##### 5\. Structured Data and Crawlability
+##### 5. Structured Data and Crawlability
 
 Schema markup helps AI systems understand the factual details about your business: services offered, locations, team members, pricing structures, and reviews. Businesses with comprehensive schema are easier to parse and cite accurately.
 
 Equally important: AI crawlers need to be able to reach your site. A business that has blocked bots in its robots.txt file, or that sits behind aggressive bot-protection, is invisible to AI systems regardless of how good its content is.
 
-##### 6\. Content Freshness
+##### 6. Content Freshness
 
 ChatGPT's real-time search component means recently published or updated content carries more weight for queries about current services, pricing, and availability. A service page last updated in 2023 will lose to a competitor's page updated last month, especially for queries about pricing or current offerings.
 
 This doesn't mean publishing content for the sake of it. It means keeping your service pages accurate and adding content that answers the questions your customers are actually asking right now.
 
 ---
+
 AI engines like ChatGPT and Perplexity favor content that’s current. About half of what they cite was published or updated in the last three months.
 
 | Signal | Businesses That Get Cited | Businesses That Get Skipped |
@@ -1909,11 +1923,11 @@ The assumption that "if I rank on Google, I'll show up in AI" is the most expens
 
 ##### The Three Most Common Reasons Businesses Get Skipped
 
-**1\. No independent footprint.** The business exists only on its own website and maybe a Yelp page. There are no roundup articles mentioning it, no forum discussions recommending it, no editorial content that names it. AI systems have no third-party corroboration to work from. They skip it.
+**1. No independent footprint.** The business exists only on its own website and maybe a Yelp page. There are no roundup articles mentioning it, no forum discussions recommending it, no editorial content that names it. AI systems have no third-party corroboration to work from. They skip it.
 
-**2\. Inconsistent information across platforms.** The business name is slightly different on Google versus LinkedIn versus a local directory. The phone number has changed but wasn't updated everywhere. The address is formatted differently in different places. Each inconsistency is a small signal to the AI that the information may be unreliable. Enough inconsistencies and the system eliminates the business from consideration before it even gets to the selection stage.
+**2. Inconsistent information across platforms.** The business name is slightly different on Google versus LinkedIn versus a local directory. The phone number has changed but wasn't updated everywhere. The address is formatted differently in different places. Each inconsistency is a small signal to the AI that the information may be unreliable. Enough inconsistencies and the system eliminates the business from consideration before it even gets to the selection stage.
 
-**3\. Website content that doesn't answer questions.** Most business websites are written to describe what the business does, not to answer the questions customers are actually asking. AI systems are looking for content that matches specific queries. "We provide comprehensive HVAC solutions for residential and commercial clients" doesn't match the query "best HVAC company in Tampa." A page titled "HVAC Repair and Installation in Tampa: What to Expect, What It Costs, and Who to Call" does.
+**3. Website content that doesn't answer questions.** Most business websites are written to describe what the business does, not to answer the questions customers are actually asking. AI systems are looking for content that matches specific queries. "We provide comprehensive HVAC solutions for residential and commercial clients" doesn't match the query "best HVAC company in Tampa." A page titled "HVAC Repair and Installation in Tampa: What to Expect, What It Costs, and Who to Call" does.
 
 > **The visibility gap is measurable.** Research cited in our analysis of [why 98.8% of local businesses are invisible to AI](https://www.audienceintent.ai/insights/ai-recommended-your-competitor-not-you-heres-the-revenue-math) found that the overwhelming majority of local businesses have no meaningful presence in AI-generated answers. The businesses that do appear are not necessarily larger or better-funded. They're the ones that have built a presence on the sources AI systems actually read.
 
@@ -2068,7 +2082,7 @@ AI engines are in the business of making recommendations people trust. To do tha
 The data confirms this across multiple large studies:
 - A customer can find information about you on your website, a listing you manage or a page you do not control. Those are three different kinds of sources.
 - In [Yext’s study of 155.5 million citations](https://www.yext.com/research/ai-citation-behavior-across-models-consistent-source-preferences-across-a-growing-ai-landscape), brand websites and managed listings together accounted for 69% to 85% of citations, depending on the model. This is a share of citations in that sample, not a formula for winning recommendations.
-- In a study of 100 live "best \[category\] in \[city\]" searches through Gemini, [directory and ranking sites appeared in 78% of answers](https://acromatico.com/research/ai-recommendation-study-2026). Individual business websites appeared too, but almost always as one-off citations in the long tail, never as a top-cited source.
+- In a study of 100 live "best [category] in [city]" searches through Gemini, [directory and ranking sites appeared in 78% of answers](https://acromatico.com/research/ai-recommendation-study-2026). Individual business websites appeared too, but almost always as one-off citations in the long tail, never as a top-cited source.
 
 ##### The Platform Split Makes This Worse
 
@@ -2142,7 +2156,7 @@ Other community sources that factor in: Quora threads, Nextdoor business recomme
 
 When an AI engine wants to corroborate a recommendation, it looks for third-party editorial coverage: news articles, "best of" lists, industry publications, and ranked guides. Forbes, for example, appeared in 11 of 100 answers in the Gemini recommendation study. Healthgrades appeared in 9.
 
-This category is harder to earn quickly, but it compounds. A mention in a credible local news outlet, a spot on a "best \[category\] in \[city\]" list from a regional publication, or coverage in an industry trade journal all serve as corroborating signals that the engine can cite alongside directory data.
+This category is harder to earn quickly, but it compounds. A mention in a credible local news outlet, a spot on a "best [category] in [city]" list from a regional publication, or coverage in an industry trade journal all serve as corroborating signals that the engine can cite alongside directory data.
 
 The key distinction: these are not links for SEO. They are entity mentions that confirm your business exists, operates in a specific category, and has been recognized by a credible third party. The engine does not need to rank the article. It needs to find the mention.
 
@@ -2392,13 +2406,13 @@ A polished deck is easy. Useful reporting is harder. Real methodology is harder 
 
 Here is what a capable partner should be able to show you.
 
-##### 1\. Multi-platform tracking
+##### 1. Multi-platform tracking
 
 If they only talk about one platform, the picture is incomplete.
 
 ChatGPT, Google AI, and Perplexity do not behave the same way. A company worth hiring should show prompt tracking across multiple platforms and explain the differences between them.
 
-##### 2\. Mentions and citations tracked separately
+##### 2. Mentions and citations tracked separately
 
 These are not the same thing.
 
@@ -2406,19 +2420,19 @@ A mention means your business name appears in an answer. A citation means the an
 
 Both matter. But if a company lumps them together, the reporting will sound better than it is.
 
-##### 3\. Page-level visibility, not just domain-level claims
+##### 3. Page-level visibility, not just domain-level claims
 
 "Your site is showing up more" is vague.
 
 You want to know which specific pages are being cited, which are ignored, and which need rewriting. That is how the work becomes actionable instead of decorative.
 
-##### 4\. Third-party source work
+##### 4. Third-party source work
 
 Answer engines do not build opinions from your website alone.
 
 They also look at review platforms, business listings, publisher coverage, expert commentary, and other external signals. If a company only works on your site and ignores the rest of the web, they are leaving a large part of the job untouched.
 
-##### 5\. A clear 90-day plan
+##### 5. A clear 90-day plan
 
 Good partners do not promise miracles in 30 days.
 
@@ -2433,7 +2447,7 @@ A realistic first 90 days usually includes:
 - Improving third-party trust signals
 - Reporting changes by prompt and platform
 
-##### 6\. Proof with real numbers
+##### 6. Proof with real numbers
 
 You do not need a hundred case studies. You do need evidence.
 
@@ -2719,6 +2733,8 @@ Include location and customer constraints when they matter. Keep branded and non
 
 Choose about 10 high-priority questions for weekly checks. Test the full library monthly, keeping those two datasets separate.
 
+Not sure which prompts belong in your library? Here is [how to sort your prompts, then keep, rewrite or drop each one](https://www.audienceintent.ai/insights/are-you-tracking-the-wrong-prompts-how-to-build-an-aeo-prompt-set-that-drives-recommendations).
+
 ##### Step 2: Keep Testing Conditions Consistent
 
 Test ChatGPT, Perplexity, Google AI Overviews, and Google AI Mode. Treat Overviews and AI Mode as separate surfaces within Google AI because their answers and availability can differ.
@@ -2840,7 +2856,7 @@ Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google A
 
 These are expectations, not deadlines or guarantees. Review leading indicators weekly, while allowing enough time for recommendations and customer outcomes to develop.
 
-AI Recommended™ is AudienceIntent's done-for-you monthly AEO service, delivered by a real team, not self-serve software. Its reporting tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity, with 100 prompts tracked daily, a weekly visibility report, and tracking for up to five competitors. A monthly progress call and shared Slack channel support the work. AI Recommended™ Pro, for medium to large businesses, tracks 500 prompts across 6 AI platforms and up to 10 competitors, with a strategy call every two weeks.
+AI Recommended is AudienceIntent's done-for-you monthly AEO service, delivered by a real team, not self-serve software. Its reporting tracks ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity, with 100 prompts tracked daily, a weekly visibility report, and tracking for up to five competitors. A monthly progress call and shared Slack channel support the work. AI Recommended Pro, for medium to large businesses, tracks 500 prompts across 6 AI platforms and up to 10 competitors, with a strategy call every two weeks.
 
 Nobody can guarantee that a business will appear in a specific AI answer. AudienceIntent promises the work, done properly every month, and an honest report.
 
@@ -2878,7 +2894,7 @@ Not exactly. Referral data misses some visits, and later branded searches or dir
 
 Run the [Free AI Check](https://report.audienceintent.ai/) to establish a starting point. It asks ChatGPT, Claude, Gemini, Perplexity, and Google AI the questions your customers ask, shows whether they name you or a competitor, and lists what to fix. It takes about two minutes. No signup is needed to run it.
 
-Want the work done for you? [AI Recommended™](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) is AudienceIntent's done-for-you monthly AEO service.
+Want the work done for you? [AI Recommended](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) is AudienceIntent's done-for-you monthly AEO service.
 
 ---
 
@@ -2890,7 +2906,7 @@ Summary: See how AudienceIntent measures AI visibility with scores, mentions, ci
 
 Most marketing reports tell you how many people visited your website. That is a useful number, but it answers the wrong question when potential customers ask AI assistants for recommendations instead of clicking on search results.
 
-AI Recommended™ is built to answer a different question: when someone asks ChatGPT, Google AI (AI Overviews and AI Mode), or Perplexity for a recommendation in your category, does your business show up? And if it does, how prominently, how positively, and how often?
+AI Recommended is built to answer a different question: when someone asks ChatGPT, Google AI (AI Overviews and AI Mode), or Perplexity for a recommendation in your category, does your business show up? And if it does, how prominently, how positively, and how often?
 
 The metrics that answer those questions are not the ones in your Google Analytics dashboard. They live in a separate measurement framework built specifically for AI search behavior. This article explains every metric in that framework, how each one is calculated, what it means for your business, and how to connect the numbers to revenue.
 
@@ -3021,7 +3037,7 @@ The competitive ranking report shows:
 
 The competitive ranking data often surfaces patterns that are not visible in any other report. A business might have strong overall visibility but consistently lose to one specific competitor on location-based prompts. Or it might dominate recommendation prompts but disappear entirely when users ask comparison questions.
 
-**These patterns are actionable.** If a competitor consistently outranks you on "best \[category\] in \[city\]" prompts but you outrank them on "most experienced \[category\] provider" prompts, that helps you decide which website content and business profile details to improve next.
+**These patterns are actionable.** If a competitor consistently outranks you on "best [category] in [city]" prompts but you outrank them on "most experienced [category] provider" prompts, that helps you decide which website content and business profile details to improve next.
 
 ##### The First-Mover Dynamic
 
@@ -3035,7 +3051,7 @@ Once a business has built a dense third-party footprint and is consistently name
 
 This is the most operationally specific metric in the reporting framework, and often the one that produces the most immediate strategic clarity.
 
-Our weekly report tracks ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity, with 100 customer prompts tracked daily and up to 5 competitors. On AI Recommended™ Pro, it covers 500 prompts across 6 AI platforms and up to 10 competitors. The output is a per-prompt record of whether your business appeared, where it ranked, and what the AI said.
+Our weekly report tracks ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity, with 100 customer prompts tracked daily and up to 5 competitors. On AI Recommended Pro, it covers 500 prompts across 6 AI platforms and up to 10 competitors. The output is a per-prompt record of whether your business appeared, where it ranked, and what the AI said.
 
 ##### How the Prompt Set Is Built
 
@@ -3046,7 +3062,9 @@ The initial prompt set is developed during onboarding based on your category, ge
 | Direct recommendation | "Who is the best option for this product or service?" | Highest-intent query; captures buyers ready to decide |
 | Category comparison | "What should I look for in a company like this?" | Positions you as the authority answer for evaluation criteria |
 | Problem-based | "Who can help me solve this specific problem?" | Captures demand at the problem-awareness stage |
-| Competitor-adjacent | "How does \[your business\] compare to \[competitor\]?" | Captures users already evaluating you against alternatives |
+| Competitor-adjacent | "How does [your business] compare to [competitor]?" | Captures users already evaluating you against alternatives |
+
+Want to build a set like this yourself? Here is [how to build an AEO prompt set that drives recommendations](https://www.audienceintent.ai/insights/are-you-tracking-the-wrong-prompts-how-to-build-an-aeo-prompt-set-that-drives-recommendations).
 
 ##### Reading the Prompt Report
 
@@ -3083,13 +3101,13 @@ Citation tracking does more than count how many times AI platforms link to sourc
 
 ##### What This Means for Earned Media Strategy
 
-These are general suggestions for your business, not included services. AI Recommended™ does not provide digital PR, review management, directory management, or social media management. It includes Google Business Profile optimization and consistent name, address, and phone information across major profiles.
+These are general suggestions for your business, not included services. AI Recommended does not provide digital PR, review management, directory management, or social media management. It includes Google Business Profile optimization and consistent name, address, and phone information across major profiles.
 
 The citation source data in your weekly report shows which specific domains generated citations for your business in the reporting period. That list is your earned media map.
 
 **High-value source categories to prioritize:**
 - **Review aggregators with AI weight:** Google Business Profile, Yelp, and industry-specific review platforms. These are consistently cited across multiple platforms and provide the review content AI systems synthesize into reputation summaries.
-- **Editorial comparison content:** "Best \[category\] in \[city\]" articles, comparison guides, and roundups. These are the third-party editorial sources that provide the contextual positioning AI systems use when framing recommendations.
+- **Editorial comparison content:** "Best [category] in [city]" articles, comparison guides, and roundups. These are the third-party editorial sources that provide the contextual positioning AI systems use when framing recommendations.
 - **Community platforms:** Reddit, Quora, and industry forums. Perplexity's 46.7% Reddit citation rate makes community presence a direct lever for Perplexity visibility. A well-maintained presence in relevant subreddits or forum threads is not a soft brand play; it is a citation strategy.
 - **Structured business directories:** BBB, Chamber of Commerce, and niche industry directories. These establish the NAP consistency that AI systems use to verify a business is real and operating.
 - **G2 and Capterra profiles (for B2B):** Domains with active profiles on these platforms show 3x higher ChatGPT citation probability than sites without them.
@@ -3122,7 +3140,7 @@ ChatGPT has about 1.2 billion weekly active users ([OpenAI, November 2026](https
 
 AI engines like ChatGPT and Perplexity favor content that’s current. About half of what they cite was published or updated in the last three months.
 
-Perplexity performs a real-time web search for every single query. There is no knowledge cutoff. Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why AI Recommended™ starts with 90 days.
+Perplexity performs a real-time web search for every single query. There is no knowledge cutoff. Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why AI Recommended starts with 90 days.
 
 **What Perplexity favors:**
 - Reddit (46.7% of top citations)
@@ -3156,7 +3174,7 @@ Grok has the highest brand citation rate of any major platform studied at 27%, c
 
 Because only 11% of domains are cited by both ChatGPT and Perplexity, and the platform-specific citation logic varies this significantly, a single-platform optimization strategy will leave most of your potential AI visibility on the table.
 
-AI Recommended™ focuses on ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity. The Claude and Grok sections above are general education, not paid-service tracking coverage. Your weekly report breaks down visibility across the three tracked platforms so you can see where you are strong, where you are absent, and what to work on next.
+AI Recommended focuses on ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity. The Claude and Grok sections above are general education, not paid-service tracking coverage. Your weekly report breaks down visibility across the three tracked platforms so you can see where you are strong, where you are absent, and what to work on next.
 
 #### Technical Health and Crawler Accessibility
 
@@ -3177,7 +3195,7 @@ All of the metrics above assume one thing: that AI systems can actually find and
 
 ##### What the Technical Audit Checks
 
-The AI Recommended™ onboarding audit covers the technical signals that determine crawler accessibility and citation eligibility:
+The AI Recommended onboarding audit covers the technical signals that determine crawler accessibility and citation eligibility:
 
 ##### Crawlability Signals
 - **Robots.txt configuration:** Are any key pages or directories accidentally blocked from AI crawlers? OAI-SearchBot (OpenAI), Anthropic-AI, and PerplexityBot each have their own crawler identifiers. A robots.txt rule that blocks Googlebot does not automatically block these crawlers, and vice versa.
@@ -3241,7 +3259,7 @@ None of these metrics can be improved without first knowing where you stand. The
 
 Start with the [Free AI Check](https://report.audienceintent.ai/) to see whether AI names your business or a competitor and what to fix.
 
-For a deeper look at how AI Recommended™ works and what the full service includes, the [complete guide to getting cited by ChatGPT, Gemini, and Perplexity](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) covers the methodology in detail.
+For a deeper look at how AI Recommended works and what the full service includes, the [complete guide to getting cited by ChatGPT, Gemini, and Perplexity](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) covers the methodology in detail.
 
 The measurement framework exists because visibility without measurement is guesswork. Your weekly report helps you decide what to improve next. Nobody can guarantee your business will appear in a specific AI answer. We promise the work, done properly every month, and an honest report. That is the standard we hold ourselves to, and the standard you should hold any AI visibility investment to.
 
@@ -3257,7 +3275,7 @@ A mention is when AI says your business name. A citation is when it also links t
 
 ##### Which AI platforms does AudienceIntent track?
 
-ChatGPT, Google AI (AI Overviews and AI Mode) and Perplexity. We track 100 customer prompts every day, plus up to 5 competitors. On AI Recommended™ Pro, we track 500 prompts across 6 AI platforms, plus up to 10 competitors.
+ChatGPT, Google AI (AI Overviews and AI Mode) and Perplexity. We track 100 customer prompts every day, plus up to 5 competitors. On AI Recommended Pro, we track 500 prompts across 6 AI platforms, plus up to 10 competitors.
 
 ##### How often will I get a report?
 
@@ -3266,6 +3284,257 @@ Every week. It shows your score, which prompts you appear in, where you rank, wh
 ##### Can you guarantee my business will show up in AI answers?
 
 No. Nobody can guarantee a business will appear in a specific AI answer. We promise the work, done properly every month, and an honest report.
+
+---
+
+## Are You Tracking the Wrong Prompts? How to Build an AEO Prompt Set That Drives Recommendations
+
+URL: https://www.audienceintent.ai/insights/are-you-tracking-the-wrong-prompts-how-to-build-an-aeo-prompt-set-that-drives-recommendations
+Published: 2026-12-17
+Summary: Build an AEO prompt set around buying intent. Sort informational and high-intent prompts, then keep, rewrite, or drop each one. Start your audit today.
+
+Most AEO prompt sets have the same problem: they are long on curiosity and short on intent.
+
+A team will spend a week building out a list of questions their audience might ask AI. They end up with 80, 90, sometimes over 100 prompts. The list looks thorough. It covers every stage of the topic. But when they check their visibility reports, the numbers that matter most, vendor mentions, recommendations, and citation-to-conversion signals, are thin.
+
+The reason is almost always the same. The prompt set is weighted toward informational questions that an AI engine answers without naming anyone. Questions like "how does X work" or "what is Y" generate answers, but those answers rarely say "you should contact [your company]." They explain a concept and move on.
+
+**The core problem:** a large prompt set built around informational questions measures how well AI engines understand your topic, not how often they recommend your business.
+
+This guide explains how to separate informational top-of-funnel prompts from high-intent prompts that are more likely to generate vendor mentions, how to decide which prompts belong in your tracked set, and how to apply a simple keep, rewrite, or drop framework to any prompt list you already have.
+
+> **Key Takeaways**
+> 
+> -   Informational (TOFU) prompts build topical authority but rarely produce vendor recommendations.
+>     
+> -   High-intent (BOFU) prompts, those that reflect a buying decision or vendor comparison, are where AI engines name specific businesses.
+>     
+> -   A well-structured AEO prompt set is not the longest one. It is the one most likely to surface your brand at the moment someone is ready to act.
+>     
+> -   You do not need to delete your TOFU prompts. You need to track them separately and weight your content investment toward the prompts that drive recommendations.
+>     
+> -   The keep, rewrite, or drop framework gives you a repeatable way to audit any prompt list in under an hour.
+>     
+
+#### What TOFU and BOFU Mean in an AEO Context
+
+The terms come from content marketing, but they map cleanly onto how AI engines behave.
+
+##### TOFU prompts: informational questions
+
+Top-of-funnel prompts are questions someone asks when they are learning, not buying. They want to understand a concept, compare approaches, or get context on a problem. Examples:
+- "What is answer engine optimization?"
+- "How do AI search engines decide what to show?"
+- "What is the difference between SEO and AEO?"
+- "Why does Google AI give different answers than ChatGPT?"
+
+When an AI engine receives one of these questions, it draws on its training data and cited sources to explain the concept. It does not need to recommend a vendor. The question does not ask for one. The answer is educational, and your brand may or may not appear in it, usually as a passing citation at best.
+
+TOFU prompts are not worthless. They matter for topical authority. If your content consistently appears in AI answers to foundational questions in your category, the engine builds a stronger association between your brand and that topic. That association can influence how you are described in higher-intent answers later. Think of TOFU coverage as reputation infrastructure.
+
+##### BOFU prompts: decision-stage questions
+
+Bottom-of-funnel prompts are questions someone asks when they are close to a decision. They want to know who to hire, which product to buy, or how to choose between options. Examples:
+- "Who are the best AEO companies in the US?"
+- "Which service should I use to improve my AI search visibility?"
+- "What should I look for when hiring an AEO partner?"
+- "Compare managed AEO services for small businesses."
+
+These prompts put AI engines in recommendation mode. The engine is expected to name options. It will cite specific providers, describe what they do, and sometimes explain why one might be a better fit than another. This is where vendor mentions happen.
+
+**The distinction that matters for your tracking set:** TOFU prompts measure awareness. BOFU prompts measure recommendation. Both have a place in your strategy, but they should be tracked, reported, and prioritized separately.
+
+#### Why Prompt Count Is Not the Same as Prompt Value
+
+There is a natural tendency to build the biggest prompt list possible. It feels like thoroughness. If you are tracking 150 prompts across ChatGPT, Perplexity, and Google AI, you must be covering the category well.
+
+The problem is that visibility scores calculated across a large, mostly informational prompt set can look healthy while your actual recommendation rate stays flat. You are measuring the wrong thing at scale.
+
+Consider a hypothetical that illustrates the issue clearly. Imagine two teams managing AEO campaigns in the same category:
+
+| - | Team A | Team B |
+| --- | --- | --- |
+| Total prompts tracked | 120 | 60 |
+| TOFU (informational) | 90 | 20 |
+| BOFU (decision/recommendation) | 30 | 40 |
+| Vendor mentions per week | Low | Significantly higher |
+
+Team A looks more thorough on paper. But Team B's tracked set is weighted toward the prompts where AI engines actually name vendors. Their visibility score reflects something closer to real buying intent.
+
+The insight here is not that TOFU prompts are bad. It is that mixing them into the same tracked set as BOFU prompts, without separating the metrics, obscures what your campaign is actually doing.
+
+> **The question to ask about every prompt you track:** "If an AI engine gives a perfect answer to this question, does it need to name my business?" If the answer is no, the prompt belongs in a topical authority set, not your primary recommendation tracking set.
+
+#### How to Classify Any Prompt by Funnel Intent
+
+You do not need a complicated scoring system. The classification comes down to two questions asked in sequence.
+
+##### Step 1: Does this prompt require a vendor to answer?
+
+Read the prompt and ask: could an AI engine give a complete, satisfying answer without naming a single company or service provider?
+- "What is structured data markup?" — Yes, it can answer this fully without naming anyone.
+- "Which companies offer managed AEO services?" — No. The question requires naming vendors.
+
+If the answer is yes, the prompt is TOFU. If the answer is no, move to step 2.
+
+##### Step 2: Does the prompt reflect a buying signal?
+
+Look for language that signals a decision in progress. Common patterns:
+
+| Signal language | Example prompt |
+| --- | --- |
+| "best" or "top" + category | "Best AEO agencies for local businesses" |
+| "who should I" / "who do you recommend" | "Who should I hire for AI search optimization?" |
+| "compare" or "vs" | "Compare AEO services for mid-size companies" |
+| Location + category | "AEO company in Florida" |
+| "how to choose" / "what to look for" | "What to look for in an AEO partner" |
+| Branded comparison | "Is [your brand] better than [competitor]?" |
+
+If the prompt matches one or more of these patterns, it is a BOFU prompt. These are the ones that belong in your primary tracked set.
+
+##### Middle-of-funnel prompts: the category to watch
+
+There is a third group that sits between pure information and pure decision. These are evaluation prompts, questions someone asks when they are actively considering a category but have not yet named a vendor.
+
+Examples:
+- "How long does AEO take to show results?"
+- "What does an AEO campaign include?"
+- "Is AEO worth it for a small business?"
+
+These prompts are worth tracking because they often appear just before a buying decision. An AI engine answering "is AEO worth it for a small business?" may cite a specific provider as an example of what good results look like. That citation is a soft recommendation. Include these in a secondary tracked set and monitor them for mention rate, not just citation volume.
+
+For a deeper look at [how AI visibility is measured across different prompt types](https://audienceintent.ai/insights/how-audienceintent-measures-ai-visibility-every-metric-score-and-attribution-model-explained), the metrics differ meaningfully between awareness and recommendation signals.
+
+#### The Keep, Rewrite, or Drop Framework
+
+Once you have classified your prompts, the next step is deciding what to do with each one. This framework applies to any existing prompt list.
+
+##### Keep
+
+Keep a prompt when it meets at least one of these conditions:
+- It is a BOFU prompt with clear buying intent and your brand has a realistic chance of being named in the answer.
+- It is a MOFU evaluation prompt with a meaningful mention rate already, meaning AI engines are citing your content in response to it.
+- It is a TOFU prompt that is closely tied to a topic where you have strong, citable content and you want to monitor topical authority over time.
+
+Kept prompts go into your tracked set. BOFU prompts go into your primary set, the one that drives your visibility score and weekly reporting. TOFU and MOFU prompts go into a secondary set, monitored monthly rather than weekly.
+
+##### Rewrite
+
+Rewrite a prompt when the intent is right but the phrasing is too vague to generate a useful answer. Vague prompts produce vague answers. AI engines respond to specificity.
+
+Common rewrites:
+
+| Original | Rewritten |
+| --- | --- |
+| "AEO services" | "Best managed AEO services for small businesses in the US" |
+| "AI search help" | "Who can help my business get recommended by ChatGPT?" |
+| "content for AI" | "What kind of content helps a business appear in AI search answers?" |
+| "improve AI visibility" | "How do I improve my company's visibility in Google AI and Perplexity?" |
+
+The rewrite adds the context that pushes the prompt from TOFU toward MOFU or BOFU. More specific prompts surface more specific answers, and more specific answers are more likely to include vendor names.
+
+##### Drop
+
+Drop a prompt when:
+- It is purely definitional and there is no plausible path to a vendor mention. ("What is a large language model?")
+- It is so broad that the AI answer will cover dozens of unrelated topics and your brand has no foothold in any of them.
+- It duplicates another prompt in your set that covers the same intent more precisely.
+- It was added to inflate prompt count rather than because a real customer would ever ask it.
+
+Dropping a prompt does not mean abandoning the topic. It means removing it from your tracked set so your visibility metrics reflect genuine recommendation opportunity, not category noise.
+
+> **A practical rule of thumb:** your primary tracked set should contain no more than 30 to 40 prompts. If you are tracking more than that in a single set without separating by intent tier, the signal is getting diluted. Quality over quantity applies here as much as it does in content.
+
+#### How to Structure Your Prompt Set Going Forward
+
+After running the keep, rewrite, or drop audit, organize your prompts into three tiers. Each tier has a different tracking cadence, reporting weight, and content priority.
+
+##### Tier 1: Primary recommendation prompts (BOFU)
+
+These are your highest-value prompts. They reflect a decision in progress and name a category where your business competes. Track these daily across ChatGPT, Perplexity, and Google AI. Report on them weekly. These prompts drive your visibility score and your most important KPI: vendor mention rate.
+
+Target size: 25 to 40 prompts.
+
+##### Tier 2: Evaluation prompts (MOFU)
+
+These prompts reflect active consideration of your category. The person asking is not yet choosing a vendor, but they are close. Track these weekly. Report on them monthly. When an evaluation prompt starts generating mentions, move it up to Tier 1.
+
+Target size: 20 to 30 prompts.
+
+##### Tier 3: Topical authority prompts (TOFU)
+
+These are informational prompts that build your brand's association with the category. Track them monthly. Do not weight them heavily in your visibility score. Use them to identify content gaps: if a TOFU prompt is generating zero citations for your brand, that is a signal that your foundational content on that topic needs work.
+
+Target size: 20 to 40 prompts.
+
+---
+
+This three-tier structure keeps your reporting honest. Your weekly visibility report reflects the prompts where recommendations actually happen. Your monthly review catches movement in the evaluation tier. Your quarterly content planning uses TOFU data to find gaps in topical authority.
+
+For context on [how to measure AEO campaign success across these tiers](https://audienceintent.ai/insights/how-to-measure-the-success-of-an-aeo-campaign-metrics-kpis-and-benchmarks-for-2026), the metrics you track at each tier should be calibrated to what that tier is actually measuring.
+
+#### Content Prioritization: Where to Focus After the Audit
+
+The prompt audit does more than clean up your tracking set. It tells you where to put your content budget.
+
+Once you know which prompts are in Tier 1 and Tier 2, map each one to your existing content. For every high-intent prompt, ask:
+1. Do we have a page that directly answers this question?
+2. Does that page name our business as a solution, not just describe the category?
+3. Is that page structured so AI engines can extract and cite it cleanly?
+
+If the answer to any of these is no, that is a content gap. BOFU prompts with no supporting content are the highest-priority items on your editorial calendar.
+
+##### What content works for BOFU prompts
+
+AI engines answering decision-stage questions look for content that is specific, credible, and comparative. The formats that tend to generate vendor citations include:
+- **Comparison pages** that name your service alongside the category and explain what makes it different
+- **Case study pages** that describe a real outcome with specific numbers, not generic claims
+- **"How to choose" guides** that walk through evaluation criteria and position your approach as the right answer
+- **FAQ pages** that address the exact questions a buyer asks before committing
+
+This is different from the content that works for TOFU prompts. Foundational explainers and category guides build topical authority, but they do not generate vendor mentions on their own. The [structure of a blog post built for AI search](https://audienceintent.ai/insights/what-does-the-perfect-blog-post-for-ai-search-look-like) differs depending on whether the goal is awareness or recommendation.
+
+##### A simple prioritization rule
+
+If a prompt is in Tier 1 and you have no content that directly supports it, that is your first content priority. If a prompt is in Tier 1 and you have content but it is not generating mentions, that content needs to be rewritten or restructured. Everything else comes after.
+
+This keeps your content calendar connected to your visibility goals rather than running on topics that feel interesting but do not move the metrics that matter.
+
+#### Frequently Asked Questions
+
+**How many prompts should I track in total?**
+
+There is no universal number, but a practical starting point is 65 to 110 prompts split across three tiers: 25 to 40 in Tier 1 (BOFU), 20 to 30 in Tier 2 (MOFU), and 20 to 40 in Tier 3 (TOFU). The exact count matters less than the ratio. If more than half your tracked prompts are informational, your visibility metrics will not reflect your actual recommendation rate.
+
+**Should I track TOFU prompts at all?**
+
+Yes, but separately. TOFU prompts are useful for monitoring topical authority and identifying content gaps. They should not be mixed into the same set as your BOFU prompts or weighted equally in your visibility score. Track them monthly rather than daily, and use them as a content planning signal rather than a performance metric.
+
+**What if I do not know whether a prompt is TOFU or BOFU?**
+
+Apply the vendor test: could an AI engine give a complete, satisfying answer to this question without naming a single company? If yes, it is TOFU. If the question requires naming a vendor, provider, or specific service, it is BOFU. When you are unsure, it is usually MOFU, an evaluation prompt worth tracking in Tier 2.
+
+**How often should I audit my prompt set?**
+
+A full audit every quarter is a reasonable cadence for most teams. Between audits, review your Tier 2 prompts monthly and move any that have started generating vendor mentions up to Tier 1. If your category is changing quickly, for example if new competitors are entering or a new buying pattern is emerging, audit more frequently.
+
+**What is the difference between a mention and a citation in AEO reporting?**
+
+A mention is when an AI engine names your brand in an answer. A citation is when it links to your content as a source. Both matter, but they measure different things. Mentions reflect recommendation behavior. Citations reflect content authority. BOFU prompts should drive mentions. TOFU prompts are more likely to drive citations. For a full breakdown of [how AEO metrics are tracked and reported](https://audienceintent.ai/insights/how-audienceintent-measures-ai-visibility-every-metric-score-and-attribution-model-explained), the distinction between these two signals shapes how you interpret your visibility score.
+
+**Can I reuse the same prompts for SEO keyword research?**
+
+Partially. Some BOFU prompts overlap with high-intent search queries and are worth targeting in both channels. But the two disciplines are not the same. [SEO and AEO serve different goals](https://audienceintent.ai/insights/aeo-vs-seo), and a prompt that performs well in AI answers may not map to a high-volume search keyword. Build your prompt set for AI behavior first, then check for SEO overlap as a secondary step.
+
+#### Run a Prompt Audit Before Your Next Reporting Cycle
+
+The prompt set you are tracking right now is either measuring your recommendation rate or measuring something that looks like it. The difference matters, and the audit described in this guide takes less time than building a new list from scratch.
+
+Start with what you have. Apply the vendor test to every prompt. Sort them into tiers. Rewrite the vague ones. Drop the ones that could never produce a vendor mention. Then check whether your Tier 1 prompts have content behind them.
+
+If you want to know whether your current tracked prompts reflect genuine buying intent, an AI visibility check will show you where your mentions are coming from, which prompts are generating recommendations, and where the gaps are. That is the fastest way to know whether your prompt set is doing the job it is supposed to do.
+
+[Check your AI visibility](https://www.audienceintent.ai) or [learn more about how AudienceIntent tracks and reports on prompt performance](https://audienceintent.ai/insights/how-audienceintent-measures-ai-visibility-every-metric-score-and-attribution-model-explained).
 
 ---
 
@@ -3449,28 +3718,31 @@ Vault Metal went from 169 AI mentions to 7,808 in 90 days with a dedicated AEO p
 
 The question is not whether AI search is important. It is whether your business is showing up in it. If you do not know the answer to that, the answer is probably no.
 
+Want to know where this goes next? Read our [2027 AI search predictions and what business owners should actually do](https://www.audienceintent.ai/insights/2027-ai-search-predictions-what-business-owners-should-actually-do).
+
 ---
+
 **Want to find out where you stand?** [AudienceIntent](https://www.audienceintent.ai) tracks your business across 100 prompts every day across ChatGPT, Google AI, and Perplexity (500 prompts across 6 AI platforms on Pro), and works to get you recommended. Two plans, fixed prices, weekly report from day one.
 
-**Frequently Asked Questions
+#### Frequently Asked Questions
 
-**What is Answer Engine Optimization (AEO)?
+##### What is Answer Engine Optimization (AEO)?
 
 AEO is the work of getting your business named or cited when people ask ChatGPT, Google AI, or Perplexity a question. It focuses on answer visibility, not just search rankings. The goal is recommendation, mention, and citation rather than only clicks.
 
-**Why is AEO important if SEO already works?
+##### Why is AEO important if SEO already works?
 
 SEO still matters, but it does not guarantee visibility in AI answers. People are increasingly using conversational tools to choose businesses, and those systems surface different signals than traditional search. AEO helps you show up where those decisions are happening.
 
-**How is AEO different from SEO?
+##### How is AEO different from SEO?
 
 SEO is built to win rankings in search results. AEO is built to win inclusion in direct answers and recommendations. The content, structure, and trust signals matter in different ways, so good SEO alone is not enough to compete well in AI search.
 
-**What kind of content helps with AEO?
+##### What kind of content helps with AEO?
 
 Content that answers real customer questions clearly, uses structured formatting, and makes the business easy to understand tends to perform best. Pages that explain services, comparisons, FAQs, and proof points help AI systems identify when and why to recommend a business.
 
-**Do AI referrals really send valuable traffic?
+##### Do AI referrals really send valuable traffic?
 
 Yes. Visitors arriving from AI tools spend 45% more time on site, bounce 33% less, and convert to sign-ups at 1.66% compared to just 0.15% from traditional search. The people clicking through from an AI recommendation have already done their research inside the conversation. They arrive closer to a decision.
 
@@ -3677,7 +3949,7 @@ A useful proposal is: “We have a documented visibility gap. Here is what we wi
 
 #### What AudienceIntent Does—and What It Costs
 
-AudienceIntent's **AI Recommended™** is a done-for-you monthly AEO service delivered by a real team, not self-serve software. Its paid tracking covers **ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity**.
+AudienceIntent's **AI Recommended** is a done-for-you monthly AEO service delivered by a real team, not self-serve software. Its paid tracking covers **ChatGPT, Google AI—including AI Overviews and AI Mode—and Perplexity**.
 
 Every month includes:
 - Crawler access work covering robots.txt, llms.txt, and sitemaps.
@@ -3691,7 +3963,7 @@ Every month includes:
 
 Those brand fixes are not a broader digital PR, review management, or directory management service.
 
-The price for AI Recommended™ is **$1,997/month for a 90-day minimum, then $997/month month to month**. Alternatively, pay **$5,000 upfront for the first 90 days**, saving **$991**. For medium to large businesses, AI Recommended™ Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
+The price for AI Recommended is **$1,997/month for a 90-day minimum, then $997/month month to month**. Alternatively, pay **$5,000 upfront for the first 90 days**, saving **$991**. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
 
 There are documented results, but they are not forecasts for your business. **Vault Metal: AI mentions 169 → 7,808 (+4,520%) and citations 3 → 751 in 90 days.** Read the [Vault Metal case study](https://www.audienceintent.ai/insights/how-vault-metal-went-from-invisible-in-ai-to-7-808-mentions-in-90-days).
 
@@ -3727,7 +3999,7 @@ The Free AI Check asks ChatGPT, Claude, Gemini, Perplexity, and Google AI the qu
 
 Run the [Free AI Check](https://report.audienceintent.ai/) to see whether AI names your business or a competitor and what to fix.
 
-Want the work done for you? [AI Recommended™](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) is AudienceIntent's done-for-you monthly AEO service.
+Want the work done for you? [AI Recommended](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) is AudienceIntent's done-for-you monthly AEO service.
 
 ---
 
@@ -3911,11 +4183,11 @@ Before investing in any solution, do this test. It takes five minutes and gives 
 ##### The Five-Query Test
 
 Open ChatGPT, Perplexity, and Google's AI Mode in separate private/incognito windows. Run these five queries, substituting your actual city and specialty:
-1. "Best roofing company in \[your city\] for storm damage repair"
-2. "Who should I call for an emergency roof leak in \[your city\]?"
-3. "How much does a roof replacement cost in \[your city\]?"
-4. "Most trusted licensed roofer in \[your county\]"
-5. "Roofing contractor in \[your city\] for tile roof replacement"
+1. "Best roofing company in [your city] for storm damage repair"
+2. "Who should I call for an emergency roof leak in [your city]?"
+3. "How much does a roof replacement cost in [your city]?"
+4. "Most trusted licensed roofer in [your county]"
+5. "Roofing contractor in [your city] for tile roof replacement"
 
 Record your results in a simple table:
 
@@ -4125,18 +4397,21 @@ Once your claim is approved, check your Insights dashboard. Look at your mention
 ##### Beyond the Profile: What Actually Moves the Needle
 
 Claiming your profile is the starting point. Getting recommended consistently requires a different kind of work:
-- **Answer the questions your customers are asking.** ChatGPT pulls from your website content. If your site doesn't clearly answer "what does \[your business\] do and why should I choose you?", ChatGPT can't confidently recommend you.
+- **Answer the questions your customers are asking.** ChatGPT pulls from your website content. If your site doesn't clearly answer "what does [your business] do and why should I choose you?", ChatGPT can't confidently recommend you.
 - **Build your authority across the web.** Reviews, press mentions, directory listings, and third-party citations all feed into how AI platforms assess your credibility.
 - **Keep your content fresh.** Google and ChatGPT both weight recency. A page that hasn't been updated in 18 months loses ground to one that was updated last month.
 - **Track your visibility across all three platforms.** ChatGPT, Google AI, and Perplexity all behave differently. A mention on one doesn't guarantee a mention on the others.
 
 > **The businesses winning in AI search right now are the ones who started treating it as a real channel six months ago.** The ones who wait another six months will be playing catch-up.
 
+Business Hub was only the first step. Read [what ChatGPT Wallet means for your business](https://www.audienceintent.ai/insights/chatgpt-wallet-is-the-signal-every-business-owner-needed-to-see).
+
 If you want to see where your business currently stands across ChatGPT, Google AI, and Perplexity, the [AudienceIntent Insights hub](https://www.audienceintent.ai/insights) has resources to help you understand the landscape.
 
 And if you want someone to do the work for you, that's exactly what we do. Two plans, fixed prices, weekly proof that it's working. [Book a call](https://www.audienceintent.ai) and we'll show you where you stand today.
 
 ---
+
 #### Frequently Asked Questions
 
 ##### What is ChatGPT Business Hub?
@@ -4169,7 +4444,7 @@ Summary: ChatGPT Wallet and Business Hub show search, discovery, and checkout co
 
 On November 13, 2026, OpenAI launched [ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/), a payment feature built directly into ChatGPT that lets AI agents complete purchases on your behalf. You ask. It finds. It buys. You never open a browser tab.
 
-That's new. But the more important story isn't the payment feature itself. It's what Wallet, combined with the [ChatGPT Business Hub launched just weeks earlier](https://www.audienceintent.ai/insights/chatgpt-business-hub-how-customers-will-find-you), confirms about where the customer journey is heading.
+That's new. But the more important story isn't the payment feature itself. It's what Wallet, combined with the [ChatGPT Business Hub launched just weeks earlier](https://www.audienceintent.ai/insights/chatgpt-just-launched-business-hub-heres-what-it-means-for-how-customers-find-you), confirms about where the customer journey is heading.
 
 **The search, the discovery, the decision, and the checkout are collapsing into a single conversation inside ChatGPT.**
 
@@ -4196,7 +4471,7 @@ To put that in context:
 
 #### Wallet Plus Business Hub: The Full Picture
 
-To understand why Wallet matters so much, you have to read it alongside the [ChatGPT Business Hub](https://www.audienceintent.ai/insights/chatgpt-business-hub-how-customers-will-find-you), which OpenAI rolled out in the weeks prior. Business Hub gives businesses a structured presence inside ChatGPT, a place where business information, reviews, hours, and services can surface when users ask questions.
+To understand why Wallet matters so much, you have to read it alongside the [ChatGPT Business Hub](https://www.audienceintent.ai/insights/chatgpt-just-launched-business-hub-heres-what-it-means-for-how-customers-find-you), which OpenAI rolled out in the weeks prior. Business Hub gives businesses a structured presence inside ChatGPT, a place where business information, reviews, hours, and services can surface when users ask questions.
 
 Put them together and the picture becomes clear:
 
@@ -4229,7 +4504,7 @@ When ChatGPT launched in late 2022, people used it to write emails and explain c
 
 ##### AI is already changing how people find businesses
 
-The data on this is consistent across industries. Consumers are increasingly starting their searches not with a keyword in a search bar, but with a question asked conversationally to an AI. "What's the best plumber near me?" "Which law firm handles employment cases in \[city\]?" "Can you find me a hotel with a pool and book two nights?"
+The data on this is consistent across industries. Consumers are increasingly starting their searches not with a keyword in a search bar, but with a question asked conversationally to an AI. "What's the best plumber near me?" "Which law firm handles employment cases in [city]?" "Can you find me a hotel with a pool and book two nights?"
 
 These aren't hypothetical use cases. They're happening now, and the frequency is accelerating.
 
@@ -4337,7 +4612,7 @@ Start by finding out how ChatGPT currently describes your company and your compe
 
 URL: https://www.audienceintent.ai/insights/how-vault-metal-went-from-invisible-in-ai-to-7-808-mentions-in-90-days
 Published: 2026-09-03
-Summary: See how Vault Metal grew from 169 AI mentions to 7,808 in 90 days with AI Recommended™. Read the results and get your free AI Visibility Report.
+Summary: See how Vault Metal grew from 169 AI mentions to 7,808 in 90 days with AI Recommended. Read the results and get your free AI Visibility Report.
 
 > **TL;DR:** This case study shows how AudienceIntent fixed Vault Metal's AI crawlability, wrote content around real customer questions and cleaned up its business profiles. In 90 days, AI mentions grew from 169 to 7,808 and citations from 3 to 751.
 
@@ -4353,7 +4628,7 @@ Ask an AI a relevant question about their category, and Vault Metal barely came 
 
 #### What We Did
 
-We ran our [AI Recommended™](https://www.audienceintent.ai/) campaign for Vault Metal. The goal was straightforward: make sure AI platforms actually knew who Vault Metal was, what they did, and why they were worth recommending.
+We ran our [AI Recommended](https://www.audienceintent.ai/) campaign for Vault Metal. The goal was straightforward: make sure AI platforms actually knew who Vault Metal was, what they did, and why they were worth recommending.
 
 That means fixing the website, answering customer questions, optimizing the Google Business Profile, and keeping the business's name, address, and phone number consistent across major profiles. It's not about gaming a system. It's about making sure the information is there in the first place.
 
@@ -4425,7 +4700,7 @@ A mention means an AI assistant named your business in an answer. A citation mea
 
 ##### How long does it take to see results from AI visibility work?
 
-Vault Metal's numbers moved significantly within 90 days. Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why AI Recommended™ starts with 90 days. Results vary by industry, category, and how much accurate information about your business already exists online.
+Vault Metal's numbers moved significantly within 90 days. Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why AI Recommended starts with 90 days. Results vary by industry, category, and how much accurate information about your business already exists online.
 
 ##### Does AI visibility replace SEO?
 
@@ -4441,11 +4716,11 @@ Run the [Free AI Check](https://report.audienceintent.ai/). It asks ChatGPT, Cla
 
 URL: https://www.audienceintent.ai/insights/were-now-a-searchable-certified-agency-partner-heres-what-that-actually-means-for-your-ai-search-strategy
 Published: 2026-06-08
-Summary: AudienceIntent has completed the Searchable AI Search Accelerator twice. What we learned, how it sharpens AI Recommended™, and why it matters.
+Summary: AudienceIntent has completed the Searchable AI Search Accelerator twice. What we learned, how it sharpens AI Recommended, and why it matters.
 
 AudienceIntent has been named a **Searchable Certified Agency Partner** after completing the Searchable AI Search Accelerator — a six-week live cohort program built specifically for agencies delivering AI search optimization services.
 
-We're sharing this not to wave a badge around, but because the training itself changed how we work. This post breaks down what the program actually covers, how it sharpened the methodology behind AI Recommended™, and why it matters if you're evaluating whether an agency actually knows this space.
+We're sharing this not to wave a badge around, but because the training itself changed how we work. This post breaks down what the program actually covers, how it sharpened the methodology behind AI Recommended, and why it matters if you're evaluating whether an agency actually knows this space.
 
 #### Update, October 2026: We Did It Again
 
@@ -4509,7 +4784,7 @@ Completing all three phases is what earns Certified Agency Partner status. It's 
 
 John Mueller, Google Search Relations · [Google’s guidance for AI search](https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search)
 
-#### How This Sharpens AI Recommended™
+#### How This Sharpens AI Recommended
 
 In our own tracking, visits from AI to Craft Food Tours rose 312% over 90 days. That measures visits, not bookings. The Searchable certificate verifies the training, not this figure.
 
@@ -4522,6 +4797,11 @@ We apply that training in three areas:
 **Schema and entity work done to the standard AI engines require.** This is one of the most commonly skipped or poorly executed parts of AI search optimization. The training covered implementation at the level of detail that actually influences AI comprehension — not checkbox schema, but structured data that accurately represents what a business is, who it serves, and where it operates.
 
 **Citation tracking with real data.** Certified partners operate with access to AI search intelligence tools that measure actual citation frequency across platforms. Clients receive a weekly visibility report covering ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity, with 100 prompts tracked daily (500 prompts across 6 AI platforms on Pro).
+
+#### More AudienceIntent news
+- [Kevin Bovett earned HubSpot Academy's AEO Fundamentals certification](https://www.audienceintent.ai/insights/kevin-bovett-earns-hubspot-academy-aeo-fundamentals-certification)
+- [mgcreative is our Preferred Branding Partner](https://www.audienceintent.ai/insights/audienceintent-names-mgcreative-its-preferred-branding-partner)
+- [Why we support charity: water](https://www.audienceintent.ai/insights/why-we-support-charity-water)
 
 #### Sources
 - [Kevin Bovett completed the Agency AI Search Accelerator](https://www.searchable.com/certificates/af37d9e5-f767-41bd-a0e6-9b637e99550c): Searchable’s public record identifies Kevin Bovett, the Agency track, Cohort 5 and the October 29, 2026 issue date.
@@ -4546,11 +4826,11 @@ Answer Engine Optimization (AEO) is the practice of structuring content so that 
 
 Generative Engine Optimization (GEO) is the practice of optimizing content for generative AI platforms specifically — systems that synthesize answers from multiple sources rather than returning a list of links. Where AEO focuses on getting cited in AI answers, GEO focuses on how your content is represented and weighted when an AI engine generates a response. The Accelerator covers both.
 
-##### Does AI Recommended™ guarantee placement in AI answers?
+##### Does AI Recommended guarantee placement in AI answers?
 
 No. Nobody can guarantee a business will appear in a specific AI answer. AudienceIntent promises the work, done properly every month, and an honest report. Results vary by industry, competition, and timing.
 
-##### How quickly does AI Recommended™ show results?
+##### How quickly does AI Recommended show results?
 
 Perplexity can pick up a new page within a couple of weeks. ChatGPT and Google AI usually take two to three months to recommend a business on a steady basis. That is why the service starts with 90 days.
 
@@ -4574,7 +4854,7 @@ URL: https://www.audienceintent.ai/insights/kevin-bovett-earns-hubspot-academy-a
 Published: 2026-09-06
 Summary: Kevin Bovett completed HubSpot Academy's AEO Fundamentals Certification. See the verified badge, curriculum, and why it matters for AI visibility.
 
-> **TL;DR:** AudienceIntent founder Kevin Bovett has earned HubSpot Academy's AEO Fundamentals Certification. It covers how AI assistants choose and cite sources, how to structure content so AI can find it, and how to measure citations. For clients, it's independent proof that the person running their AI Recommended™ campaign knows how AI search works.
+> **TL;DR:** AudienceIntent founder Kevin Bovett has earned HubSpot Academy's AEO Fundamentals Certification. It covers how AI assistants choose and cite sources, how to structure content so AI can find it, and how to measure citations. For clients, it's independent proof that the person running their AI Recommended campaign knows how AI search works.
 
 AudienceIntent founder Kevin Bovett has completed the [AEO Fundamentals Certification](https://app-na2.hubspot.com/academy/achievements/2pvl38s2/en/1/kevin-bovett/aeo-fundamentals) from HubSpot Academy, the worldwide leader in free online training for inbound marketing, sales, and customer service professionals.
 
@@ -4617,7 +4897,7 @@ The AEO Fundamentals Certification is part of HubSpot Academy's expanding focus 
 
 #### What This Means for AudienceIntent Clients
 
-AudienceIntent's [AI Recommended™ service](https://www.audienceintent.ai/) is built on the same principles this certification covers: structuring content so AI assistants can find it, evaluate it, and cite it when customers ask for recommendations.
+AudienceIntent's [AI Recommended service](https://www.audienceintent.ai/) is built on the same principles this certification covers: structuring content so AI assistants can find it, evaluate it, and cite it when customers ask for recommendations.
 
 The certification is not what makes the work effective. The client results do that: Vault Metal saw AI mentions increase from 169 to 7,808 in 90 days, and Craft Food Tours saw a +312% increase in traffic from AI within 90 days in the same timeframe. The certification adds a layer of independent, third-party verification that the practitioner running those campaigns understands the discipline at a foundational level.
 
@@ -4673,6 +4953,11 @@ A good answer does not promise a specific placement. Nobody can guarantee your b
 
 You should know who you can speak with and how. We provide your own Slack channel and a monthly progress call. Pro includes calls every two weeks. You have a real person to talk to about progress, reports, and the work ahead. No chatbots.
 
+#### More AudienceIntent news
+- [We're a Searchable certified agency partner](https://www.audienceintent.ai/insights/were-now-a-searchable-certified-agency-partner-heres-what-that-actually-means-for-your-ai-search-strategy)
+- [mgcreative is our Preferred Branding Partner](https://www.audienceintent.ai/insights/audienceintent-names-mgcreative-its-preferred-branding-partner)
+- [Why we support charity: water](https://www.audienceintent.ai/insights/why-we-support-charity-water)
+
 #### Frequently Asked Questions
 
 ##### What is the HubSpot Academy AEO Fundamentals Certification?
@@ -4687,9 +4972,9 @@ HubSpot Academy publishes a public achievement page for every credential holder.
 
 No. Nobody can guarantee a business will appear in a specific AI answer. The certification shows Kevin understands how AI search works. What we promise is the work, done properly every month, and an honest report.
 
-##### Which AI platforms does AI Recommended™ track?
+##### Which AI platforms does AI Recommended track?
 
-ChatGPT, Google AI (AI Overviews and AI Mode) and Perplexity. We track 100 customer prompts every day, plus up to 5 competitors. On AI Recommended™ Pro, we track 500 prompts across 6 AI platforms, plus up to 10 competitors.
+ChatGPT, Google AI (AI Overviews and AI Mode) and Perplexity. We track 100 customer prompts every day, plus up to 5 competitors. On AI Recommended Pro, we track 500 prompts across 6 AI platforms, plus up to 10 competitors.
 
 ##### What other credentials does Kevin hold?
 
@@ -4795,6 +5080,11 @@ Talking about our giving does not replace talking about our work. You still need
 
 This belongs on our website because it is part of how we want to build AudienceIntent. You can see the commitment now, including the goal ahead. As we grow, we want our contribution to grow with us.
 
+#### More AudienceIntent news
+- [Kevin Bovett earned HubSpot Academy's AEO Fundamentals certification](https://www.audienceintent.ai/insights/kevin-bovett-earns-hubspot-academy-aeo-fundamentals-certification)
+- [mgcreative is our Preferred Branding Partner](https://www.audienceintent.ai/insights/audienceintent-names-mgcreative-its-preferred-branding-partner)
+- [We're a Searchable certified agency partner](https://www.audienceintent.ai/insights/were-now-a-searchable-certified-agency-partner-heres-what-that-actually-means-for-your-ai-search-strategy)
+
 #### Frequently asked questions
 
 ##### Why does AudienceIntent support charity: water?
@@ -4897,6 +5187,11 @@ Want to understand more about how AI decides who to recommend? These are good pl
 - [The 36 other places AI checks before recommending you](https://www.audienceintent.ai/insights/do-you-know-the-36-other-places-ai-checks-before-recommending-you)
 
 Know a business that needs both? Our [referral program](https://www.audienceintent.ai/referral/) pays you 10% of their monthly fee.
+
+#### More AudienceIntent news
+- [Kevin Bovett earned HubSpot Academy's AEO Fundamentals certification](https://www.audienceintent.ai/insights/kevin-bovett-earns-hubspot-academy-aeo-fundamentals-certification)
+- [Why we support charity: water](https://www.audienceintent.ai/insights/why-we-support-charity-water)
+- [RevContent brings on AudienceIntent to get recommended by AI](https://www.audienceintent.ai/insights/revcontent-brings-on-audienceintent-to-get-recommended-by-ai)
 
 #### About AudienceIntent
 
@@ -5007,7 +5302,7 @@ Short term, it creates a specific problem: **inaccurate information about your b
 The customer who gets a wrong answer does not fact-check it. They do not call to verify. They move on to whoever the AI recommended next. You never get a chance to correct the record.
 
 ##### How to check and correct what AI says about you
-1. **Ask the question yourself.** Open ChatGPT, Google AI, and Perplexity. Type: "What does \[your business name\] do?" and "Who is \[your business name\] best for?" Save the answers.
+1. **Ask the question yourself.** Open ChatGPT, Google AI, and Perplexity. Type: "What does [your business name] do?" and "Who is [your business name] best for?" Save the answers.
 2. **Look for wrong facts.** Does the AI describe services you no longer offer? Does it name the right location? Does it use your current trading name?
 3. **Find the source of the error.** Wrong information almost always traces back to an outdated page, a stale directory listing, or a third-party site with old details. Update the source and the AI answer tends to follow.
 4. **Write one clear description of your business.** Use the same sentence on your homepage, your About page, your Google Business Profile, and every directory you control. Consistency is how AI engines build confidence in what you do.  
@@ -5027,7 +5322,7 @@ The businesses that win in 2027 will not just be visible. They will be verifiabl
 ##### What good tracking looks like in practice
 
 You do not need a complex setup. Here is a practical baseline:
-- **Track 10 to 20 prompts** that reflect the real questions your customers ask before they hire someone in your industry. Not generic keywords. Actual questions like "who is the best \[service\] company in \[city\]?"
+- **Track 10 to 20 prompts** that reflect the real questions your customers ask before they hire someone in your industry. Not generic keywords. Actual questions like "who is the best [service] company in [city]?"
 - **Check accuracy quarterly.** Run those questions through ChatGPT, Google AI, and Perplexity. Note what each one says about you and whether it is correct.
 - **Connect visibility to leads.** When a new customer comes in, ask how they found you. "ChatGPT" or "I asked Google" is a data point worth capturing. It adds up fast.  
 
@@ -5135,7 +5430,7 @@ You frame the page with four elements at the very top: a question-style H1, a re
 
 The H1 should be the exact question your buyer types or says to an AI assistant, with your topic and brand both named in the line.
 - **Weak:** Roof Replacement Costs
-- **Strong:** How Much Does a Roof Replacement Cost in Miami in 2026? A Price Guide From \[Your Brand\]  
+- **Strong:** How Much Does a Roof Replacement Cost in Miami in 2026? A Price Guide From [Your Brand]  
 
 Pull the question from your sales calls, your inbox and the "People also ask" box, not from a keyword tool alone. If customers ask it out loud, they're asking ChatGPT too.
 
@@ -5457,7 +5752,7 @@ That's the gap your competitors are exploiting, probably without knowing it. The
 
 No AI engine publishes a formula. But researchers have tracked hundreds of thousands of answers, and the same five signal families keep surfacing. Think of them as the checklist an AI engine runs before it decides whether to name you.
 
-##### 1\. Technical eligibility: can they even read your site?
+##### 1. Technical eligibility: can they even read your site?
 
 This is the floor. A crawler is an automated program that reads webpages. If an AI engine's crawler can't access your website, you don't exist to it.
 - ChatGPT uses **OAI-SearchBot**. OpenAI states that allowing it is a condition of eligibility.
@@ -5466,7 +5761,7 @@ This is the floor. A crawler is an automated program that reads webpages. If an 
 
 A slow site, a blocked robots.txt (the file that tells crawlers which pages they can read), or pages missing from Bing's index will eliminate you before any other factor matters. [BrightLocal's September 2026 study](https://apnews.com/press-release/getnews/press-release-02ffcbf457a05430a24cfdbb269a7558) found business websites made up 42% of citations across ChatGPT and Google AI, but only for sites the engines could actually read.
 
-##### 2\. Content clarity: does your site answer the question plainly?
+##### 2. Content clarity: does your site answer the question plainly?
 
 AI engines quote pages that say what a business does, where it operates, and for whom, within the first few lines. A single page listing every service you offer gives them almost nothing to work with.
 
@@ -5477,7 +5772,7 @@ AI engines quote pages that say what a business does, where it operates, and for
 
 [AirOps research on ChatGPT retrieval patterns](https://brandmentions.com/blog/how-ai-search-engines-recommend-brands/) found pages with strong title-to-query overlap are cited at a 20.1% rate. Pages with weak overlap: just 9.3%. Your page title needs to match the question your customer is actually asking.
 
-##### 3\. Consistency: do all your listings agree?
+##### 3. Consistency: do all your listings agree?
 
 Google builds your business profile from multiple sources: your website, your Google Business Profile, Bing Places, and directory listings. When those sources contradict each other on your name, address, phone number, or hours, the engine has less reason to trust any of them.
 
@@ -5490,7 +5785,7 @@ Google builds your business profile from multiple sources: your website, your Go
 
 One inconsistency won't kill your chances. Dozens of them, accumulated over years of ignoring listings, will.
 
-##### 4\. Third-party corroboration: do other sites mention you?
+##### 4. Third-party corroboration: do other sites mention you?
 
 This is the signal most businesses underestimate. Across 21,311 brand mentions tracked in a 2026 study, 85% came from third-party domains. Only 13.2% came from the brand's own site.
 
@@ -5508,7 +5803,7 @@ AI engines repeat claims they find in multiple independent places. A single ment
 
 Only about 11% of domains are cited by both ChatGPT and Perplexity, so a strategy that only targets one engine will miss the others entirely.
 
-##### 5\. Review quality: are your reviews specific enough to quote?
+##### 5. Review quality: are your reviews specific enough to quote?
 
 Reviews that name the specific service and town give AI engines something concrete to quote. "Great service, highly recommend" is useless to a machine. "Fixed our HVAC unit in Boca Raton within two hours" tells an AI engine exactly what you do and where you do it.
 
@@ -5521,9 +5816,9 @@ Knowing the signals is one thing. Knowing where to start is another. Here's a pr
 ##### Step 1: Check whether AI can find you right now
 
 Before fixing anything, know where you stand. Open ChatGPT, Perplexity, and Google AI and ask the question your best customer would ask:
-- "Who's the best \[your service\] in \[your city\]?"
-- "Which \[your business type\] should I use in \[your area\]?"
-- "Recommend a \[your service\] near \[your location\]"
+- "Who's the best [your service] in [your city]?"
+- "Which [your business type] should I use in [your area]?"
+- "Recommend a [your service] near [your location]"
 
 Note which businesses get named and which sources each engine cites. If your name doesn't appear and your competitor's does, check the sources cited for your competitor. That's where you need to show up too.
 
@@ -5638,7 +5933,7 @@ Yes, and most businesses don't realize this. ChatGPT leans on Reddit, Wikipedia,
 
 ##### How do I know if AI engines are already recommending me?
 
-Open ChatGPT, Perplexity, and Google AI and run the question your best customer would ask: "Who's the best \[your service\] in \[your city\]?" Do this across all three on the same day and note which businesses appear and which sources each engine cites. That gives you a baseline. If your name doesn't appear and a competitor's does, the sources cited for that competitor are the gaps to close.
+Open ChatGPT, Perplexity, and Google AI and run the question your best customer would ask: "Who's the best [your service] in [your city]?" Do this across all three on the same day and note which businesses appear and which sources each engine cites. That gives you a baseline. If your name doesn't appear and a competitor's does, the sources cited for that competitor are the gaps to close.
 
 ##### How long before I start seeing results?
 
@@ -5670,6 +5965,7 @@ Summary: AI-led shoppers are converting better and buying faster. See what Black
 >     
 
 ---
+
 On Black Friday 2026, shoppers who arrived from an AI tool converted 68% better than everyone else and were 61% more likely to add items to their cart. That is not a one-off. It is the latest point in a trend that has grown every single month for over a year, backed by [Adobe Analytics data](https://business.adobe.com/blog/ai-driven-traffic-surges-across-industries) covering more than one trillion visits to U.S. retail sites.
 
 The businesses showing up in those AI answers are capturing the most motivated buyers on the internet. The ones that are not are invisible to those buyers at the exact moment they are ready to spend.
@@ -5781,6 +6077,8 @@ Most businesses have not started yet. That is the opportunity. The window to bui
 
 If you want to see where your business currently stands right now, [AudienceIntent's free AI visibility check](https://www.audienceintent.ai) shows how you appear across ChatGPT, Google AI, and Perplexity. It takes about two minutes and shows you exactly where the gaps are.
 
+Want to know what comes next? Read our [2027 AI search predictions](https://www.audienceintent.ai/insights/2027-ai-search-predictions-what-business-owners-should-actually-do).
+
 The holiday shopping data from 2025 and 2026 is a preview of how all buying decisions are moving. The businesses that act on it now will be the ones their competitors are trying to catch up with next year.
 
 #### Frequently Asked Questions
@@ -5889,6 +6187,11 @@ Ask to see the prompts behind your reports and competitor rankings. Review where
 
 Nobody can guarantee your business will appear in a specific AI answer. Ask instead what work will happen and how it gets reported. AudienceIntent promises properly completed monthly work and an honest report. Every site is different, so keep reviewing your own starting point. Continue checking your content, business details, and competitor gaps. If you want a starting check, AudienceIntent offers a [Free AI Check](https://report.audienceintent.ai/). It shows whether AI names your business or a competitor. It also lists what to fix, takes about two minutes, and requires no signup.
 
+#### More AudienceIntent news
+- [mgcreative is our Preferred Branding Partner](https://www.audienceintent.ai/insights/audienceintent-names-mgcreative-its-preferred-branding-partner)
+- [Kevin Bovett earned HubSpot Academy's AEO Fundamentals certification](https://www.audienceintent.ai/insights/kevin-bovett-earns-hubspot-academy-aeo-fundamentals-certification)
+- [Why we support charity: water](https://www.audienceintent.ai/insights/why-we-support-charity-water)
+
 #### Frequently Asked Questions
 
 ##### What is RevContent?
@@ -5915,7 +6218,7 @@ URL: https://www.audienceintent.ai/insights/you-rank-on-google-so-why-does-chatg
 Published: 2026-11-15
 Summary: Good SEO does not guarantee ChatGPT recommendations. Learn why unbranded visibility fails and what to fix first.
 
-Your site is clean. Your technical setup is solid. You invested in SEO, and it shows. But when someone asks ChatGPT "who's the best \[your service\] in \[your city\]" without already knowing your name? You are not in the answer.
+Your site is clean. Your technical setup is solid. You invested in SEO, and it shows. But when someone asks ChatGPT "who's the best [your service] in [your city]" without already knowing your name? You are not in the answer.
 
 That is not an SEO problem. It is a different problem entirely, and fixing it starts with understanding why ranking on Google and getting recommended by ChatGPT are not the same contest.
 
@@ -5980,29 +6283,29 @@ Generic five-star reviews with no text carry far less weight than detailed revie
 
 Based on [audit data from Trustpoint Xposure](https://www.theglobeandmail.com/investing/markets/markets-news/ACCESS/8507270/trustpoint-xposure-the-first-aeo-certified-pr-agency-in-the-united-states-releases-findings-showing-that-strong-google-rankings-frequently-do-not-translate-into-ai-search-citations-and-explains-why-seo-and-aeo-require-different-strategies/) and multiple independent studies published in late 2026, these are the structural gaps that most commonly explain why businesses with strong SEO remain absent from unbranded AI recommendations.
 
-##### 1\. Inconsistent entity data across sources
+##### 1. Inconsistent entity data across sources
 
 AI engines cross-reference your business information before naming you. Different hours on different platforms, mismatched addresses, outdated phone numbers: any inconsistency signals unreliability. The engine does not flag you as wrong. It simply names the competitor whose data does not conflict.
 
 Your business name, address, phone number, and service description need to be identical across your website, Google Business Profile, Apple Maps, Bing Places, Yelp, and any industry directories relevant to your category.
 
-##### 2\. No independent editorial coverage
+##### 2. No independent editorial coverage
 
 Traditional SEO weights backlinks as a ranking signal. AI citation systems weight something different: genuine editorial coverage from recognized publications that specifically name and validate your expertise. A brand can have strong domain authority from link acquisition and still be absent from AI recommendations because no independent source has written about it by name.
 
 This is one of the most underestimated gaps. Your own content explains what you do. Other people's content decides whether you get recommended.
 
-##### 3\. Content that answers what you do, not what buyers ask
+##### 3. Content that answers what you do, not what buyers ask
 
-AI engines retrieve content based on the exact question a buyer asks, not the keywords you optimized for. A business described everywhere as "full-service HVAC" is a harder pick than one whose pages specifically answer "emergency AC repair in \[city\] same day." The narrower the question, the more the specific business wins.
+AI engines retrieve content based on the exact question a buyer asks, not the keywords you optimized for. A business described everywhere as "full-service HVAC" is a harder pick than one whose pages specifically answer "emergency AC repair in [city] same day." The narrower the question, the more the specific business wins.
 
 **The practical test:** Open ChatGPT and type the exact question your best customers ask before they hire someone. If your business does not appear, you do not have a page that answers that question clearly enough for an AI to extract and cite.
 
-##### 4\. Missing schema and structured data
+##### 4. Missing schema and structured data
 
 Person schema, FAQPage schema, and Organization schema make your credentials, expertise, and business identity machine-readable at query time. Their absence does not prevent a Google ranking, but it limits how confidently AI retrieval systems can describe and recommend you.
 
-##### 5\. No Bing presence
+##### 5. No Bing presence
 
 ChatGPT searches the live web using Bing's index, not Google's. Businesses that have never claimed their Bing Places listing, verified in Bing Webmaster Tools, or built any presence in Bing's index are invisible to ChatGPT the moment it runs a live search. This is one of the fastest fixes available and one of the most commonly skipped.
 
@@ -6072,7 +6375,7 @@ Because ranking and being recommended are different systems. SEO helps you appea
 
 ##### What is the main reason a business is invisible in unbranded AI searches?
 
-The most common reason is a weak external footprint. If your brand is not described consistently across directories, reviews, and third-party sources, AI tools have less confidence naming you for generic questions like "best \[service\] near me." Your own website is only one piece of what these engines look at.
+The most common reason is a weak external footprint. If your brand is not described consistently across directories, reviews, and third-party sources, AI tools have less confidence naming you for generic questions like "best [service] near me." Your own website is only one piece of what these engines look at.
 
 ##### What should I fix first if my site health is already strong?
 

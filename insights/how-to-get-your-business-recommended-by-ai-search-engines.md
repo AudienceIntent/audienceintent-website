@@ -396,7 +396,7 @@ You can do AEO yourself if someone can maintain the website, write useful answer
 
 Ask any provider what it will change, which platforms it tracks, how results are measured, and what is included. Avoid anyone promising a guaranteed position in a specific AI answer.
 
-AudienceIntent offers **AI Recommended™**, a done-for-you monthly AEO service delivered by a real team, not self-serve software. Every month includes:
+AudienceIntent offers **AI Recommended**, a done-for-you monthly AEO service delivered by a real team, not self-serve software. Every month includes:
 
 - Crawler-access checks and fixes covering robots.txt, llms.txt, and sitemaps.
 - Website fixes covering schema, sitemap, and on-page issues.
@@ -411,7 +411,7 @@ Brand fixes also include Google Business Profile optimization and consistent nam
 
 The paid service tracks **ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity**. Its tracking scope is different from the Free AI Check.
 
-The price is **$1,997/month for a 90-day minimum, then $997/month month to month**. Or pay **$5,000 upfront for the first 90 days**, saving **$991**. For medium to large businesses, AI Recommended™ Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
+The price is **$1,997/month for a 90-day minimum, then $997/month month to month**. Or pay **$5,000 upfront for the first 90 days**, saving **$991**. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
 
 The service starts with 90 days because steady recommendations take time. AudienceIntent promises the work, done properly every month, and an honest report—not a guaranteed AI answer.
 
@@ -449,4 +449,4 @@ Ask the questions your customers ask in ChatGPT, Google AI, and Perplexity, then
 
 Run the [Free AI Check](https://report.audienceintent.ai/) to see whether AI names your business or a competitor and what to fix first.
 
-Want the work done for you? [AI Recommended™](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) is AudienceIntent's done-for-you monthly AEO service.
+Want the work done for you? [AI Recommended](https://www.audienceintent.ai/insights/what-is-ai-recommended-and-how-does-it-work-the-complete-guide-to-getting-cited-by-chatgpt-gemini-and-perplexity) is AudienceIntent's done-for-you monthly AEO service.

@@ -305,6 +305,12 @@ Ask to see the prompts behind your reports and competitor rankings. Review where
 
 Nobody can guarantee your business will appear in a specific AI answer. Ask instead what work will happen and how it gets reported. AudienceIntent promises properly completed monthly work and an honest report. Every site is different, so keep reviewing your own starting point. Continue checking your content, business details, and competitor gaps. If you want a starting check, AudienceIntent offers a [Free AI Check](https://report.audienceintent.ai/). It shows whether AI names your business or a competitor. It also lists what to fix, takes about two minutes, and requires no signup.
 
+## More AudienceIntent news
+
+- [mgcreative is our Preferred Branding Partner](https://www.audienceintent.ai/insights/audienceintent-names-mgcreative-its-preferred-branding-partner)
+- [Kevin Bovett earned HubSpot Academy's AEO Fundamentals certification](https://www.audienceintent.ai/insights/kevin-bovett-earns-hubspot-academy-aeo-fundamentals-certification)
+- [Why we support charity: water](https://www.audienceintent.ai/insights/why-we-support-charity-water)
+
 ## Frequently Asked Questions
 
 ### What is RevContent?

@@ -52,7 +52,7 @@ schema: >-
         "@type": "Person",
         "@id": "https://www.audienceintent.ai/about#kevin-bovett",
         "name": "Kevin Bovett",
-        "jobTitle": "Founder & CEO",
+        "jobTitle": "Founder",
         "worksFor": { "@id": "https://www.audienceintent.ai/#organization" },
         "url": "https://www.audienceintent.ai/about",
         "sameAs": [
@@ -236,7 +236,7 @@ Our job is to make sure RevContent is in that answer, and that what the AI says 
 
 > "I've known RevContent for years, so getting to work with them is a big deal for us. Native advertising is a crowded market, and these days a lot of publishers and advertisers ask AI which platform to go with before they ever reach out. We want to make sure RevContent shows up in those answers, and that what's being said about them is accurate, current, and shows why they're a great choice."
 
-**Kevin Bovett, Founder & CEO, AudienceIntent**
+**Kevin Bovett, Founder, AudienceIntent**
 
 ## Why This Matters for Native Advertising
 

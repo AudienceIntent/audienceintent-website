@@ -173,7 +173,7 @@ AI Recommended is a monthly answer engine optimization service, often called AEO
 
 AudienceIntent offers one service, AI Recommended, on two plans: AI Recommended for small businesses and AI Recommended Pro for medium to large businesses. It is work done for you by a real team, not self-serve software or a dashboard you have to manage yourself.
 
-AudienceIntent was founded in 2024 by founder Kevin Bovett in Wellington, Florida. Its promise is simple: “We get your business recommended by AI.”
+AudienceIntent was founded in 2024 by founder Kevin Bovett in [Wellington, Florida](https://www.audienceintent.ai/insights/aeo-agency-in-wellington-and-palm-beach-county-florida). Its promise is simple: “We get your business recommended by AI.”
 
 That describes the goal, not a guaranteed placement. AudienceIntent promises the work, done properly every month, and an honest report. No provider can control which business an AI system names in a particular answer.
 

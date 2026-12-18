@@ -214,6 +214,8 @@ The company's ranking is useful. But its website may never clearly explain that 
 
 The first business can win the search ranking and still miss the recommendation. That is an example of how the gap can happen—not a rule about which company an AI will choose.
 
+We looked at what Google's AI actually says for local searches like this on our [Wellington and Palm Beach County page](https://www.audienceintent.ai/insights/aeo-agency-in-wellington-and-palm-beach-county-florida).
+
 ### What AEO Adds
 
 AEO makes the information needed for a recommendation easier to find and verify. It also checks whether that information is actually showing up in answers.

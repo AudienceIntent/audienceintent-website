@@ -10,6 +10,172 @@ description: Reviews act as a filter for ChatGPT and Google AI. See how review
 focus_keyword: Customer Reviews
 image: /images/uploads/how-do-customer-reviews-affect-ai-business-recommendations.jpg
 og_image: /images/uploads/how-do-customer-reviews-affect-ai-business-recommendations.jpg
+schema: >-
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "ProfessionalService"
+        ],
+        "@id": "https://www.audienceintent.ai/#organization",
+        "name": "AudienceIntent",
+        "url": "https://www.audienceintent.ai/",
+        "logo": "https://www.audienceintent.ai/images/uploads/audienceintent-logo.png"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.audienceintent.ai/about#kevin-bovett",
+        "name": "Kevin Bovett",
+        "jobTitle": "Founder",
+        "url": "https://www.audienceintent.ai/about",
+        "image": "https://www.audienceintent.ai/assets/img/kevin-bovett.jpg",
+        "worksFor": {
+          "@id": "https://www.audienceintent.ai/#organization"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/kevinbovett/",
+          "https://www.crunchbase.com/person/kevin-bovett"
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://www.audienceintent.ai/insights/how-do-customer-reviews-affect-ai-business-recommendations#article",
+        "headline": "How Do Customer Reviews Affect AI Business Recommendations?",
+        "alternativeHeadline": "Do Reviews Affect AI Recommendations? What the Data Says",
+        "description": "Reviews act as a filter for ChatGPT and Google AI. See how review volume, a 4.7+ rating, and recency decide who gets named.",
+        "url": "https://www.audienceintent.ai/insights/how-do-customer-reviews-affect-ai-business-recommendations",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.audienceintent.ai/insights/how-do-customer-reviews-affect-ai-business-recommendations"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.audienceintent.ai/images/uploads/how-do-customer-reviews-affect-ai-business-recommendations.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18",
+        "author": {
+          "@type": "Person",
+          "@id": "https://www.audienceintent.ai/about#kevin-bovett",
+          "name": "Kevin Bovett",
+          "url": "https://www.audienceintent.ai/about"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.audienceintent.ai/#organization",
+          "name": "AudienceIntent"
+        },
+        "articleSection": "AI Recommended",
+        "keywords": [
+          "Customer Reviews",
+          "AI Recommendations",
+          "Google Reviews",
+          "Review Volume",
+          "Review Recency",
+          "Answer Engine Optimization"
+        ],
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Customer Reviews"
+          },
+          {
+            "@type": "Thing",
+            "name": "AI Business Recommendations"
+          }
+        ],
+        "citation": [
+          "https://www.revfer.com/blog/what-gets-a-local-business-recommended-by-ai",
+          "https://www.soci.ai/blog/do-reviews-affect-ai-recommendations-for-local-brands/"
+        ],
+        "wordCount": 2276,
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.audienceintent.ai/insights/how-do-customer-reviews-affect-ai-business-recommendations#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.audienceintent.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Answers",
+            "item": "https://www.audienceintent.ai/insights"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "How Do Customer Reviews Affect AI Business Recommendations?",
+            "item": "https://www.audienceintent.ai/insights/how-do-customer-reviews-affect-ai-business-recommendations"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.audienceintent.ai/insights/how-do-customer-reviews-affect-ai-business-recommendations#faq",
+        "inLanguage": "en-US",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do I need a perfect 5-star rating for AI to recommend my business?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The Revfer study found ChatGPT named 29% of businesses rated 4.7 stars or higher and 7% of those below it, at the same review count. Aim for 4.7 or above, but a perfect 5.0 is not required. A 4.8 with hundreds of recent reviews beats a 5.0 with a handful."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many reviews do I need before AI engines start recommending me?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no fixed number, and it varies by industry and city. In the Revfer study, ChatGPT named 3.3% of businesses with fewer than 50 Google reviews and 20.9% of those with 250 to 499. Aim for 250 or more, then keep new reviews arriving steadily."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can negative reviews hurt my AI recommendations?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They can, but not in the way most people fear. A handful of negative reviews among many positive ones is normal and signals authenticity. What hurts more is a pattern of unresolved complaints or reviews that describe the same problem repeatedly. Patterns are a bigger risk than any single review."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does responding to reviews help with AI recommendations?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not directly. The Revfer study found replying had no independent effect on AI recommendations. Businesses that reply tend to collect more and fresher reviews, and that is what tracked with being named. Replies still matter to the people reading them, so keep replying, and keep asking customers for new reviews."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which review platform should I focus on first?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start with Google. Review count on Google was the strongest predictor of being recommended across every engine in the Revfer study. Once your Google reviews are strong and recent, add the platform that fits your category: Yelp for local services and hospitality, Trustpilot for professional services and ecommerce, or a vertical directory such as Avvo or Healthgrades."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can an AEO service help with my review strategy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. A managed AEO service should audit your reviews, find gaps across platforms, and help you collect more specific reviews. At AudienceIntent, review signals are checked from the start of every campaign. To see where you stand now, the free AI Check takes about two minutes."
+            }
+          }
+        ]
+      }
+    ]
+  }
 ---
 
 Yes, your reviews affect whether ChatGPT, Google AI, and Perplexity recommend your business. But not quite in the way most people assume.

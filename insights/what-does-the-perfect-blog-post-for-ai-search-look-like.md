@@ -9,6 +9,383 @@ description: Learn the 14 elements of an AEO-ready blog post so ChatGPT, Google
 focus_keyword: Perfect Blog Post
 image: /images/uploads/what-does-the-perfect-blog-post-for-ai-search-look-like.jpg
 og_image: /images/uploads/what-does-the-perfect-blog-post-for-ai-search-look-like-social-1200x630.jpg
+schema: >-
+  <script type="application/ld+json">
+
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "ProfessionalService"
+        ],
+        "@id": "https://www.audienceintent.ai/#organization",
+        "name": "AudienceIntent",
+        "url": "https://www.audienceintent.ai/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.audienceintent.ai/images/uploads/audienceintent-logo.png",
+          "width": 3938,
+          "height": 590
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.audienceintent.ai/about#kevin-bovett",
+        "name": "Kevin Bovett",
+        "jobTitle": "Founder",
+        "url": "https://www.audienceintent.ai/about",
+        "image": "https://www.audienceintent.ai/assets/img/kevin-bovett.jpg",
+        "worksFor": {
+          "@id": "https://www.audienceintent.ai/#organization"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/kevinbovett/",
+          "https://www.crunchbase.com/person/kevin-bovett"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.audienceintent.ai/#website",
+        "url": "https://www.audienceintent.ai/",
+        "name": "AudienceIntent",
+        "publisher": {
+          "@id": "https://www.audienceintent.ai/#organization"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.audienceintent.ai/insights/what-does-the-perfect-blog-post-for-ai-search-look-like",
+        "url": "https://www.audienceintent.ai/insights/what-does-the-perfect-blog-post-for-ai-search-look-like",
+        "name": "AEO Blog Post Structure: 14 Elements for AI Search",
+        "description": "Learn the 14 elements of an AEO-ready blog post so ChatGPT, Google AI, and Perplexity can read, trust, and cite your content.",
+        "isPartOf": {
+          "@id": "https://www.audienceintent.ai/#website"
+        },
+        "primaryImageOfPage": {
+          "@id": "https://www.audienceintent.ai/insights/what-does-the-perfect-blog-post-for-ai-search-look-like#primaryimage"
+        },
+        "breadcrumb": {
+          "@id": "https://www.audienceintent.ai/insights/what-does-the-perfect-blog-post-for-ai-search-look-like#breadcrumb"
+        },
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-17",
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://www.audienceintent.ai/insights/what-does-the-perfect-blog-post-for-ai-search-look-like#primaryimage",
+        "url": "https://www.audienceintent.ai/images/uploads/what-does-the-perfect-blog-post-for-ai-search-look-like.jpg",
+        "contentUrl": "https://www.audienceintent.ai/images/uploads/what-does-the-perfect-blog-post-for-ai-search-look-like.jpg",
+        "width": 1600,
+        "height": 900,
+        "caption": "What Does the Perfect Blog Post for AI Search Look Like?"
+      },
+      {
+        "@type": "Article",
+        "@id": "https://www.audienceintent.ai/insights/what-does-the-perfect-blog-post-for-ai-search-look-like#article",
+        "headline": "What Does the Perfect Blog Post for AI Search Look Like?",
+        "alternativeHeadline": "AEO Blog Post Structure: 14 Elements for AI Search",
+        "description": "Learn the 14 elements of an AEO-ready blog post so ChatGPT, Google AI, and Perplexity can read, trust, and cite your content.",
+        "image": {
+          "@id": "https://www.audienceintent.ai/insights/what-does-the-perfect-blog-post-for-ai-search-look-like#primaryimage"
+        },
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-17",
+        "author": {
+          "@type": "Person",
+          "@id": "https://www.audienceintent.ai/about#kevin-bovett",
+          "name": "Kevin Bovett",
+          "url": "https://www.audienceintent.ai/about"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.audienceintent.ai/#organization",
+          "name": "AudienceIntent"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://www.audienceintent.ai/insights/what-does-the-perfect-blog-post-for-ai-search-look-like"
+        },
+        "isPartOf": {
+          "@id": "https://www.audienceintent.ai/insights/what-does-the-perfect-blog-post-for-ai-search-look-like"
+        },
+        "articleSection": "AI Recommended",
+        "keywords": [
+          "perfect blog post",
+          "AEO blog post structure",
+          "Answer Engine Optimization",
+          "AI search",
+          "AI citations",
+          "FAQPage schema",
+          "AI crawlers"
+        ],
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Answer Engine Optimization"
+          },
+          {
+            "@type": "Thing",
+            "name": "Blog post structure for AI search"
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Thing",
+            "name": "ChatGPT"
+          },
+          {
+            "@type": "Thing",
+            "name": "Gemini"
+          },
+          {
+            "@type": "Thing",
+            "name": "Perplexity"
+          },
+          {
+            "@type": "Thing",
+            "name": "Claude"
+          },
+          {
+            "@type": "Thing",
+            "name": "Google AI Overviews"
+          }
+        ],
+        "wordCount": 4429,
+        "timeRequired": "PT23M",
+        "inLanguage": "en-US",
+        "isAccessibleForFree": true,
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "GEO: Generative Engine Optimization",
+            "url": "https://arxiv.org/abs/2311.09735"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Generative Engine Optimization framework introduced in new research",
+            "url": "https://searchengineland.com/generative-engine-optimization-framework-introduced-research-paper-435855"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Optimizing your website for generative AI features on Google Search",
+            "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "AI features and your website",
+            "url": "https://developers.google.com/search/docs/appearance/ai-features"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Overview of the Google-Extended token",
+            "url": "https://developers.google.com/crawling/docs/google-extended"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Overview of OpenAI Crawlers",
+            "url": "https://developers.openai.com/api/docs/bots"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Does Anthropic crawl data from the web?",
+            "url": "https://support.claude.com/en/articles/8896518-what-is-claude-bot"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Anthropic's Claude Bots Make Robots.txt Decisions More Granular",
+            "url": "https://www.searchenginejournal.com/anthropic-claude-bots-robots-txt-ai-decisions/568253/"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The rise of the AI crawler",
+            "url": "https://vercel.com/blog/the-rise-of-the-ai-crawler"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Update: AI Overviews Reduce Clicks by 58%",
+            "url": "https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Study Confirms Google AI Overviews Cut Organic Clicks 38%",
+            "url": "https://www.searchenginejournal.com/ai-overviews-cut-organic-clicks-38-field-study-finds/573145/"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "AI Assistants Prefer to Cite Fresher Content (17 Million Citations Analyzed)",
+            "url": "https://ahrefs.com/blog/do-ai-assistants-prefer-to-cite-fresh-content/"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Only 12% of AI Cited URLs Rank in Google's Top 10 for the Original Prompt",
+            "url": "https://ahrefs.com/blog/ai-search-overlap/"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Is ChatGPT Really Powered by Google? 118,931 Fan-Out Queries Analyzed",
+            "url": "https://ahrefs.com/blog/is-chatgpt-really-powered-by-google/"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "We Tracked 1,885 Pages Adding Schema. AI Citations Barely Moved.",
+            "url": "https://ahrefs.com/blog/schema-ai-citations/"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Does Structured Data Actually Improve Answer Engine Citations?",
+            "url": "https://www.cmswire.com/digital-marketing/does-structured-data-actually-improve-answer-engine-citations/"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "What it takes to rank in Google's AI Overviews in 2026",
+            "url": "https://www.seerinteractive.com/insights/what-it-takes-to-rank-in-googles-ai-overviews-in-2026-is-not-what-you-think"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "AI-Cited Pages More Often Got Straight To The Answer",
+            "url": "https://searchenginejournal.com/ai-cited-pages-more-often-got-straight-to-the-answer/594781"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Structuring content for LLMs",
+            "url": "https://www.airops.com/research/structuring-content-for-llms"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "AI Traffic Converts at 3x the Rate of Other Channels",
+            "url": "https://clarity.microsoft.com/blog/ai-traffic-converts-at-3x-the-rate-of-other-channels/"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "AI search referrals deliver higher-value visits",
+            "url": "https://www.emarketer.com/content/ai-search-referrals-deliver-higher-value-visits--what-cost"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "ChatGPT reaches 1 billion weekly users",
+            "url": "https://cryptobriefing.com/chatgpt-one-billion-weekly-users/"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "More than 1 billion people are using the Gemini app every month",
+            "url": "https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/"
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "The Million-Dollar Blog Post",
+            "url": "https://searchable.com/"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.audienceintent.ai/insights/what-does-the-perfect-blog-post-for-ai-search-look-like#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.audienceintent.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Answers",
+            "item": "https://www.audienceintent.ai/insights"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "What Does the Perfect Blog Post for AI Search Look Like?",
+            "item": "https://www.audienceintent.ai/insights/what-does-the-perfect-blog-post-for-ai-search-look-like"
+          }
+        ]
+      }
+    ]
+  }
+
+  </script>
+
+
+  <script type="application/ld+json">
+
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.audienceintent.ai/insights/what-does-the-perfect-blog-post-for-ai-search-look-like#faq",
+    "inLanguage": "en-US",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is AEO (Answer Engine Optimization)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Answer Engine Optimization (AEO) is the work of getting your business cited and recommended in AI-generated answers from tools like ChatGPT, Gemini, Perplexity and Google's AI Overviews. Traditional SEO aims to rank a page in a list of links. AEO aims to make your page the source an AI engine quotes when someone asks a question about your industry."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long should an AEO blog post be?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "An AEO blog post should be as long as it takes to fully answer the main question and its natural follow-ups, and no longer. Google says there's no ideal page length for its AI features. In our experience, most strong AEO posts land between 1,500 and 3,000 words, with each section focused on one question."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does it take for a blog post to get cited by AI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most businesses should expect around 90 days to see consistent AI citations from a well-built content program. Some posts get picked up within weeks, especially by engines that favor fresh content like ChatGPT. Lasting visibility comes from publishing regularly, updating key pages and building authority across the web over that 90-day window. For a closer look at the timeline and what affects it, see How Long Does AEO Take?"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you still need SEO if you're doing AEO?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, SEO is still the foundation of AEO. Google's AI Overviews lean heavily on pages that already rank, with about 76% of their citations coming from top-10 results, according to Ahrefs. Other engines like ChatGPT and Perplexity cite a much wider set of pages, so AEO adds structure, original data and crawler access on top of solid SEO. For a full breakdown of where the two overlap and where they diverge, see AEO vs SEO: Why They're Different and Why You Need Both."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does schema markup help you get cited by ChatGPT?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Schema markup helps AI engines read your page accurately, but it isn't a shortcut to citations. A 2026 Ahrefs study of 1,885 pages that added JSON-LD found no measurable lift in AI citations compared with similar pages that didn't. Use Article, Organization and FAQPage schema to declare who wrote and published the page, then focus on the content itself."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should you block AI crawlers like GPTBot?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can block AI training crawlers like GPTBot and ClaudeBot without blocking AI search crawlers, because each company runs them separately. If you want to show up in AI answers, keep the search and user crawlers open: OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot and Googlebot. Blocking those makes it harder for AI engines to find and cite your pages."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How often should you update blog posts for AI search?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Review your most important blog posts at least every quarter, and update them whenever a fact, price or recommendation changes. AI assistants cite content that's about 25.7% fresher on average than Google's organic results, per Ahrefs. When you update a post, change the last-updated date and the dateModified value in your schema at the same time."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you do AEO yourself?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, you can do AEO yourself, but it takes real time. You need a way to track AI answers across engines, a library of the prompts your buyers use, technical fixes to your site, a steady flow of new and updated content and a habit of keeping up with AI changes that happen almost weekly. Many business owners hand it to a specialist so they can stay focused on running the business."
+        }
+      }
+    ]
+  }
+
+  </script>
 ---
 > **The short answer:** The perfect blog post for AI search answers one real question in its first 40 to 60 words. It then backs that answer up with question-led sections that each stand on their own, original numbers, a comparison table, a real FAQ, links to primary sources, a named expert author, visible dates and plain HTML that AI crawlers can actually read.
 

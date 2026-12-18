@@ -345,7 +345,7 @@ These are expectations, not guarantees. [Google notes](https://developers.google
 
 Each month, review questions you are still missing, update outdated pages, and publish answers where genuine gaps remain. Change prices, hours, stock information, and service areas when they change—not just on a reporting schedule.
 
-For context, Vault Metal's AI mentions went from 169 to 7,808 (+4,520%), and citations went from 3 to 751 in 90 days. [Read the Vault Metal case study](https://www.audienceintent.ai/insights/how-vault-metal-went-from-invisible-in-ai-to-7-808-mentions-in-90-days). Craft Food Tours saw traffic from AI increase by 312% in 90 days. These are individual client results, not forecasts for another business.
+For context, Vault Metal's AI mentions went from 169 to 7,808 (+4,520%), and citations went from 3 to 751 in 90 days. [Read the Vault Metal case study](https://www.audienceintent.ai/insights/how-vault-metal-went-from-invisible-in-ai-to-7-808-mentions-in-90-days). [Craft Food Tours](https://www.audienceintent.ai/insights/aeo-agency-in-wellington-and-palm-beach-county-florida) saw traffic from AI increase by 312% in 90 days. These are individual client results, not forecasts for another business.
 
 ## Platform-by-Platform Notes
 

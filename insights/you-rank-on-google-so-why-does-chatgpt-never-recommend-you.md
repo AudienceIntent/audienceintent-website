@@ -324,7 +324,7 @@ Work through this in order. The top items have the highest immediate impact.
 
 Faster than most people expect, once the right work is in place.
 
-Perplexity is the most responsive engine. Because it crawls the live web at query time, fixing the sources it cites can produce visible changes within days. One of our clients, [Craft Food Tours, saw a 312% increase in AI-driven traffic within 90 days](https://www.audienceintent.ai) of starting this kind of work.
+Perplexity is the most responsive engine. Because it crawls the live web at query time, fixing the sources it cites can produce visible changes within days. One of our clients, [Craft Food Tours](https://www.audienceintent.ai/insights/aeo-agency-in-wellington-and-palm-beach-county-florida), saw a 312% increase in AI-driven traffic within 90 days of starting this kind of work.
 
 ChatGPT is slower for memory-based queries because it depends on training data that updates on its own schedule. For live-search queries, Bing index changes can take two to four weeks to reflect.
 

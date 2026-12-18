@@ -4,14 +4,14 @@ meta_title: AudienceIntent Names mgcreative Preferred Branding Partner
 date: 2026-12-12T09:00:00.000-05:00
 category: Company News
 author: Kevin Bovett - AudienceIntent
-description: mgcreative is now AudienceIntent's Preferred Branding Partner, and AudienceIntent is the preferred AEO partner for mgcreative clients. Here's what it means.
+description: mgcreative is now AudienceIntent's Preferred Branding Partner, and
+  AudienceIntent is the preferred AEO partner for mgcreative clients. Here's
+  what it means.
 focus_keyword: mgcreative
+canonical: ""
 image: /images/uploads/ai-x-mgcreative-thumbnail.jpg
 og_image: /images/uploads/ai-x-mgcreative-thumbnail.jpg
-canonical: ""
 schema: >-
-  <script type="application/ld+json">
-
   {
     "@context": "https://schema.org",
     "@graph": [
@@ -255,8 +255,6 @@ schema: >-
       }
     ]
   }
-
-  </script>
 ---
 ![AudienceIntent Names mgcreative Its Preferred Branding Partner](/images/uploads/ai-x-mgcreative-thumbnail.jpg)
 

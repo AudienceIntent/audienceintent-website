@@ -2,11 +2,10 @@
 title: AEO Agency in Wellington and Palm Beach County, Florida
 meta_title: AEO Agency in Wellington, FL | AudienceIntent
 date: 2026-12-17T20:05:00.000-05:00
-category: Company News
+category: AI Recommended
 author: Kevin Bovett - AudienceIntent
-description: AudienceIntent is an AEO agency in Wellington, Florida. See our
-  pricing, a real Delray Beach result, and how we help Palm Beach County
-  businesses.
+description: AudienceIntent is an AEO agency in Wellington, Florida. See
+  pricing, a real Delray Beach result and how we help local businesses.
 focus_keyword: AEO Agency Wellington Florida
 image: /images/uploads/aeo-agency-wellington-palm-beach-county-florida.jpg
 og_image: /images/uploads/aeo-agency-wellington-palm-beach-county-florida.jpg

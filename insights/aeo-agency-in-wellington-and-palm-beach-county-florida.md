@@ -89,7 +89,7 @@ AEO doesn't replace SEO. They work together, and we explain how in [AEO vs SEO](
 
 The price is the same whether you're in Wellington or Seattle.
 
-| | AI Recommended | AI Recommended Pro |
+| -| AI Recommended | AI Recommended Pro |
 | --- | --- | --- |
 | Best for | Small businesses | Medium to large businesses |
 | Months 1 to 3 | $1,997 a month | $4,997 a month |

@@ -10,6 +10,175 @@ description: Not sure if an AEO service is legitimate? Learn the 5 signs, 8 red
 focus_keyword: AEO Service
 image: /images/uploads/how-do-i-know-if-an-aeo-service-is-legitimate.jpg
 og_image: /images/uploads/how-do-i-know-if-an-aeo-service-is-legitimate.jpg
+schema: >-
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "ProfessionalService"
+        ],
+        "@id": "https://www.audienceintent.ai/#organization",
+        "name": "AudienceIntent",
+        "url": "https://www.audienceintent.ai/",
+        "logo": "https://www.audienceintent.ai/images/uploads/audienceintent-logo.png"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.audienceintent.ai/about#kevin-bovett",
+        "name": "Kevin Bovett",
+        "jobTitle": "Founder",
+        "url": "https://www.audienceintent.ai/about",
+        "image": "https://www.audienceintent.ai/assets/img/kevin-bovett.jpg",
+        "worksFor": {
+          "@id": "https://www.audienceintent.ai/#organization"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/kevinbovett/",
+          "https://www.crunchbase.com/person/kevin-bovett"
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://www.audienceintent.ai/insights/how-do-i-know-if-an-aeo-service-is-legitimate#article",
+        "headline": "How Do I Know if an AEO Service Is Legitimate?",
+        "alternativeHeadline": "Is an AEO Service Legitimate? 5 Signs & Red Flags",
+        "description": "Not sure if an AEO service is legitimate? Learn the 5 signs, 8 red flags, and 7 questions to ask before you hire.",
+        "url": "https://www.audienceintent.ai/insights/how-do-i-know-if-an-aeo-service-is-legitimate",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.audienceintent.ai/insights/how-do-i-know-if-an-aeo-service-is-legitimate"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.audienceintent.ai/images/uploads/how-do-i-know-if-an-aeo-service-is-legitimate.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18",
+        "author": {
+          "@type": "Person",
+          "@id": "https://www.audienceintent.ai/about#kevin-bovett",
+          "name": "Kevin Bovett",
+          "url": "https://www.audienceintent.ai/about"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.audienceintent.ai/#organization",
+          "name": "AudienceIntent"
+        },
+        "articleSection": "AI Recommended",
+        "keywords": [
+          "AEO Service",
+          "Answer Engine Optimization",
+          "AEO Provider",
+          "AEO Red Flags",
+          "AEO Pricing"
+        ],
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Answer Engine Optimization"
+          },
+          {
+            "@type": "Thing",
+            "name": "Choosing an AEO Service"
+          }
+        ],
+        "wordCount": 2235,
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.audienceintent.ai/insights/how-do-i-know-if-an-aeo-service-is-legitimate#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.audienceintent.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Answers",
+            "item": "https://www.audienceintent.ai/insights"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "How Do I Know if an AEO Service Is Legitimate?",
+            "item": "https://www.audienceintent.ai/insights/how-do-i-know-if-an-aeo-service-is-legitimate"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.audienceintent.ai/insights/how-do-i-know-if-an-aeo-service-is-legitimate#faq",
+        "inLanguage": "en-US",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is AEO and why does it matter for my business?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AEO stands for Answer Engine Optimization. It is the work of getting your business named when people ask ChatGPT, Google AI, or Perplexity who to choose. Unlike traditional SEO, which focuses on ranking in search results, AEO focuses on earning a recommendation in an AI-generated answer. As more people use AI to find businesses, being named in those answers is becoming as important as appearing on the first page of Google."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does AEO take to work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Expect meaningful results in roughly two to three months on the main engines. Perplexity tends to pick up new content within two weeks. ChatGPT, Google AI, and others typically take longer as they update their models and index new information. Any provider promising results in days is using tactics that will not hold."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I check my current AI visibility before hiring anyone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Open ChatGPT, Google AI, or Perplexity and type the questions your customers actually ask, without using your business name. See whether you appear. That is a rough self-check. For a more complete picture, AudienceIntent offers a free AI Check that takes about two minutes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is AEO the same as SEO?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. SEO helps your pages rank in Google search results. AEO works to get your business recommended in AI-generated answers. A strong Google ranking does not guarantee an AI recommendation. The two disciplines are complementary, and a good AEO provider will tell you that honestly rather than positioning AEO as a replacement for SEO."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I expect in the first 90 days of an AEO campaign?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A legitimate provider will cover technical fixes (making sure AI crawlers can access your site), content creation (new answer-focused pages), a prompt library (the specific questions being tracked), citation building, Google Business Profile updates, and weekly reporting. You should see your first report in week one, not at the end of the quarter."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I know if the AEO work is actually making a difference?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your provider should track specific prompts before and after the campaign starts, so you can see your visibility score, mention count, and citation count change over time. If you are not seeing those numbers in a regular report, ask for them. If your provider cannot produce them, that is a problem."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a reasonable price for AEO services?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pricing varies by scope. AudienceIntent's AI Recommended plan is $1,997 per month for the first 90 days, then $997 per month on a month-to-month basis. The Pro plan is $4,997 per month for the first 90 days, then $3,997 per month. Pricing should be fixed, not tied to your revenue, and published publicly."
+            }
+          }
+        ]
+      }
+    ]
+  }
 ---
 Every few months, a new marketing category appears and overnight there are hundreds of companies selling it. Answer Engine Optimization is no different. AEO is real, the results are real, and the demand is growing fast. But so is the number of providers making promises they cannot keep.
 

@@ -34,7 +34,7 @@ This article walks through exactly what DIY AEO looks like, where it tends to fa
 
 ## What AEO Actually Involves
 
-Before deciding whether to DIY, it helps to know what you are actually taking on. AEO is not a single task. It is a set of ongoing activities that work together to build your business's credibility with AI engines.
+Before deciding whether to DIY, it helps to know [what you are actually taking on](https://audienceintent.ai/videos/how-aeo-works-can-i-do-it-myself). AEO is not a single task. It is a set of ongoing activities that work together to build your business's credibility with AI engines. If you are still getting up to speed on what AEO is and how it differs from SEO, the [complete AEO guide for 2026](https://audienceintent.ai/insights/what-is-answer-engine-optimization-aeo-the-complete-guide-for-2026) covers the full picture before you decide.
 
 ### The Technical Layer
 
@@ -49,7 +49,7 @@ AI engines need to be able to find, read, and understand your website. That mean
 -   **NAP consistency:** Your business name, address, and phone number need to match exactly across your website, Google Business Profile, directories, and social profiles.
     
 
-Most business owners can handle NAP consistency with some patience. Schema markup and crawlability fixes require either technical knowledge or a developer.
+Most business owners can handle NAP consistency with some patience. Schema markup and crawlability fixes require either technical knowledge or a developer. Google's own guidance says there is [no special schema markup required to appear in its AI features](https://developers.google.com/search/docs/appearance/ai-features), but pages must be indexed and any structured data must match the visible text. So the goal is access and accuracy, not extra code for its own sake.
 
 ### The Content Layer
 
@@ -76,10 +76,10 @@ You cannot improve what you cannot measure. Effective AEO requires:
     
 -   Checking whether AI engines are describing your business accurately
     
--   Identifying which prompts you appear for and which you are missing
+-   Identifying [which prompts you appear for](https://audienceintent.ai/insights/are-you-tracking-the-wrong-prompts-how-to-build-an-aeo-prompt-set-that-drives-recommendations) and which you are missing
     
 
-Doing this manually, by typing questions into AI engines and recording the answers, is slow and unreliable. Proper tracking uses tools that run hundreds of prompts daily and log results over time. Those tools exist, but they cost money and require setup and interpretation.
+Doing this manually, by typing questions into AI engines and recording the answers, is slow and unreliable. Proper tracking uses tools that run hundreds of prompts daily and log results over time. Those tools exist, but they cost money and require setup and interpretation. Google also says you can use [Search Console to see how people find your content through AI Overviews and AI Mode](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), but that only covers Google, not ChatGPT or Perplexity.
 
 ## What You Can Realistically Do Yourself
 
@@ -100,7 +100,7 @@ Some AEO work is genuinely accessible without hiring anyone. Here is an honest a
 
 ### The Time Cost Nobody Talks About
 
-The tools for DIY AEO are not free. A prompt tracking tool costs $50 to $200 per month. A schema markup tool costs $20 to $100 per month. Add a content tool and you are at $150 to $400 per month in software alone, before you have spent a single hour on the actual work.
+The tools for DIY AEO are not free. Prompt tracking tools typically run $50 to $300 per month depending on how many prompts and engines you cover. Schema and technical audit tools add another $20 to $100 per month. Add a content writing tool and your software overhead lands somewhere between $150 and $500 per month before you have spent a single hour on the actual work. These are rough market ranges; your actual costs will depend on which tools you choose and what your business needs to track.
 
 Then there is the learning curve. AEO is a relatively new discipline. Best practices change as AI engines update. What worked six months ago may not work today. Staying current requires reading, testing, and adjusting, which is time a business owner typically does not have.
 
@@ -116,11 +116,11 @@ If your hourly value as a business owner is $100 or more, spending 10 to 15 hour
 
 ### You Are Already Losing Customers to AI Recommendations
 
-If people in your area are asking ChatGPT or Perplexity who to call for your type of service, and your competitors are showing up instead of you, every week you spend learning AEO is a week those customers are going elsewhere. The cost of delay is not abstract. It is measurable.
+If people in your area are asking ChatGPT or Perplexity who to call for your type of service, and your competitors are showing up instead of you, every week you spend learning AEO is a week those customers are going elsewhere. In a March 2025 study, [Pew Research Center found](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) that Google users who saw an AI summary clicked a regular result link in 8% of visits, compared with 15% when no summary appeared. When fewer people click through, being named in the answer matters more. The cost of delay is not abstract. It is measurable.
 
 ### You Have Tried the Basics and Stalled
 
-Many business owners start with the accessible DIY steps: updating their Google Business Profile, fixing their NAP, writing a few articles. Then they hit the technical layer, or they run out of time, or they cannot tell whether anything is working. That is the point where a managed service picks up where DIY leaves off.
+Many business owners start with the accessible DIY steps: updating their Google Business Profile, fixing their NAP, writing a few articles. Then they hit the technical layer, or they run out of time, or they cannot tell whether anything is working. That is the point where a managed service picks up where DIY leaves off. If you want to know how long the full process typically takes, Kevin Bovett's [how long does AEO take](https://audienceintent.ai/videos/how-long-does-aeo-take) video walks through the month-by-month timeline honestly.
 
 ### What a Good Managed Service Actually Does
 
@@ -137,7 +137,7 @@ A legitimate AEO service does not just hand you a report and charge a monthly fe
 -   Reports on what is working, what is not, and what comes next
     
 
-AudienceIntent tracks 100 prompts daily for AI Recommended clients and 500 for AI Recommended Pro clients, across ChatGPT, Perplexity, and Google AI. Every client gets a weekly visibility report starting in week one, so you can see progress from the beginning, not just at the end of a contract.
+AudienceIntent tracks 100 prompts daily for AI Recommended clients across ChatGPT, Perplexity, and Google AI Overviews. Pro clients get 500 prompts daily across six platforms: ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Gemini, and Claude. Every client gets a weekly visibility report starting in week one, so you can see progress from the beginning, not just at the end of a contract.
 
 > **The division of labor principle:** You became good at your business by focusing on it. AEO is the same. The businesses that get recommended fastest are the ones that stop trying to learn a new discipline on the side and start working with someone who already knows it.
 
@@ -159,7 +159,7 @@ None of these results came from a one-time setup. They came from daily tracking,
 
 **Can I do AEO myself without any technical skills?**
 
-Some of it, yes. You can update your Google Business Profile, fix your business information across directories, respond to reviews strategically, and write answer-focused content. The parts that require technical skills, schema markup, crawlability fixes, and prompt tracking tools, are harder to do without help. If you are not technical, you will likely need a developer for at least some of the work.
+Some of it, yes. You can update your Google Business Profile, fix your business information across directories, respond to reviews, and write answer-focused content. The parts that require technical skills, schema markup, crawlability fixes, and prompt tracking tools, are harder to do without help. If you are not technical, you will likely need a developer for at least some of the work.
 
 **How long does DIY AEO take to show results?**
 
@@ -167,7 +167,7 @@ It varies widely. AI engines like Perplexity can start picking up new content in
 
 **What does a managed AEO service cost compared to doing it myself?**
 
-AudienceIntent's AI Recommended service starts at $1,997 per month for the first 90 days, then drops to $997 per month. DIY costs include tool subscriptions ($150 to $400 per month) plus your own time. If your time is worth $75 per hour and you spend 15 hours per month on AEO, that is $1,125 in time, plus $150 to $400 in tools. You would be paying roughly $1,275 to $1,525 per month, without the expertise or consistency of a managed service.
+AudienceIntent's AI Recommended service starts at $1,997 per month for the first 90 days, then drops to $997 per month. DIY costs include tool subscriptions ($150 to $500 per month) plus your own time. If your time is worth $75 per hour and you spend 15 hours per month on AEO, that is $1,125 in time, plus $150 to $500 in tools. You would be paying roughly $1,275 to $1,625 per month, without the expertise or consistency of a managed service.
 
 **Will I lose progress if I stop a managed service and go back to DIY?**
 
@@ -175,7 +175,7 @@ Not necessarily. Good AEO work builds durable signals: content, citations, schem
 
 **How do I know if my current DIY efforts are working?**
 
-If you are not tracking daily prompts across ChatGPT, Perplexity, and Google AI, you do not have a reliable answer. Manual spot-checks give you a snapshot, not a trend. The [free AI Check](https://report.audienceintent.ai/) gives you a starting point in about two minutes.
+If you are not tracking daily prompts across ChatGPT, Perplexity, and Google AI, you do not have a reliable answer. Manual spot-checks give you [a snapshot, not a trend](https://audienceintent.ai/insights/how-to-measure-the-success-of-an-aeo-campaign-metrics-kpis-and-benchmarks-for-2026). The [free AI Check](https://report.audienceintent.ai/) gives you a starting point in about two minutes.
 
 **Is AEO worth it for a small business?**
 

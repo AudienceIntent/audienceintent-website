@@ -10,6 +10,174 @@ description: "Mention rate, citation count, visibility score, prompt coverage
 focus_keyword: AI Search Visibility
 image: /images/uploads/what-metrics-matter-most-for-ai-search-visibility.jpg
 og_image: /images/uploads/what-metrics-matter-most-for-ai-search-visibility.jpg
+schema: >-
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "ProfessionalService"
+        ],
+        "@id": "https://www.audienceintent.ai/#organization",
+        "name": "AudienceIntent",
+        "url": "https://www.audienceintent.ai/",
+        "logo": "https://www.audienceintent.ai/images/uploads/audienceintent-logo.png"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.audienceintent.ai/about#kevin-bovett",
+        "name": "Kevin Bovett",
+        "jobTitle": "Founder",
+        "url": "https://www.audienceintent.ai/about",
+        "image": "https://www.audienceintent.ai/assets/img/kevin-bovett.jpg",
+        "worksFor": {
+          "@id": "https://www.audienceintent.ai/#organization"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/kevinbovett/",
+          "https://www.crunchbase.com/person/kevin-bovett"
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://www.audienceintent.ai/insights/what-metrics-matter-most-for-ai-search-visibility#article",
+        "headline": "What Metrics Matter Most for AI Search Visibility?",
+        "alternativeHeadline": "AI Search Visibility Metrics: The 5 That Matter",
+        "description": "Mention rate, citation count, visibility score, prompt coverage and AI traffic: the 5 metrics that show if AEO is working.",
+        "url": "https://www.audienceintent.ai/insights/what-metrics-matter-most-for-ai-search-visibility",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.audienceintent.ai/insights/what-metrics-matter-most-for-ai-search-visibility"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.audienceintent.ai/images/uploads/what-metrics-matter-most-for-ai-search-visibility.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18",
+        "author": {
+          "@type": "Person",
+          "@id": "https://www.audienceintent.ai/about#kevin-bovett",
+          "name": "Kevin Bovett",
+          "url": "https://www.audienceintent.ai/about"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.audienceintent.ai/#organization",
+          "name": "AudienceIntent"
+        },
+        "articleSection": "AI Recommended",
+        "keywords": [
+          "AI Search Visibility",
+          "Mention Rate",
+          "Citation Count",
+          "AI Visibility Score",
+          "Prompt Coverage",
+          "AI-Sourced Traffic"
+        ],
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "AI Search Visibility"
+          },
+          {
+            "@type": "Thing",
+            "name": "Answer Engine Optimization"
+          }
+        ],
+        "citation": [
+          "https://blog.hubspot.com/marketing/brand-visibility-ai-search",
+          "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+          "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "https://developers.google.com/search/docs/fundamentals/third-party-seo"
+        ],
+        "wordCount": 2401,
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.audienceintent.ai/insights/what-metrics-matter-most-for-ai-search-visibility#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.audienceintent.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Answers",
+            "item": "https://www.audienceintent.ai/insights"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "What Metrics Matter Most for AI Search Visibility?",
+            "item": "https://www.audienceintent.ai/insights/what-metrics-matter-most-for-ai-search-visibility"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.audienceintent.ai/insights/what-metrics-matter-most-for-ai-search-visibility#faq",
+        "inLanguage": "en-US",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I know if my business is currently appearing in AI answers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Type the questions your customers ask into ChatGPT, Perplexity, and Google AI, and add your city. Note whether your business appears. That gives you a snapshot, not a trend. For ongoing tracking, you need prompts run daily and logged. The free AI Check gives you a starting point in about two minutes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How quickly should I expect to see metrics improve?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Perplexity can pick up new content in roughly two weeks. Google AI, ChatGPT, and Claude typically take two to three months to reflect consistent changes. These are estimates that vary by business, category, and competition. From week one, you should see a clear baseline and a tracking system in place, so you can watch the trend form."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a good mention rate for my business?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on your category, location, and how competitive your market is, so there is no universal number. One 2026 B2B benchmark treats 15 to 25% paired with recurring citations as solid, and 20 to 40% as leader territory in competitive categories. Treat that as directional. The trend over 90 days matters more than any single figure."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I track all AI engines or just one?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Track every engine your customers use. For most businesses, that means ChatGPT, Perplexity, and Google AI at a minimum. Each engine has different answer patterns and update cycles, and a result on one does not carry over to the others. If you can only track one, start with the engine your customers are most likely to use."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I track AI visibility myself without a service?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can run manual spot-checks by typing prompts into AI engines and recording what appears. That is slow and unreliable for spotting trends. Proper tracking needs a tool that runs prompts daily and logs results, plus someone to set it up and interpret it. The how do you track AEO video shows what a proper setup looks like."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I do if my AI visibility is not improving after 90 days?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "First, confirm mention rate, citation count, and prompt coverage are actually being reported. Next, check the technical basics: schema markup, crawlability, and consistent business details. Then check whether new, answer-focused content is going out regularly. If all three are in order and results are flat, raise it directly with your provider. An honest one will engage."
+            }
+          }
+        ]
+      }
+    ]
+  }
 ---
 If you are spending money on AEO, you should be able to answer one question at the end of every month: is it working? That sounds obvious. But most businesses evaluating AEO services have no idea what a good result looks like, which metrics to track, or how to tell the difference between progress and a service that is just keeping you busy with reports.
 

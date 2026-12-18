@@ -1,7 +1,7 @@
 ---
 title: How Do Customer Reviews Affect AI Business Recommendations?
 meta_title: Do Reviews Affect AI Recommendations? What the Data Says
-date: 2026-12-23T17:41:00.000-05:00
+date: 2026-12-18T18:31:00.000-05:00
 category: AI Recommended
 author: Kevin Bovett - AudienceIntent
 description: Reviews act as a filter for ChatGPT and Google AI. See how review

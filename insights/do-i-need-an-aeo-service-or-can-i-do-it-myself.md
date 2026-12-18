@@ -145,7 +145,7 @@ schema: >-
             "name": "What does a managed AEO service cost compared to doing it myself?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "AudienceIntent's AI Recommended service starts at $1,997 per month for the first 90 days, then drops to $997 per month. DIY costs include tool subscriptions ($150 to $500 per month) plus your own time. If your time is worth $75 per hour and you spend 15 hours per month on AEO, that is $1,125 in time, plus $150 to $500 in tools. You would be paying roughly $1,275 to $1,625 per month, without the expertise or consistency of a managed service."
+              "text": "AudienceIntent's AI Recommended service starts at $1,997 per month for the first 90 days, then drops to $997 per month. DIY costs include tool subscriptions ($150 to $5,000 per month) plus your own time. If your time is worth $75 per hour and you spend 15 hours per month on AEO, that is $1,125 in time, plus $150 to $5,000 in tools. You would be paying roughly $1,275 to $5,000 per month, without the expertise or consistency of a managed service."
             }
           },
           {
@@ -266,7 +266,7 @@ Some AEO work is genuinely accessible without hiring anyone. Here is an honest a
 
 ### The Time Cost Nobody Talks About
 
-The tools for DIY AEO are not free. Prompt tracking tools typically run $50 to $300 per month depending on how many prompts and engines you cover. Schema and technical audit tools add another $20 to $100 per month. Add a content writing tool and your software overhead lands somewhere between $150 and $500 per month before you have spent a single hour on the actual work. These are rough market ranges; your actual costs will depend on which tools you choose and what your business needs to track.
+The tools for DIY AEO are not free. Prompt tracking tools typically run $100 to $5,000 per month depending on how many prompts and engines you cover. Schema and technical audit tools add another $100 to $500 per month. Add a content writing tool and your software overhead lands somewhere between $100 and $5,000 per month before you have spent a single hour on the actual work. These are rough market ranges; your actual costs will depend on which tools you choose and what your business needs to track.
 
 Then there is the learning curve. AEO is a relatively new discipline. Best practices change as AI engines update. What worked six months ago may not work today. Staying current requires reading, testing, and adjusting, which is time a business owner typically does not have.
 
@@ -333,7 +333,7 @@ It varies widely. AI engines like Perplexity can start picking up new content in
 
 **What does a managed AEO service cost compared to doing it myself?**
 
-AudienceIntent's AI Recommended service starts at $1,997 per month for the first 90 days, then drops to $997 per month. DIY costs include tool subscriptions ($150 to $500 per month) plus your own time. If your time is worth $75 per hour and you spend 15 hours per month on AEO, that is $1,125 in time, plus $150 to $500 in tools. You would be paying roughly $1,275 to $1,625 per month, without the expertise or consistency of a managed service.
+AudienceIntent's AI Recommended service starts at $1,997 per month for the first 90 days, then drops to $997 per month. DIY costs include tool subscriptions ($150 to $5,000 per month) plus your own time. If your time is worth $75 per hour and you spend 15 hours per month on AEO, that is $1,125 in time, plus $150 to $5,000 in tools. You would be paying roughly $1,275 to $5,000 per month, without the expertise or consistency of a managed service.
 
 **Will I lose progress if I stop a managed service and go back to DIY?**
 

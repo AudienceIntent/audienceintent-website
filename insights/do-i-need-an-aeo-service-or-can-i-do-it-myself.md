@@ -1,7 +1,7 @@
 ---
 title: Do I Need an AEO Service or Can I Do It Myself?
 meta_title: DIY AEO or Hire a Service? How to Decide (2026)
-date: 2026-12-29T10:55:00.000-05:00
+date: 2026-12-18T18:31:00.000-05:00
 category: AI Recommended
 author: Kevin Bovett - AudienceIntent
 description: Can you do AEO yourself? An honest look at which tasks are

@@ -10,6 +10,172 @@ description: Can you do AEO yourself? An honest look at which tasks are
 focus_keyword: AEO Service
 image: /images/uploads/do-i-need-an-aeo-service-or-can-i-do-it-myself.jpg
 og_image: /images/uploads/do-i-need-an-aeo-service-or-can-i-do-it-myself.jpg
+schema: >-
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": [
+          "Organization",
+          "ProfessionalService"
+        ],
+        "@id": "https://www.audienceintent.ai/#organization",
+        "name": "AudienceIntent",
+        "url": "https://www.audienceintent.ai/",
+        "logo": "https://www.audienceintent.ai/images/uploads/audienceintent-logo.png"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.audienceintent.ai/about#kevin-bovett",
+        "name": "Kevin Bovett",
+        "jobTitle": "Founder",
+        "url": "https://www.audienceintent.ai/about",
+        "image": "https://www.audienceintent.ai/assets/img/kevin-bovett.jpg",
+        "worksFor": {
+          "@id": "https://www.audienceintent.ai/#organization"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/kevinbovett/",
+          "https://www.crunchbase.com/person/kevin-bovett"
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://www.audienceintent.ai/insights/do-i-need-an-aeo-service-or-can-i-do-it-myself#article",
+        "headline": "Do I Need an AEO Service or Can I Do It Myself?",
+        "alternativeHeadline": "DIY AEO or Hire a Service? How to Decide (2026)",
+        "description": "Can you do AEO yourself? An honest look at which tasks are DIY-friendly, what it costs in time and tools, and when to hire help.",
+        "url": "https://www.audienceintent.ai/insights/do-i-need-an-aeo-service-or-can-i-do-it-myself",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://www.audienceintent.ai/insights/do-i-need-an-aeo-service-or-can-i-do-it-myself"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.audienceintent.ai/images/uploads/do-i-need-an-aeo-service-or-can-i-do-it-myself.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18",
+        "author": {
+          "@type": "Person",
+          "@id": "https://www.audienceintent.ai/about#kevin-bovett",
+          "name": "Kevin Bovett",
+          "url": "https://www.audienceintent.ai/about"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.audienceintent.ai/#organization",
+          "name": "AudienceIntent"
+        },
+        "articleSection": "AI Recommended",
+        "keywords": [
+          "AEO Service",
+          "DIY AEO",
+          "Managed AEO Service",
+          "AEO Cost",
+          "Answer Engine Optimization"
+        ],
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Answer Engine Optimization"
+          },
+          {
+            "@type": "Thing",
+            "name": "DIY AEO vs Managed AEO Service"
+          }
+        ],
+        "citation": [
+          "https://developers.google.com/search/docs/appearance/ai-features",
+          "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+        ],
+        "wordCount": 2267,
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.audienceintent.ai/insights/do-i-need-an-aeo-service-or-can-i-do-it-myself#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.audienceintent.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Answers",
+            "item": "https://www.audienceintent.ai/insights"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Do I Need an AEO Service or Can I Do It Myself?",
+            "item": "https://www.audienceintent.ai/insights/do-i-need-an-aeo-service-or-can-i-do-it-myself"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.audienceintent.ai/insights/do-i-need-an-aeo-service-or-can-i-do-it-myself#faq",
+        "inLanguage": "en-US",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I do AEO myself without any technical skills?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some of it, yes. You can update your Google Business Profile, fix your business information across directories, respond to reviews, and write answer-focused content. The parts that require technical skills, schema markup, crawlability fixes, and prompt tracking tools, are harder to do without help. If you are not technical, you will likely need a developer for at least some of the work."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does DIY AEO take to show results?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It varies widely. AI engines like Perplexity can start picking up new content in roughly two weeks. Google AI, ChatGPT, and Claude typically take two to three months to reflect consistent changes. DIY results often take longer because the work is less consistent and the technical foundation may not be fully in place."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does a managed AEO service cost compared to doing it myself?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AudienceIntent's AI Recommended service starts at $1,997 per month for the first 90 days, then drops to $997 per month. DIY costs include tool subscriptions ($150 to $500 per month) plus your own time. If your time is worth $75 per hour and you spend 15 hours per month on AEO, that is $1,125 in time, plus $150 to $500 in tools. You would be paying roughly $1,275 to $1,625 per month, without the expertise or consistency of a managed service."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will I lose progress if I stop a managed service and go back to DIY?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not necessarily. Good AEO work builds durable signals: content, citations, schema, and business information that persist after the service ends. The risk is that competitors continue building while you pause. AI visibility is not a one-time achievement; it requires ongoing maintenance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I know if my current DIY efforts are working?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If you are not tracking daily prompts across ChatGPT, Perplexity, and Google AI, you do not have a reliable answer. Manual spot-checks give you a snapshot, not a trend. The free AI Check gives you a starting point in about two minutes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is AEO worth it for a small business?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If your customers research before buying and a new customer is worth more than a few hundred dollars to your business, AEO is worth taking seriously. The businesses that benefit most are those in competitive local markets where customers ask AI engines who to call, hire, or visit. If that describes your business, the question is not whether AEO is worth it. It is whether you want to do it yourself or have someone do it for you."
+            }
+          }
+        ]
+      }
+    ]
+  }
 ---
 Most business owners asking this question are not lazy. They are careful. They have been burned by marketing companies that promised results, charged monthly fees, and delivered a PDF report nobody could explain. So before spending another dollar, they want to know: is this something I could just handle myself?
 

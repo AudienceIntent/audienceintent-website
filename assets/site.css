@@ -888,3 +888,6 @@ footer{background:var(--night);color:#9aa3b5;border-top:1px solid var(--line-d);
 .art-body .art-toc a:hover,.art-body .art-toc a:focus-visible{color:var(--blue);border-bottom-color:var(--blue)}
 .art-body h2[id]{scroll-margin-top:96px}
 @media(max-width:700px){.art-toc-2 ol{columns:1}.art-toc{padding:18px 18px 10px}}
+
+.t-content .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.t-content .pills .plus{margin-top:0}.t-content p{max-width:640px}
+.t-content .pills .plus{white-space:nowrap}@media(max-width:420px){.t-content .pills .plus{font-size:13px;padding:8px 12px}}

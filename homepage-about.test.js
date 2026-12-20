@@ -43,3 +43,27 @@ for (const prefix of ['', 'es/']) {
     assert.ok(fs.statSync(path.join(__dirname, 'assets/img/sebastian-pinto.jpg')).size > 0);
   });
 }
+
+test('insights/index.html: hero says Honest answers with no Answers eyebrow pill', () => {
+  const html = read('insights/index.html');
+  const hero = html.match(/<section\b[^>]*\bclass="phero center"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+  assert.ok(hero, 'Expected insights hero section');
+  assert.doesNotMatch(hero, /class="eyebrow"/);
+  assert.match(hero, /<h1>Real questions\.<br><span class="g">Honest answers\.<\/span><\/h1>/);
+  assert.match(html, /<title>Real Questions, Honest Answers About AI \| AudienceIntent<\/title>/);
+});
+
+for (const prefix of ['', 'es/']) {
+  const about = prefix + 'about.html';
+  test(`${about}: hero omits About pill and lists ChatGPT, Gemini, Claude or Perplexity`, () => {
+    const html = read(about);
+    const hero = html.match(/<section\b[^>]*\bclass="phero ab-hero"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+    assert.ok(hero, 'Expected about hero section');
+    assert.doesNotMatch(hero, /class="eyebrow"/);
+    if (prefix) {
+      assert.match(hero, /motores como ChatGPT, Gemini, Claude o Perplexity a quién contratar, reciban tu nombre\./);
+    } else {
+      assert.match(hero, /We get your business recommended by AI, so when customers ask engines like ChatGPT, Gemini, Claude or Perplexity who to hire, they are given your name\./);
+    }
+  });
+}

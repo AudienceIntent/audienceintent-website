@@ -20,7 +20,7 @@ Key facts:
 1. Open to crawlers: making sure AI engines (ChatGPT, Claude, Perplexity, Gemini and Google) can reach and understand the website (robots.txt, llms.txt, sitemaps).
 2. Website fixes: schema markup, sitemap and on-page fixes, plus Google Business Profile optimization and name, address and phone checks across the major social networks.
 3. Customer question research: the real questions customers ask AI before they buy.
-4. 4 new articles every month, built around those questions (AI engines like ChatGPT and Perplexity favor current content).
+4. 4 pieces of new content every month, built around those questions (AI engines like ChatGPT and Perplexity favor current content).
 5. 4 older pages brought up to date every month.
 6. Weekly visibility report: 100 prompts tracked every day.
 7. Competitor tracking: up to 5 competitors.
@@ -34,7 +34,7 @@ How it runs: the first 90 days are the deep work (technical fixes, research, bui
 - AI Recommended, pay the first 3 months upfront: $5,000 (saves $991), then $997/month, month to month.
 - AI Recommended Pro, pay monthly: $4,997/month for a 90-day minimum, then $3,997/month, month to month.
 - AI Recommended Pro, pay the first 3 months upfront: $12,000 (saves $2,991), then $3,997/month, month to month.
-- AI Recommended Pro adds: a Prompt Universe, 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, a page-by-page technical audit (AudienceIntent audits, prioritizes and guides; the client's team implements), a strategy call every two weeks, ready-to-post social for every new article, 1 external publisher feature per quarter, and ChatGPT Business Hub (beta) setup and ongoing management where eligible. Both plans include AI accuracy checks and a weekly Google Business Profile update or post where applicable.
+- AI Recommended Pro adds: a Prompt Universe, 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new pieces of content and 12 page updates a month, a page-by-page technical audit (AudienceIntent audits, prioritizes and guides; the client's team implements), a strategy call every two weeks, ready-to-post social for every new piece of content, 1 external publisher feature per quarter, and ChatGPT Business Hub (beta) setup and ongoing management where eligible. Both plans include AI accuracy checks and a weekly Google Business Profile update or post where applicable.
 - Optional Pro add-ons: Microsoft Copilot and Grok tracking, quoted separately.
 - Nobody can guarantee a business will appear in a specific AI answer. AudienceIntent promises the work, done properly every month, and an honest report.
 
@@ -48,7 +48,7 @@ How it runs: the first 90 days are the deep work (technical fixes, research, bui
 
 - What is AEO? Answer Engine Optimization means making sure AI engines like ChatGPT, Claude, Perplexity, Gemini and Google AI can find a business, understand what it does, and recommend it when someone asks for help.
 - Is AEO different from SEO? They work together. SEO helps a business rank in a list of links. AEO helps it get named in the answer. AI tools still lean on search results, but they also weigh reviews, what other websites say about the business, and whether its content answers real questions clearly.
-- How do AI tools decide who to recommend? They pull from the website, Google Business Profile, reviews, directories, articles and forums. They favour businesses that are clear about what they do, consistent everywhere, and mentioned by sources they trust.
+- How do AI tools decide who to recommend? They pull from the website, Google Business Profile, reviews, directories, blogs and forums. They favour businesses that are clear about what they do, consistent everywhere, and mentioned by sources they trust.
 - How long until results show? Perplexity can pick up a new page within about two weeks and is usually the quickest. Gemini, Google AI (AI Overviews and AI Mode), Claude and ChatGPT usually take two to three months to recommend a business on a steady basis. By day 90 they have usually all had time to trust it. That is why the service starts with 90 days. Every site is different.
 - Is a new website needed? No. AudienceIntent works with the existing site: WordPress, Wix, Squarespace, Shopify or custom.
 - What does the client need to provide? Access to the website and Google Business Profile (or an intro to whoever runs them), plus a monthly progress call (every two weeks on Pro).
@@ -73,7 +73,7 @@ Paid ads management, social media management, website builds, SMS or text-messag
 
 - [Home](https://www.audienceintent.ai/): The AI Recommended service, what's included, pricing, client results and FAQs.
 - [About Kevin Bovett](https://www.audienceintent.ai/about): Who runs AudienceIntent, his background and why the company exists.
-- [Answers](https://www.audienceintent.ai/insights): All AudienceIntent articles on AEO and getting recommended by AI.
+- [Answers](https://www.audienceintent.ai/insights): All AudienceIntent content on AEO and getting recommended by AI.
 - [Free guide: Is Your Business Invisible to AI?](https://assets.cdn.filesafe.space/aBFslbFOOHFBP075Donz/media/6a14cbb8069d64aa5d364cb6.pdf): PDF guide for business owners on how AI picks who to recommend.
 - [Referral program](https://www.audienceintent.ai/referral/): Refer a business and earn 10% of the client's monthly fee.
 - [Legal](https://www.audienceintent.ai/legal): Terms, privacy and policies.
@@ -302,7 +302,7 @@ Every month includes:
 
 Included brand fixes cover Google Business Profile optimization and consistent name, address, and phone details across major profiles.
 
-The price is **$1,997 per month for a 90-day minimum, then $997 per month, month to month**. Alternatively, pay **$5,000 upfront for the first 90 days**, saving **$991**. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
+The price is **$1,997 per month for a 90-day minimum, then $997 per month, month to month**. Alternatively, pay **$5,000 upfront for the first 90 days**, saving **$991**. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new pieces of content and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
 
 The scope is ongoing AEO work and reporting. It is not a promise to control what an AI platform recommends.
 
@@ -564,7 +564,7 @@ Every month includes:
 
 Brand fixes also include Google Business Profile optimization and consistent name, address, and phone information across major profiles.
 
-The price is **$1,997 per month for a 90-day minimum, then $997 per month month to month**. Or pay **$5,000 upfront for the first 90 days**, saving $991. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
+The price is **$1,997 per month for a 90-day minimum, then $997 per month month to month**. Or pay **$5,000 upfront for the first 90 days**, saving $991. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new pieces of content and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
 
 AudienceIntent promises the work, done properly every month, and an honest report—not a guaranteed position in an AI answer.
 
@@ -672,7 +672,7 @@ Depending on the business, topics may cover service choices, costs, comparisons,
 
 AudienceIntent updates four older pages each month. This keeps existing information useful instead of focusing only on new content.
 
-Older pages may contain outdated details, incomplete answers, unclear service descriptions, or missed customer questions. Updating them helps the website present a more accurate picture of the business. The monthly commitment is four page updates, alongside the four new articles. On AI Recommended Pro, it is 12 new articles and 12 page updates every month.
+Older pages may contain outdated details, incomplete answers, unclear service descriptions, or missed customer questions. Updating them helps the website present a more accurate picture of the business. The monthly commitment is four page updates, alongside the four new articles. On AI Recommended Pro, it is 12 new pieces of content and 12 page updates every month.
 
 ##### 6. Weekly Visibility Report With 100 Prompts Tracked Daily
 
@@ -725,7 +725,7 @@ There are two plans, both with a 90-day minimum and then month to month. AI Reco
 | AI Recommended Pro, monthly | $4,997/month; $14,991 total | $3,997/month, month to month |
 | AI Recommended Pro, upfront | $12,000 total; saves $2,991 | $3,997/month, month to month |
 
-The price is set by the work, not by what your business makes. Pro adds a Prompt Universe, 500 prompts across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, a strategy call every two weeks, ready-to-post social for every new article, one external publisher feature per quarter, and ChatGPT Business Hub setup where eligible. [Compare both plans](https://www.audienceintent.ai/#pricing).
+The price is set by the work, not by what your business makes. Pro adds a Prompt Universe, 500 prompts across 6 AI platforms, up to 10 competitors, 12 new pieces of content and 12 page updates a month, a strategy call every two weeks, ready-to-post social for every new piece of content, one external publisher feature per quarter, and ChatGPT Business Hub setup where eligible. [Compare both plans](https://www.audienceintent.ai/#pricing).
 
 The upfront option is a different way to pay for the first 90 days, not a separate service tier.
 
@@ -941,7 +941,7 @@ AudienceIntent offers two plans. Both are done for you, both start with a 90-day
 
 ##### AI Recommended Pro: for medium to large businesses
 - **Price:** $4,997/month for the first 3 months, then $3,997/month month to month — or pay your first 3 months upfront for $12,000 (saves $2,991)
-- **What's included:** Everything in AI Recommended, plus a Prompt Universe (a map of the questions buyers ask about your products, audiences, buying decisions and competitors); 500 prompts tracked daily across ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Gemini, and Claude; tracking of up to 10 competitors; 12 new articles and 12 page updates every month; a page-by-page technical audit that your team implements with our guidance; a strategy call every two weeks; ready-to-post social images and copy for every new article; 1 external publisher feature per quarter; and ChatGPT Business Hub setup and management where eligible.
+- **What's included:** Everything in AI Recommended, plus a Prompt Universe (a map of the questions buyers ask about your products, audiences, buying decisions and competitors); 500 prompts tracked daily across ChatGPT, Perplexity, Google AI Overviews, Google AI Mode, Gemini, and Claude; tracking of up to 10 competitors; 12 new pieces of content and 12 page updates every month; a page-by-page technical audit that your team implements with our guidance; a strategy call every two weeks; ready-to-post social images and copy for every new article; 1 external publisher feature per quarter; and ChatGPT Business Hub setup and management where eligible.
 
 That puts AI Recommended at the entry point of the mid-market range, with Pro in the middle of it — where the serious work actually happens — without the 6-12 month contract that most agencies require before you see a single result.
 
@@ -1494,7 +1494,7 @@ Brand fixes also include Google Business Profile optimization and consistent nam
 
 The paid service tracks **ChatGPT, Google AI (AI Overviews and AI Mode), and Perplexity**. Its tracking scope is different from the Free AI Check.
 
-The price is **$1,997/month for a 90-day minimum, then $997/month month to month**. Or pay **$5,000 upfront for the first 90 days**, saving **$991**. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
+The price is **$1,997/month for a 90-day minimum, then $997/month month to month**. Or pay **$5,000 upfront for the first 90 days**, saving **$991**. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new pieces of content and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
 
 The service starts with 90 days because steady recommendations take time. AudienceIntent promises the work, done properly every month, and an honest report—not a guaranteed AI answer.
 
@@ -1724,7 +1724,7 @@ Every month includes:
 
 Brand fixes also include Google Business Profile optimization and consistent name, address, and phone details across major profiles. This is not a digital PR, review-management, or directory-management service.
 
-The price for AI Recommended is **$1,997/month for a 90-day minimum, then $997/month month to month**. Alternatively, pay **$5,000 upfront for the first 90 days**, saving $991. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing). On either plan, the 90-day starting period reflects the time steady recommendations usually take.
+The price for AI Recommended is **$1,997/month for a 90-day minimum, then $997/month month to month**. Alternatively, pay **$5,000 upfront for the first 90 days**, saving $991. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new pieces of content and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing). On either plan, the 90-day starting period reflects the time steady recommendations usually take.
 
 Results from individual clients include:
 
@@ -3963,7 +3963,7 @@ Every month includes:
 
 Those brand fixes are not a broader digital PR, review management, or directory management service.
 
-The price for AI Recommended is **$1,997/month for a 90-day minimum, then $997/month month to month**. Alternatively, pay **$5,000 upfront for the first 90 days**, saving **$991**. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new articles and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
+The price for AI Recommended is **$1,997/month for a 90-day minimum, then $997/month month to month**. Alternatively, pay **$5,000 upfront for the first 90 days**, saving **$991**. For medium to large businesses, AI Recommended Pro is $4,997/month for the first 3 months, then $3,997/month, or $12,000 upfront for the first 3 months (saving $2,991). It adds 500 prompts tracked daily across 6 AI platforms, up to 10 competitors, 12 new pieces of content and 12 page updates a month, and a strategy call every two weeks. [Compare both plans](https://www.audienceintent.ai/#pricing).
 
 There are documented results, but they are not forecasts for your business. **Vault Metal: AI mentions 169 → 7,808 (+4,520%) and citations 3 → 751 in 90 days.** Read the [Vault Metal case study](https://www.audienceintent.ai/insights/how-vault-metal-went-from-invisible-in-ai-to-7-808-mentions-in-90-days).
 

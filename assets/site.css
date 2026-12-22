@@ -920,3 +920,16 @@ footer{background:var(--night);color:#9aa3b5;border-top:1px solid var(--line-d);
 .t-report .dash{padding-top:24px}
 @media (max-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:1001px){html[lang="en"] .hero .lede{max-width:none}html[lang="en"] .hero .lede br{display:none}}
+
+/* orbit7 2026-12-22: one ring, seven equal engines */
+.orbit.o7 .ring{stroke:rgba(255,255,255,.1);stroke-width:.18}
+.orbit.o7 .ring.halo{stroke:rgba(26,130,255,.07);stroke-width:.12}
+.orbit.o7 .spin{animation:spin 80s linear infinite}
+.orbit.o7 .face{animation:spin 80s linear infinite reverse}
+.orbit.o7 .beam{stroke-width:.32;opacity:.75}
+.orbit.o7 .pulse{fill:#00ff73}
+.orbit.o7 .node .disc{width:clamp(48px,10.5vw,76px);box-shadow:0 0 0 2px rgba(0,255,115,.8),0 0 34px rgba(0,255,115,.28)}
+.orbit.o7 .node .disc svg{width:50%;height:50%}
+.orbit.o7 .core{width:26%}
+.orbit.o7 .node.e1 .disc{animation-delay:0.80s}.orbit.o7 .node.e2 .disc{animation-delay:0.95s}.orbit.o7 .node.e3 .disc{animation-delay:1.10s}.orbit.o7 .node.e4 .disc{animation-delay:1.25s}.orbit.o7 .node.e5 .disc{animation-delay:1.40s}.orbit.o7 .node.e6 .disc{animation-delay:1.55s}.orbit.o7 .node.e7 .disc{animation-delay:1.70s}
+.orbit.o7 .beam.k1{animation-delay:0.00s}.orbit.o7 .beam.k2{animation-delay:0.12s}.orbit.o7 .beam.k3{animation-delay:0.24s}.orbit.o7 .beam.k4{animation-delay:0.36s}.orbit.o7 .beam.k5{animation-delay:0.48s}.orbit.o7 .beam.k6{animation-delay:0.60s}.orbit.o7 .beam.k7{animation-delay:0.72s}

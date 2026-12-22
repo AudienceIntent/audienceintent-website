@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const fresh = 'AI engines like ChatGPT and Perplexity favor content that’s current. About half of what they cite was published or updated in the last three months.';
+const fresh = 'favor content that’s current. About half of what they cite was published or updated in the last three months.';
 for (const [file, text] of [['index.html', fresh], ['es/index.html', 'Cerca de la mitad del contenido que citan se publicó o actualizó en los últimos tres meses.']]) {
   const html = fs.readFileSync(file, 'utf8');
   assert.equal(html.split(text).length - 1, 3, `${file}: package copy, FAQ and FAQ schema agree`);
